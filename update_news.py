@@ -20,7 +20,7 @@ def fetch_rss_items():
     for source_name, url in RSS_FEEDS:
         try:
             feed = feedparser.parse(url)
-            for entry in feed.entries[:5]: # Giảm xuống 5 tin/nguồn để tiết kiệm token
+            for entry in feed.entries[:5]:
                 articles.append({
                     "source": source_name,
                     "title": entry.get("title", ""),
@@ -65,24 +65,35 @@ Trả về JSON THUẦN TÚY (mảng 5 object) theo cấu trúc:
         "generationConfig": {"responseMimeType": "application/json"}
     }
 
-    # Tự động thử lần lượt các model miễn phí nếu gặp lỗi 429
     models = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
     last_error = ""
 
-    for model in models:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        print(f"Đang gọi model: {model}...")
-        response = requests.post(url, json=payload, timeout=60)
-        if response.status_code == 200:
-            data = response.json()
-            text_result = data["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(text_result)
-        else:
-            last_error = f"{model} -> {response.status_code}: {response.text}"
-            print(f"Thử {model} không thành công: {last_error}")
-            time.sleep(5)
+    # Thử tối đa 4 vòng nếu server Google báo quá tải (503) hoặc giới hạn lượt (429)
+    for attempt in range(1, 5):
+        for model in models:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+            print(f"[Vòng {attempt}/4] Đang gọi {model}...")
+            try:
+                response = requests.post(url, json=payload, timeout=90)
+                if response.status_code == 200:
+                    data = response.json()
+                    text_result = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+                    if text_result.startswith("```"):
+                        text_result = text_result.strip("`").replace("json\n", "", 1).strip()
+                    return json.loads(text_result)
+                else:
+                    last_error = f"{model} -> {response.status_code}: {response.text}"
+                    print(f"Chưa thành công ({response.status_code}), chuyển hướng...")
+            except Exception as e:
+                last_error = f"{model} -> Exception: {e}"
+                print(last_error)
+            time.sleep(3)
 
-    raise Exception(f"Tất cả model đều thất bại. Chi tiết: {last_error}")
+        wait_seconds = attempt * 15
+        print(f"Server Google đang bận, tự động đợi {wait_seconds} giây trước khi thử lại...")
+        time.sleep(wait_seconds)
+
+    raise Exception(f"Đã thử 4 vòng nhưng server Google vẫn quá tải. Chi tiết: {last_error}")
 
 def main():
     if not GEMINI_API_KEY:
