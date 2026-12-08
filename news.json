@@ -1,0 +1,90 @@
+{
+  "updated_at": "02:10 - 09/12/2026",
+  "news": [
+    {
+      "id": "tin-1",
+      "category": "Truyền thông",
+      "title": "Chiến lược truyền thông định vị thương hiệu Đà Nẵng trên toàn cầu",
+      "summary_5w1h": {
+        "who": "Thành phố Đà Nẵng kết hợp với các cơ quan báo chí và chuyên gia.",
+        "what": "Triển khai chiến lược truyền thông nhằm định vị thương hiệu thành phố trên bản đồ quốc tế.",
+        "when": "Trong 24 giờ qua.",
+        "where": "Đà Nẵng và các kênh truyền thông toàn cầu.",
+        "why": "Nhằm thu hút du khách quốc tế, nhà đầu tư và nâng cao sức cạnh tranh thương hiệu địa phương.",
+        "how": "Thông qua các buổi tham vấn, hội thảo chiến lược và đẩy mạnh quảng bá trên nền tảng số."
+      },
+      "pr_lens": "Góc nhìn Truyền thông: Đây là case study điển hình về Destination Branding (Xây dựng thương hiệu điểm đến). Việc định vị toàn cầu đòi hỏi sự đồng nhất từ thông điệp cốt lõi đến trải nghiệm thực tế, là bài học lớn về cách nhà nước phối hợp với các agency truyền thông.",
+      "critical_thinking": "Phản biện & Nghi vấn: Liệu chiến lược có quá tập trung vào quảng cáo bề nổi mà thiếu các chỉ số đo lường hiệu quả (KPIs) dài hạn về sự thay đổi nhận diện thương hiệu trong tâm trí khách quốc tế?",
+      "source_name": "Google News - Truyền thông",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjNEVm85LTJBZV9sVFVYX1AtcC1PajJqV0ttLWlMMVU1MV9WSFpOM3FrRnVfQy0yMGFIYVk0VWk4UHdpWFkyT2lKSXZzWHMwOURKTTd4d25TcHlFQXBLS1B5MWJxVEV2eGlCeGI1ckotYWFybjRzSUpYOFhOcWVhSEc4Wk9faTJ3MDBkY2JrNUdDWEM5UTBfVVpXR3JfV0dlcUlickZ6ZmZTWHN2?oc=5"
+    },
+    {
+      "id": "tin-2",
+      "category": "Công nghệ & AI",
+      "title": "Canva nâng cấp nền tảng với AI Agent thiết kế toàn diện",
+      "summary_5w1h": {
+        "who": "Nền tảng thiết kế Canva.",
+        "what": "Ra mắt AI agent mới có tên Cora, hỗ trợ thiết kế sâu trên toàn bộ hệ sinh thái công cụ của họ.",
+        "when": "Mới đây.",
+        "where": "Toàn cầu.",
+        "why": "Nhằm tối ưu hóa quy trình sáng tạo và giữ chân người dùng trong kỷ nguyên AI.",
+        "how": "Tích hợp trợ lý ảo có khả năng hiểu sâu về định dạng và công cụ để tạo ra các thiết kế chất lượng cao hơn."
+      },
+      "pr_lens": "Góc nhìn Truyền thông: Sự thay đổi này cho thấy xu hướng tích hợp AI sâu vào các công cụ sáng tạo truyền thông đại chúng. Designer không bị thay thế nhưng buộc phải học cách 'quản lý' AI agent để tối ưu hiệu suất.",
+      "critical_thinking": "Phản biện & Nghi vấn: Việc AI tự động hóa quá nhiều khâu thiết kế có dẫn đến sự bão hòa và đồng hóa về mặt thị giác trong các sản phẩm truyền thông số hay không?",
+      "source_name": "The Verge - Tech",
+      "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+      "id": "tin-3",
+      "category": "Công nghệ & AI",
+      "title": "Microsoft cảnh báo nhân loại đã mất kiểm soát đối với AI",
+      "summary_5w1h": {
+        "who": "Chủ tịch Microsoft Brad Smith.",
+        "what": "Đưa ra lời cảnh báo thẳng thắn về việc con người đang dần mất quyền kiểm soát các hệ thống AI.",
+        "when": "Thứ Ba vừa qua.",
+        "where": "Washington, DC, Mỹ.",
+        "why": "Do tốc độ phát triển quá nhanh của trí tuệ nhân tạo vượt qua khung quản <em>lý</em> và đạo đức.",
+        "how": "Phát biểu trực tiếp trước công chúng và giới chức trách để kêu gọi các biện pháp kiểm soát an toàn cấp bách."
+      },
+      "pr_lens": "Góc nhìn Truyền thông: Một động thái truyền thông mang tính 'rung chuông báo động' (Alarmist PR) từ một ông lớn công nghệ. Điều này vừa giúp Microsoft thể hiện trách nhiệm xã hội, vừa đánh động chính phủ đẩy nhanh khung pháp lý để kiềm chế đối thủ cạnh tranh.",
+      "critical_thinking": "Phản biện & Nghi vấn: Liệu đây là lời cảnh tỉnh chân thành hay một đòn chiến lược truyền thông nhằm tạo rào cản gia nhập thị trường đối với các công ty AI nhỏ hơn thông qua các quy định ngặt nghèo?",
+      "source_name": "The Verge - Tech",
+      "source_url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+      "id": "tin-4",
+      "category": "Thương hiệu",
+      "title": "TẦM NHÌN THƯƠNG HIỆU 2026 chính thức trở lại với 'Round To Unbound'",
+      "summary_5w1h": {
+        "who": "Cộng đồng và các chuyên gia ngành Marketing/Advertising tại Việt Nam.",
+        "what": "Sự kiện Tầm Nhìn Thương Hiệu 2026 khởi động với chủ đề phá vỡ vòng lặp, kiến tạo hướng đi mới.",
+        "when": "24h qua.",
+        "where": "Việt Nam.",
+        "why": "Giải quyết các bài toán bão hòa thông tin và tìm kiếm lối đi đột phá cho thương hiệu trong giai đoạn mới.",
+        "how": "Tổ chức chuỗi hoạt động thảo luận, phân tích xu hướng và chia sẻ chiến lược thương hiệu."
+      },
+      "pr_lens": "Góc nhìn Truyền thông: Chủ đề 'Phá vỡ vòng lặp' phản ánh đúng nỗi đau của ngành quảng cáo hiện tại khi người tiêu dùng ngày càng mệt mỏi với các chiến dịch rập khuôn. Đây là cơ hội để sinh viên truyền thông cập nhật các tư duy chiến dịch không theo lối mòn.",
+      "critical_thinking": "Phản biện & Nghi vấn: Các hội thảo lớn thường đưa ra nhiều khẩu hiệu truyền cảm hứng, nhưng liệu có giải pháp thực tế nào cho bài toán ngân sách eo hẹp của các thương hiệu nội địa?",
+      "source_name": "Google News - Truyền thông",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZUV6eW5HMnMxSHFTbkRmVVVtUGkwa0J2c1E3X3BlaW5PODE1ek1DUHJhdS1Bcl9QSXMzQzZ0SDVTMFdkRGJqbmZTYzRJczVHbW56b29pV3l0VVNaNHNwRDhrdXRkOHJ5TGl6TndyakxvU3U5Q2xIWUNzWnE1LVp3and6WUN6THpFZkRxNmQ1c2ZsSnk5Z3k5R3hPNmt4NTZqVlJrLVRQenBWY2JvZGpEZFc5eGh5dExjb25nZWJMUjhJUDQ0VW1nMHB6VDVRR3lsUWxhWQ?oc=5"
+    },
+    {
+      "id": "tin-5",
+      "category": "Phá bong bóng",
+      "title": "Ngại gặp bạn bè, giấu bạn đời vì thua lỗ chứng khoán",
+      "summary_5w1h": {
+        "who": "Những nhà đầu tư cá nhân thua lỗ trên thị trường chứng khoán.",
+        "what": "Hành vi trốn tránh giao tiếp xã hội, giấu giếm người thân do áp lực tài chính và tâm lý nặng nề.",
+        "when": "Trong thời gian gần đây.",
+        "where": "Việt Nam.",
+        "why": "Sự suy giảm của thị trường tài chính gây tổn thất nặng nề về tiền bạc, dẫn đến khủng hoảng tinh thần và sự xấu hổ cá nhân.",
+        "how": "Tự cách ly khỏi các mối quan hệ xã hội và tạo vỏ bọc giả tạo trước gia đình."
+      },
+      "pr_lens": "Góc nhìn Truyền thông: Hiện tượng này phản ánh mặt tối của truyền thông tài chính màu hồng trên mạng xã hội – nơi người ta chỉ khoe lãi mà giấu lỗ, tạo áp lực vô hình cho giới trẻ. Đây là đề tài tiềm năng cho các chiến dịch Social Good hoặc Content Marketing về sức khỏe tinh thần.",
+      "critical_thinking": "Phản biện & Nghi vấn: Báo chí thường xoáy sâu vào bi kịch cá nhân, nhưng hệ thống giáo dục tài chính và các nền tảng giao dịch có đang chịu trách nhiệm đầy đủ trong việc tiếp tay cho tâm lý đầu cơ cờ bạc?",
+      "source_name": "VnExpress - Kinh doanh",
+      "source_url": "https://vnexpress.net/ngai-gap-ban-be-giau-ban-doi-vi-thua-lo-chung-khoan-5153914.html"
+    }
+  ]
+}
