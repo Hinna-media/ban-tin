@@ -66,7 +66,7 @@ Trả về JSON THUẦN TÚY (mảng 5 object) theo cấu trúc:
     }
 
     # Tự động thử lần lượt các model miễn phí nếu gặp lỗi 429
-    models = ["gemini-2.5-flash-lite", "gemini-2.5-flash"]
+    models = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
     last_error = ""
 
     for model in models:
