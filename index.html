@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>THE MORNING BRIEF — Dành riêng cho Hinna (Meo Meo)</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+  <title>THE MORNING BRIEF — Ấn Bản Chuyên Sâu Cho Hinna (Meo Meo)</title>
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap](https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap)" rel="stylesheet">
   <style>
     :root {
       --bg-paper: #F7F5F0;
       --ink-primary: #141413;
-      --ink-secondary: #4A4843;
+      --ink-secondary: #3E3C37;
       --line-hair: #E2DDD2;
       --brand-navy: #162B49;
       --brand-crimson: #8E241E;
+      --brand-emerald: #1B4D3E;
     }
     body {
       background-color: var(--bg-paper);
@@ -45,7 +46,7 @@
           <div class="flex items-center gap-2 mb-1">
             <span class="inline-block w-2 h-2 rounded-full bg-[#8E241E]"></span>
             <p class="text-[11px] uppercase tracking-editorial text-[#5E5B54] font-semibold">
-              Executive Media &amp; Culture Intelligence
+              In-Depth Media &amp; Culture Intelligence
             </p>
           </div>
           <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold tracking-tight text-[#141413]">
@@ -54,7 +55,7 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-2.5">
-          <span id="updated-time" class="text-xs text-[#5E5B54] bg-[#EBE7DE] px-3 py-1.5 rounded-full font-medium mr-1">
+          <span id="updated-time" class="text-xs text-[#5E5B54] bg-[#EBE7DE] px-3.5 py-1.5 rounded-full font-medium mr-1">
             Đang đồng bộ...
           </span>
           <button onclick="openSettings()"
@@ -85,7 +86,7 @@
           </button>
         </div>
         <span id="article-count" class="hidden sm:inline text-xs font-semibold text-[#5E5B54] uppercase tracking-wider">
-          05 Briefings
+          05 Deep Briefings
         </span>
       </nav>
     </div>
@@ -99,15 +100,15 @@
         <div class="space-y-2.5 max-w-3xl">
           <div class="flex items-center gap-2.5">
             <span class="text-[11px] uppercase tracking-editorial px-2.5 py-0.5 rounded bg-white/15 text-amber-200 font-semibold">
-              Daily Note
+              Daily Editorial Note
             </span>
-            <span class="text-xs text-slate-300">Ấn bản dành riêng cho Hinna &bull; Meo Meo</span>
+            <span class="text-xs text-slate-300">Biên tập chuyên sâu dành riêng cho Hinna &bull; Meo Meo</span>
           </div>
           <h2 id="greeting-title" class="font-editorial text-2xl sm:text-3xl font-bold text-white">
             Dear Hinna (Meo Meo),
           </h2>
           <p id="daily-quote" class="text-sm sm:text-base text-slate-200 leading-relaxed italic font-light">
-            “Đừng vội tin vào bề nổi của một thông điệp truyền thông. Lợi thế của người làm nghề nằm ở khả năng đặt câu hỏi về những điều chưa được nói ra.”
+            “Đừng dừng lại ở bề nổi của một dòng tít. Giá trị của người làm truyền thông nằm ở việc nhìn thấu động cơ đằng sau câu chữ và những điều chưa được nói ra.”
           </p>
         </div>
         <button onclick="shuffleQuote()"
@@ -119,9 +120,9 @@
   </section>
 
   <!-- Nội dung chính -->
-  <main id="news-container" class="max-w-5xl w-full mx-auto px-5 sm:px-8 py-8 flex-1 space-y-10">
+  <main id="news-container" class="max-w-5xl w-full mx-auto px-5 sm:px-8 py-8 flex-1 space-y-12">
     <div class="py-20 text-center">
-      <p class="font-editorial italic text-xl text-[#8C8980]">Đang biên tập ấn bản đa nguồn...</p>
+      <p class="font-editorial italic text-xl text-[#8C8980]">Đang tải ấn bản chuyên sâu...</p>
     </div>
   </main>
 
@@ -129,7 +130,7 @@
   <footer class="border-t border-[#E2DDD2] py-8 mt-12 bg-white/50">
     <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-[#5E5B54] tracking-wide">
       <span>Curated exclusively for <strong>Hinna (Meo Meo)</strong> &bull; 07:00 AM Daily</span>
-      <span>Multi-Source Synthesis &amp; Critical Media Thinking</span>
+      <span>Full-Text Synthesis &bull; Critical Media Thinking</span>
     </div>
   </footer>
 
@@ -152,7 +153,7 @@
       <div id="chat-messages" class="p-6 overflow-y-auto flex-1 space-y-4 text-[15px] leading-relaxed">
         <div class="bg-white border border-[#E2DDD2] rounded-2xl p-4 text-[#141413] shadow-sm">
           <p class="text-[10px] uppercase tracking-editorial text-[#162B49] font-bold mb-1.5">AI Strategist</p>
-          Chào Hinna! Bạn muốn đào sâu chi tiết nào trong vụ việc này, hay cần chuẩn bị luận điểm phản biện để thảo luận trên lớp?
+          Chào Hinna! Mình đã đọc toàn bộ nội dung chi tiết của bài báo này. Bạn muốn bóc tách sâu hơn về động cơ truyền thông, hay cùng chuẩn bị luận điểm phản biện để thảo luận trên lớp?
         </div>
       </div>
 
@@ -198,9 +199,9 @@
 
     const HINNA_QUOTES = [
       "“Sự thật thường nằm ở khoảng trống giữa các tít báo. Người làm truyền thông giỏi là người biết đọc cả những gì không được viết ra.” — Dành cho Meo Meo",
-      "“Đừng để thuật toán quyết định thế giới quan của bạn. Mỗi sáng một góc nhìn mới là một lợi thế cạnh tranh thầm lặng.” — Dear Hinna",
+      "“Đừng để thuật toán quyết định thế giới quan của bạn. Mỗi sáng đọc sâu một vấn đề là một lợi thế cạnh tranh thầm lặng.” — Dear Hinna",
       "“Trong kỷ nguyên AI tạo sinh, kỹ năng đắt giá nhất của một Giám đốc Sáng tạo không phải là viết nhanh, mà là tư duy phản biện sắc bén.”",
-      "“Mọi chiến dịch PR hào nhoáng đều cần được kiểm chứng bằng dữ liệu thực tế và đạo đức nghề nghiệp.” — Note for Hinna"
+      "“Đằng sau mỗi bài báo được xuất bản đều có một mục đích truyền thông. Hãy luôn hỏi: Ai được lợi khi câu chuyện này được kể theo cách này?” — Note for Hinna"
     ];
 
     let followedIds = JSON.parse(localStorage.getItem('followed_news') || '[]');
@@ -229,7 +230,7 @@
         document.getElementById('news-container').innerHTML = `
           <div class="bg-white rounded-2xl p-12 border border-[#E2DDD2] text-center space-y-3">
             <p class="font-editorial text-2xl text-[#141413]">Chưa có dữ liệu ấn bản hôm nay</p>
-            <p class="text-sm text-[#5E5B54]">Hãy vào GitHub Actions và bấm "Run workflow" để Phóng viên AI tổng hợp bản tin mới nhé.</p>
+            <p class="text-sm text-[#5E5B54]">Hãy vào GitHub Actions và bấm "Run workflow" để Phóng viên AI đọc toàn văn và tổng hợp bản tin mới nhé.</p>
           </div>`;
       }
     }
@@ -277,6 +278,13 @@
       openChat(article);
     }
 
+    function formatDeepDive(text) {
+      if (!text) return '';
+      return text.split(/\n+/).filter(p => p.trim()).map(p =>
+        `<p class="text-[16px] text-[#1F1E1B] leading-[1.8]">${p.trim()}</p>`
+      ).join('');
+    }
+
     function renderNews() {
       const container = document.getElementById('news-container');
       if (currentFilter === 'all') currentDisplayedList = allNews;
@@ -284,7 +292,7 @@
       else if (currentFilter === 'saved') currentDisplayedList = savedArticles;
 
       document.getElementById('article-count').innerText =
-        String(currentDisplayedList.length).padStart(2, '0') + ' Briefings';
+        String(currentDisplayedList.length).padStart(2, '0') + ' Deep Briefings';
 
       if (currentDisplayedList.length === 0) {
         container.innerHTML = `<div class="bg-white rounded-2xl border border-[#E2DDD2] py-16 text-center font-editorial italic text-lg text-[#8C8980]">Chưa có bài viết nào trong chuyên mục này.</div>`;
@@ -304,7 +312,7 @@
 
         const sourcesHtml = sourcesList.map((src, sIdx) => `
           <a href="${src.url}" target="_blank"
-            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F7F5F0] hover:bg-[#141413] text-[#141413] hover:text-white border border-[#DCD6C8] text-xs font-medium transition-all">
+            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F7F5F0] hover:bg-[#141413] text-[#141413] hover:text-white border border-[#DCD6C8] text-xs font-medium transition-all">
             <span class="text-[10px] font-bold opacity-60">0${sIdx + 1}</span>
             <span>${src.name}</span>
             <span>&nearr;</span>
@@ -312,19 +320,56 @@
         `).join('');
 
         const imageBlock = item.image_url ? `
-          <div class="relative overflow-hidden rounded-xl border border-[#E2DDD2] bg-[#EBE7DE] ${isLeadStory ? 'h-64 sm:h-80' : 'h-52 sm:h-64'}">
+          <div class="relative overflow-hidden rounded-xl border border-[#E2DDD2] bg-[#EBE7DE] ${isLeadStory ? 'h-64 sm:h-80' : 'h-56 sm:h-72'}">
             <img src="${item.image_url}" alt="${item.title}"
               onerror="this.parentElement.style.display='none'"
               class="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-700">
             ${isLeadStory ? `
-              <span class="absolute top-3 left-3 px-3 py-1 rounded-md bg-[#8E241E] text-white text-[10px] uppercase tracking-editorial font-bold shadow">
-                Tiêu điểm sáng nay
+              <span class="absolute top-3.5 left-3.5 px-3.5 py-1 rounded-md bg-[#8E241E] text-white text-[10px] uppercase tracking-editorial font-bold shadow">
+                Tiêu điểm chuyên sâu
               </span>` : ''}
           </div>
         ` : '';
 
+        // Khối trích dẫn đắt giá (Pull-Quotes)
+        const quotesList = Array.isArray(item.key_quotes) ? item.key_quotes : [];
+        const quotesBlock = quotesList.length > 0 ? `
+          <div class="bg-[#FAF8F3] border-y-2 border-[#141413] py-5 px-6 space-y-4">
+            <p class="text-[11px] uppercase tracking-editorial font-bold text-[#8E241E]">
+              Phát ngôn &amp; Chi tiết đắt giá
+            </p>
+            <div class="space-y-4">
+              ${quotesList.map(q => `
+                <blockquote class="relative pl-5 border-l-2 border-[#8E241E]">
+                  <p class="font-editorial italic text-lg sm:text-xl text-[#141413] leading-relaxed">
+                    “${q.quote}”
+                  </p>
+                  <footer class="mt-1.5 text-xs font-semibold uppercase tracking-wider text-[#5E5B54]">
+                    — ${q.speaker || 'Trích từ bài viết'}
+                  </footer>
+                </blockquote>
+              `).join('')}
+            </div>
+          </div>
+        ` : '';
+
+        // Khối Mục đích & Thông điệp cốt lõi
+        const coreMessageBlock = item.core_message ? `
+          <div class="bg-[#F1F6F4] border-l-4 border-[#1B4D3E] rounded-r-xl p-5 space-y-2">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-[#1B4D3E]"></span>
+              <p class="text-xs uppercase tracking-editorial font-bold text-[#1B4D3E]">
+                Mục đích bài viết &amp; Thông điệp cốt lõi
+              </p>
+            </div>
+            <p class="text-[15.5px] text-[#163028] leading-relaxed">
+              ${item.core_message}
+            </p>
+          </div>
+        ` : '';
+
         return `
-        <article class="bg-white rounded-2xl border ${isLeadStory ? 'border-[#141413] shadow-lg' : 'border-[#E2DDD2] shadow-sm'} p-6 sm:p-8 space-y-6 transition-all">
+        <article class="bg-white rounded-2xl border ${isLeadStory ? 'border-[#141413] shadow-lg' : 'border-[#E2DDD2] shadow-sm'} p-6 sm:p-9 space-y-7 transition-all">
           
           <!-- Header chuyên mục -->
           <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#F0ECE3] pb-4">
@@ -334,8 +379,8 @@
                 ${item.category || 'Điểm tin'}
               </span>
             </div>
-            <span class="text-xs font-medium text-[#8C8980]">
-              Tổng hợp từ ${sourcesList.length} nguồn tin
+            <span class="text-xs font-medium text-[#5E5B54] bg-[#F7F5F0] px-3 py-1 rounded-full">
+              Đọc toàn văn &amp; đối chiếu từ ${sourcesList.length} nguồn
             </span>
           </div>
 
@@ -347,37 +392,50 @@
             ${imageBlock}
           </div>
 
-          <!-- Khối 1: Tóm tắt khách quan 5W1H -->
-          <div class="bg-[#FAF9F6] rounded-xl border border-[#E6E1D6] p-5 sm:p-6 space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="text-xs uppercase tracking-editorial font-bold text-[#141413]">
-                Bản chất sự việc (5W1H)
-              </span>
+          <!-- PHẦN 1: Toàn cảnh & Diễn biến chuyên sâu -->
+          ${item.deep_dive ? `
+            <div class="space-y-4 pt-1">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#141413]"></span>
+                <h3 class="text-xs uppercase tracking-editorial font-bold text-[#141413]">
+                  Toàn cảnh &amp; Diễn biến chuyên sâu
+                </h3>
+              </div>
+              <div class="space-y-4">
+                ${formatDeepDive(item.deep_dive)}
+              </div>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-[15px] leading-relaxed">
+          ` : ''}
+
+          <!-- PHẦN 2: Trích dẫn & Phát ngôn đắt giá -->
+          ${quotesBlock}
+
+          <!-- PHẦN 3: Mục đích & Thông điệp cốt lõi -->
+          ${coreMessageBlock}
+
+          <!-- PHẦN 4: Bảng tra cứu nhanh 5W1H -->
+          <div class="bg-[#FAF9F6] rounded-xl border border-[#E6E1D6] p-5 sm:p-6 space-y-4">
+            <span class="block text-xs uppercase tracking-editorial font-bold text-[#5E5B54]">
+              Tóm lược dữ kiện cốt lõi (5W1H)
+            </span>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-[14.5px] leading-relaxed">
               <div class="bg-white p-3.5 rounded-lg border border-[#ECE8DF]">
-                <span class="block text-[11px] uppercase tracking-wider font-bold text-[#8C8980] mb-1">Who &bull; Chủ thể</span>
+                <span class="block text-[10px] uppercase tracking-wider font-bold text-[#8C8980] mb-1">Who &bull; Chủ thể</span>
                 <p class="text-[#141413] font-medium">${item.summary_5w1h?.who || '—'}</p>
               </div>
               <div class="bg-white p-3.5 rounded-lg border border-[#ECE8DF]">
-                <span class="block text-[11px] uppercase tracking-wider font-bold text-[#8C8980] mb-1">When &amp; Where &bull; Bối cảnh</span>
+                <span class="block text-[10px] uppercase tracking-wider font-bold text-[#8C8980] mb-1">When &amp; Where &bull; Bối cảnh</span>
                 <p class="text-[#141413]">${item.summary_5w1h?.when || ''} &bull; ${item.summary_5w1h?.where || ''}</p>
               </div>
               <div class="bg-white p-3.5 rounded-lg border border-[#ECE8DF] md:col-span-2">
-                <span class="block text-[11px] uppercase tracking-wider font-bold text-[#8C8980] mb-1">What &amp; How &bull; Diễn biến cốt lõi</span>
-                <p class="text-[#141413] font-medium mb-1.5">${item.summary_5w1h?.what || ''}</p>
-                <p class="text-[#4A4843]">${item.summary_5w1h?.how || ''}</p>
-              </div>
-              <div class="bg-white p-3.5 rounded-lg border border-[#ECE8DF] md:col-span-2">
-                <span class="block text-[11px] uppercase tracking-wider font-bold text-[#8C8980] mb-1">Why &bull; Nguyên nhân &amp; Động cơ</span>
-                <p class="text-[#141413]">${item.summary_5w1h?.why || '—'}</p>
+                <span class="block text-[10px] uppercase tracking-wider font-bold text-[#8C8980] mb-1">Why &amp; How &bull; Động cơ &amp; Cách thức</span>
+                <p class="text-[#141413]">${item.summary_5w1h?.why || ''} — <span class="text-[#4A4843]">${item.summary_5w1h?.how || ''}</span></p>
               </div>
             </div>
           </div>
 
-          <!-- Khối 2: Phân cấp màu rõ rệt cho PR Lens và Phản biện -->
+          <!-- PHẦN 5: Phân cấp màu rõ rệt cho PR Lens và Phản biện -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <!-- Cột Chiến lược & PR (Tông Navy) -->
             <div class="bg-[#F2F5F9] border-l-4 border-[#162B49] rounded-r-xl p-5 space-y-2">
               <div class="flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-[#162B49]"></span>
@@ -390,7 +448,6 @@
               </p>
             </div>
 
-            <!-- Cột Phản biện & Nghi vấn (Tông Đỏ rượu vang) -->
             <div class="bg-[#FDF4F3] border-l-4 border-[#8E241E] rounded-r-xl p-5 space-y-2">
               <div class="flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-[#8E241E]"></span>
@@ -489,11 +546,11 @@
       chatBox.scrollTop = chatBox.scrollHeight;
 
       const contextText = currentChatArticle
-        ? `Ngữ cảnh bài báo: ${JSON.stringify(currentChatArticle)}`
+        ? `Ngữ cảnh bài báo đầy đủ: ${JSON.stringify(currentChatArticle)}`
         : `Ngữ cảnh bản tin hôm nay: ${JSON.stringify(allNews.map(a => a.title))}`;
 
       try {
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`, {
+        const res = await fetch(`[https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=$](https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=$){apiKey}`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
