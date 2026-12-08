@@ -175,4 +175,6 @@ def main():
     output = {
         "updated_at": vn_time.strftime("%H:%M - %d/%m/%Y"),
         "greeting_title": result.get("greeting_title", "Dear Hinna (Meo Meo),"),
-        "daily_quote": result.get("daily_quote", "Thông tin chỉ trở thành lợi thế khi được soi
+        "daily_quote": result.get("daily_quote", "Góc nhìn đa chiều tạo nên lợi thế."),
+        "news": result.get("articles", [])
+    }
