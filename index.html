@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>THE MORNING BRIEF — Dành riêng cho Hinna (Meo Meo)</title>
-  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
-  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
-  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-  <link href="[https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap](https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap)" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-paper: #F7F5F0;
@@ -16,7 +16,6 @@
       --line-hair: #E2DDD2;
       --brand-navy: #162B49;
       --brand-crimson: #8E241E;
-      --brand-gold: #B4690E;
     }
     body {
       background-color: var(--bg-paper);
@@ -39,7 +38,7 @@
 <body class="min-h-screen flex flex-col">
 
   <!-- Masthead / Đầu báo -->
-  <header class="border-b border-[#E2DDD2] bg-[#F7F5F0]/95 backdrop-blur-md sticky top-0 z-30 shadow-[0_2px_15px_rgba(20,20,19,0.03)]">
+  <header class="border-b border-[#E2DDD2] bg-[#F7F5F0]/95 backdrop-blur-md sticky top-0 z-30 shadow-sm">
     <div class="max-w-5xl mx-auto px-5 sm:px-8 pt-5 pb-3.5">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b-2 border-[#141413]">
         <div>
@@ -135,7 +134,7 @@
   </footer>
 
   <!-- Ngăn kéo trượt Chatbot Phản biện -->
-  <div id="chat-modal" class="fixed inset-0 bg-[#141413]/50 backdrop-blur-xs hidden justify-end z-50">
+  <div id="chat-modal" class="fixed inset-0 bg-[#141413]/50 backdrop-blur-sm hidden justify-end z-50">
     <div class="bg-[#F7F5F0] w-full max-w-lg h-full flex flex-col border-l border-[#E2DDD2] shadow-2xl">
       <div class="p-6 border-b border-[#E2DDD2] flex justify-between items-start bg-white">
         <div class="pr-4">
@@ -151,7 +150,7 @@
       </div>
 
       <div id="chat-messages" class="p-6 overflow-y-auto flex-1 space-y-4 text-[15px] leading-relaxed">
-        <div class="bg-white border border-[#E2DDD2] rounded-2xl p-4 text-[#141413] shadow-2xs">
+        <div class="bg-white border border-[#E2DDD2] rounded-2xl p-4 text-[#141413] shadow-sm">
           <p class="text-[10px] uppercase tracking-editorial text-[#162B49] font-bold mb-1.5">AI Strategist</p>
           Chào Hinna! Bạn muốn đào sâu chi tiết nào trong vụ việc này, hay cần chuẩn bị luận điểm phản biện để thảo luận trên lớp?
         </div>
@@ -169,7 +168,7 @@
   </div>
 
   <!-- Modal Cài đặt API Key -->
-  <div id="settings-modal" class="fixed inset-0 bg-[#141413]/50 backdrop-blur-xs hidden items-center justify-center z-50 p-4">
+  <div id="settings-modal" class="fixed inset-0 bg-[#141413]/50 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
     <div class="bg-white rounded-2xl border border-[#E2DDD2] w-full max-w-md p-7 shadow-2xl space-y-5">
       <div>
         <p class="text-[11px] uppercase tracking-editorial text-[#8E241E] font-bold mb-1">Configuration</p>
@@ -196,7 +195,6 @@
     let currentFilter = 'all';
     let currentDisplayedList = [];
     let currentChatArticle = null;
-    let defaultDailyQuote = "";
 
     const HINNA_QUOTES = [
       "“Sự thật thường nằm ở khoảng trống giữa các tít báo. Người làm truyền thông giỏi là người biết đọc cả những gì không được viết ra.” — Dành cho Meo Meo",
@@ -223,7 +221,6 @@
           document.getElementById('greeting-title').innerText = data.greeting_title;
         }
         if (data.daily_quote) {
-          defaultDailyQuote = data.daily_quote;
           document.getElementById('daily-quote').innerText = data.daily_quote;
         }
         allNews = data.news || [];
@@ -301,7 +298,6 @@
         const isLeadStory = idx === 0 && currentFilter === 'all';
         const indexNum = String(idx + 1).padStart(2, '0');
 
-        // Tương thích cả dữ liệu đa nguồn mới (sources[]) và dữ liệu cũ (source_url)
         const sourcesList = Array.isArray(item.sources) && item.sources.length > 0
           ? item.sources
           : (item.source_url ? [{ name: item.source_name || 'Nguồn báo', url: item.source_url }] : []);
@@ -351,7 +347,7 @@
             ${imageBlock}
           </div>
 
-          <!-- Khối 1: Tóm tắt khách quan 5W1H (Cỡ chữ lớn dễ đọc) -->
+          <!-- Khối 1: Tóm tắt khách quan 5W1H -->
           <div class="bg-[#FAF9F6] rounded-xl border border-[#E6E1D6] p-5 sm:p-6 space-y-4">
             <div class="flex items-center justify-between">
               <span class="text-xs uppercase tracking-editorial font-bold text-[#141413]">
@@ -445,7 +441,6 @@
       }).join('');
     }
 
-    // Logic Drawer Chatbot & Cài đặt
     function openSettings() {
       document.getElementById('api-key-input').value = localStorage.getItem('user_gemini_key') || '';
       document.getElementById('settings-modal').classList.replace('hidden', 'flex');
@@ -498,7 +493,7 @@
         : `Ngữ cảnh bản tin hôm nay: ${JSON.stringify(allNews.map(a => a.title))}`;
 
       try {
-        const res = await fetch(`[https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=$](https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=$){apiKey}`, {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -508,7 +503,7 @@
         const data = await res.json();
         const reply = data.candidates?.[0]?.content?.parts?.[0]?.text || 'Xin lỗi Hinna, mình chưa nhận được phản hồi.';
         document.getElementById(loadingId).outerHTML = `
-          <div class="bg-white border border-[#E2DDD2] rounded-2xl p-4 mr-8 text-[#141413] whitespace-pre-wrap shadow-2xs">
+          <div class="bg-white border border-[#E2DDD2] rounded-2xl p-4 mr-8 text-[#141413] whitespace-pre-wrap shadow-sm">
             <p class="text-[10px] uppercase tracking-editorial text-[#8E241E] font-bold mb-1.5">AI Strategist</p>
             ${reply}
           </div>`;
