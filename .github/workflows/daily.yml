@@ -1,0 +1,38 @@
+name: Cap Nhat Ban Tin 7h Sang
+
+on:
+  schedule:
+    # 00:00 UTC tương đương 07:00 sáng giờ Việt Nam
+    - cron: '0 0 * * *'
+  workflow_dispatch: # Cho phép bấm nút chạy thủ công bất cứ lúc nào
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lay code tu kho GitHub
+        uses: actions/checkout@v4
+
+      - name: Cai dat Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cai thu vien can thiet
+        run: pip install requests feedparser
+
+      - name: Chay Phong vien AI
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python update_news.py
+
+      - name: Luu file news.json moi len GitHub
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "AI News Agent"
+          git add news.json
+          git commit -m "Cap nhat ban tin sang" || exit 0
+          git push
