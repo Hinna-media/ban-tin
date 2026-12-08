@@ -3,25 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>THE MORNING BRIEF — Bản Tin Chiến Lược & Truyền Thông</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <title>THE MORNING BRIEF — Dành riêng cho Hinna (Meo Meo)</title>
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap](https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap)" rel="stylesheet">
   <style>
     :root {
-      --bg-paper: #FAF9F6;
-      --bg-card: #FFFFFF;
+      --bg-paper: #F7F5F0;
       --ink-primary: #141413;
-      --ink-secondary: #57554F;
-      --ink-muted: #8C8980;
-      --line-hair: #E6E2D8;
-      --accent-crimson: #8B261D;
+      --ink-secondary: #4A4843;
+      --line-hair: #E2DDD2;
+      --brand-navy: #162B49;
+      --brand-crimson: #8E241E;
+      --brand-gold: #B4690E;
     }
     body {
       background-color: var(--bg-paper);
       color: var(--ink-primary);
       font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 16px;
       -webkit-font-smoothing: antialiased;
     }
     .font-editorial {
@@ -30,386 +31,152 @@
     .tracking-editorial {
       letter-spacing: 0.14em;
     }
-    /* Custom scrollbar tinh tế */
-    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar { width: 6px; }
     ::-webkit-scrollbar-track { background: var(--bg-paper); }
-    ::-webkit-scrollbar-thumb { background: #D1CDC2; }
+    ::-webkit-scrollbar-thumb { background: #C8C2B6; border-radius: 3px; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
   <!-- Masthead / Đầu báo -->
-  <header class="border-b border-[#E6E2D8] bg-[#FAF9F6]/95 backdrop-blur-sm sticky top-0 z-20">
-    <div class="max-w-5xl mx-auto px-5 sm:px-8 pt-6 pb-4">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-[#141413]">
+  <header class="border-b border-[#E2DDD2] bg-[#F7F5F0]/95 backdrop-blur-md sticky top-0 z-30 shadow-[0_2px_15px_rgba(20,20,19,0.03)]">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 pt-5 pb-3.5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b-2 border-[#141413]">
         <div>
-          <p class="text-[10px] uppercase tracking-editorial text-[#8C8980] font-medium mb-1.5">
-            Executive Intelligence &bull; Media &amp; Culture
-          </p>
-          <h1 class="font-editorial text-3xl sm:text-4xl font-semibold tracking-tight text-[#141413]">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="inline-block w-2 h-2 rounded-full bg-[#8E241E]"></span>
+            <p class="text-[11px] uppercase tracking-editorial text-[#5E5B54] font-semibold">
+              Executive Media &amp; Culture Intelligence
+            </p>
+          </div>
+          <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold tracking-tight text-[#141413]">
             The Morning Brief
           </h1>
         </div>
-        <div class="flex flex-wrap items-center gap-3 text-xs">
-          <span id="updated-time" class="text-[#57554F] italic font-editorial text-sm mr-2">
-            Đang đồng bộ ấn bản...
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span id="updated-time" class="text-xs text-[#5E5B54] bg-[#EBE7DE] px-3 py-1.5 rounded-full font-medium mr-1">
+            Đang đồng bộ...
           </span>
           <button onclick="openSettings()"
-            class="px-3.5 py-2 border border-[#141413]/30 text-[#141413] hover:border-[#141413] transition uppercase tracking-wider text-[10px] font-medium">
-            API Key
+            class="px-4 py-2.5 rounded-xl border border-[#141413]/25 bg-white text-[#141413] hover:border-[#141413] hover:shadow-sm transition-all text-xs font-semibold tracking-wide flex items-center gap-1.5">
+            <span>&#9881;</span> API Key
           </button>
           <button onclick="openChat(null)"
-            class="px-4 py-2 bg-[#141413] text-[#FAF9F6] hover:bg-[#2E2D2A] transition uppercase tracking-wider text-[10px] font-medium">
-            Trợ lý Phản biện
+            class="px-5 py-2.5 rounded-xl bg-[#141413] text-[#F7F5F0] hover:bg-[#8E241E] hover:shadow-md active:scale-[0.98] transition-all text-xs font-semibold tracking-wide flex items-center gap-2">
+            <span>&#10022;</span> Trợ lý Phản biện
           </button>
         </div>
       </div>
 
       <!-- Thanh điều hướng chuyên mục -->
-      <nav class="flex items-center justify-between pt-3.5 text-xs">
-        <div class="flex gap-6 sm:gap-8">
+      <nav class="flex items-center justify-between pt-3">
+        <div class="flex gap-2 sm:gap-3">
           <button onclick="setFilter('all')" id="tab-all"
-            class="pb-1.5 border-b border-[#141413] text-[#141413] font-medium uppercase tracking-wider text-[11px]">
+            class="px-4 py-1.5 rounded-lg bg-[#141413] text-white font-semibold text-xs tracking-wide transition-all">
             Ấn bản hôm nay
           </button>
           <button onclick="setFilter('followed')" id="tab-followed"
-            class="pb-1.5 border-b border-transparent text-[#8C8980] hover:text-[#141413] transition uppercase tracking-wider text-[11px]">
-            Đang theo dõi
+            class="px-4 py-1.5 rounded-lg text-[#5E5B54] hover:bg-[#EBE7DE] hover:text-[#141413] font-medium text-xs tracking-wide transition-all">
+            &#9733; Đang theo dõi
           </button>
           <button onclick="setFilter('saved')" id="tab-saved"
-            class="pb-1.5 border-b border-transparent text-[#8C8980] hover:text-[#141413] transition uppercase tracking-wider text-[11px]">
-            Kho Case Study
+            class="px-4 py-1.5 rounded-lg text-[#5E5B54] hover:bg-[#EBE7DE] hover:text-[#141413] font-medium text-xs tracking-wide transition-all">
+            &#128214; Kho Case Study
           </button>
         </div>
-        <span id="article-count" class="hidden sm:inline text-[11px] text-[#8C8980] uppercase tracking-wider">
+        <span id="article-count" class="hidden sm:inline text-xs font-semibold text-[#5E5B54] uppercase tracking-wider">
           05 Briefings
         </span>
       </nav>
     </div>
   </header>
 
+  <!-- Khối Cá nhân hóa: Lời chào & Quote cho Hinna / Meo Meo -->
+  <section class="max-w-5xl w-full mx-auto px-5 sm:px-8 pt-8">
+    <div class="bg-[#162B49] text-[#F7F5F0] rounded-2xl p-6 sm:p-8 shadow-md relative overflow-hidden">
+      <div class="absolute -right-10 -top-10 w-44 h-44 rounded-full bg-white/5 pointer-events-none"></div>
+      <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div class="space-y-2.5 max-w-3xl">
+          <div class="flex items-center gap-2.5">
+            <span class="text-[11px] uppercase tracking-editorial px-2.5 py-0.5 rounded bg-white/15 text-amber-200 font-semibold">
+              Daily Note
+            </span>
+            <span class="text-xs text-slate-300">Ấn bản dành riêng cho Hinna &bull; Meo Meo</span>
+          </div>
+          <h2 id="greeting-title" class="font-editorial text-2xl sm:text-3xl font-bold text-white">
+            Dear Hinna (Meo Meo),
+          </h2>
+          <p id="daily-quote" class="text-sm sm:text-base text-slate-200 leading-relaxed italic font-light">
+            “Đừng vội tin vào bề nổi của một thông điệp truyền thông. Lợi thế của người làm nghề nằm ở khả năng đặt câu hỏi về những điều chưa được nói ra.”
+          </p>
+        </div>
+        <button onclick="shuffleQuote()"
+          class="self-start md:self-center shrink-0 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-semibold text-white transition-all flex items-center gap-2">
+          <span>&#8635;</span> Đổi góc nhìn sáng nay
+        </button>
+      </div>
+    </div>
+  </section>
+
   <!-- Nội dung chính -->
-  <main id="news-container" class="max-w-5xl w-full mx-auto px-5 sm:px-8 py-10 flex-1 divide-y divide-[#E6E2D8]">
+  <main id="news-container" class="max-w-5xl w-full mx-auto px-5 sm:px-8 py-8 flex-1 space-y-10">
     <div class="py-20 text-center">
-      <p class="font-editorial italic text-lg text-[#8C8980]">Đang biên tập bản tin sáng...</p>
+      <p class="font-editorial italic text-xl text-[#8C8980]">Đang biên tập ấn bản đa nguồn...</p>
     </div>
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-[#E6E2D8] py-8 mt-12">
-    <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row justify-between items-center gap-2 text-[11px] text-[#8C8980] uppercase tracking-editorial">
-      <span>Curated by AI Newsroom Agent &bull; 07:00 AM Daily</span>
-      <span>Critical Thinking &amp; Strategic Communications</span>
+  <footer class="border-t border-[#E2DDD2] py-8 mt-12 bg-white/50">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-[#5E5B54] tracking-wide">
+      <span>Curated exclusively for <strong>Hinna (Meo Meo)</strong> &bull; 07:00 AM Daily</span>
+      <span>Multi-Source Synthesis &amp; Critical Media Thinking</span>
     </div>
   </footer>
 
-  <!-- Ngăn kéo trượt Chatbot Phản biện (Slide-over Drawer) -->
-  <div id="chat-modal" class="fixed inset-0 bg-[#141413]/40 backdrop-blur-[2px] hidden justify-end z-50">
-    <div class="bg-[#FAF9F6] w-full max-w-md h-full flex flex-col border-l border-[#E6E2D8] shadow-2xl">
-      <div class="p-6 border-b border-[#E6E2D8] flex justify-between items-start bg-white">
+  <!-- Ngăn kéo trượt Chatbot Phản biện -->
+  <div id="chat-modal" class="fixed inset-0 bg-[#141413]/50 backdrop-blur-xs hidden justify-end z-50">
+    <div class="bg-[#F7F5F0] w-full max-w-lg h-full flex flex-col border-l border-[#E2DDD2] shadow-2xl">
+      <div class="p-6 border-b border-[#E2DDD2] flex justify-between items-start bg-white">
         <div class="pr-4">
-          <p class="text-[10px] uppercase tracking-editorial text-[#8B261D] font-semibold mb-1">
-            Editorial Dialogue
+          <p class="text-[11px] uppercase tracking-editorial text-[#8E241E] font-bold mb-1">
+            Critical Dialogue Desk
           </p>
-          <h2 class="font-editorial text-xl font-semibold text-[#141413]">Trợ lý Phản biện</h2>
-          <p id="chat-context-label" class="text-xs text-[#57554F] mt-1 line-clamp-2">
-            Đặt câu hỏi đào sâu hoặc phản biện góc nhìn truyền thông.
+          <h2 class="font-editorial text-2xl font-bold text-[#141413]">Trợ lý Phản biện</h2>
+          <p id="chat-context-label" class="text-xs text-[#5E5B54] mt-1 line-clamp-2">
+            Cùng Hinna bóc tách góc khuất truyền thông và kiểm chứng đa chiều.
           </p>
         </div>
-        <button onclick="closeChat()" class="text-[#8C8980] hover:text-[#141413] text-2xl leading-none">&times;</button>
+        <button onclick="closeChat()" class="w-9 h-9 rounded-full bg-[#F7F5F0] hover:bg-[#141413] hover:text-white flex items-center justify-center text-xl transition">&times;</button>
       </div>
 
-      <div id="chat-messages" class="p-6 overflow-y-auto flex-1 space-y-4 text-sm leading-relaxed">
-        <div class="bg-white border border-[#E6E2D8] p-4 text-[#141413]">
-          <p class="text-[10px] uppercase tracking-editorial text-[#8C8980] mb-1.5">AI Desk</p>
-          Chào bạn. Bạn muốn bóc tách thêm góc khuất nào của sự việc này, hay cần chuẩn bị luận điểm phản biện để thảo luận trên lớp?
+      <div id="chat-messages" class="p-6 overflow-y-auto flex-1 space-y-4 text-[15px] leading-relaxed">
+        <div class="bg-white border border-[#E2DDD2] rounded-2xl p-4 text-[#141413] shadow-2xs">
+          <p class="text-[10px] uppercase tracking-editorial text-[#162B49] font-bold mb-1.5">AI Strategist</p>
+          Chào Hinna! Bạn muốn đào sâu chi tiết nào trong vụ việc này, hay cần chuẩn bị luận điểm phản biện để thảo luận trên lớp?
         </div>
       </div>
 
-      <form onsubmit="sendMessage(event)" class="p-4 border-t border-[#E6E2D8] bg-white flex gap-2">
-        <input id="chat-input" type="text" placeholder="Đặt câu hỏi phản biện..." required
-          class="flex-1 px-3.5 py-2.5 text-sm bg-[#FAF9F6] border border-[#E6E2D8] focus:outline-none focus:border-[#141413]">
+      <form onsubmit="sendMessage(event)" class="p-4 border-t border-[#E2DDD2] bg-white flex gap-2.5">
+        <input id="chat-input" type="text" placeholder="Đặt câu hỏi phản biện cho AI..." required
+          class="flex-1 px-4 py-3 text-sm bg-[#F7F5F0] border border-[#E2DDD2] rounded-xl focus:outline-none focus:border-[#141413]">
         <button type="submit"
-          class="px-5 py-2.5 bg-[#141413] text-[#FAF9F6] text-xs uppercase tracking-wider font-medium hover:bg-[#2E2D2A] transition">
-          Gửi
+          class="px-5 py-3 rounded-xl bg-[#141413] text-white text-xs uppercase tracking-wider font-bold hover:bg-[#8E241E] transition">
+          Gửi &rarr;
         </button>
       </form>
     </div>
   </div>
 
   <!-- Modal Cài đặt API Key -->
-  <div id="settings-modal" class="fixed inset-0 bg-[#141413]/40 backdrop-blur-[2px] hidden items-center justify-center z-50 p-4">
-    <div class="bg-[#FAF9F6] border border-[#141413] w-full max-w-md p-7 shadow-2xl space-y-5">
+  <div id="settings-modal" class="fixed inset-0 bg-[#141413]/50 backdrop-blur-xs hidden items-center justify-center z-50 p-4">
+    <div class="bg-white rounded-2xl border border-[#E2DDD2] w-full max-w-md p-7 shadow-2xl space-y-5">
       <div>
-        <p class="text-[10px] uppercase tracking-editorial text-[#8C8980] mb-1">Configuration</p>
-        <h2 class="font-editorial text-2xl font-semibold text-[#141413]">Kết nối Gemini API</h2>
+        <p class="text-[11px] uppercase tracking-editorial text-[#8E241E] font-bold mb-1">Configuration</p>
+        <h2 class="font-editorial text-2xl font-bold text-[#141413]">Kết nối Gemini API</h2>
       </div>
-      <p class="text-xs text-[#57554F] leading-relaxed">
-        Mã khóa được lưu cục bộ trên trình duyệt của riêng bạn (<code class="text-[#141413]">localStorage</code>) để kích hoạt tính năng đối thoại trực tiếp trên từng bài viết.
+      <p class="text-sm text-[#4A4843] leading-relaxed">
+        Mã khóa chỉ lưu cục bộ trên trình duyệt của Hinna (<code class="bg-[#F7F5F0] px-1.5 py-0.5 rounded text-[#141413]">localStorage</code>) để kích hoạt hộp thoại phản biện.
       </p>
-      <input id="api-key-input" type="password" placeholder="Dán Gemini API Key của bạn..."
-        class="w-full px-3.5 py-2.5 text-sm bg-white border border-[#E6E2D8] focus:outline-none focus:border-[#141413]">
-      <div class="flex justify-end gap-3 pt-2">
-        <button onclick="closeSettings()" class="px-4 py-2 text-xs uppercase tracking-wider text-[#57554F] hover:text-[#141413]">
-          Đóng
-        </button>
-        <button onclick="saveApiKey()" class="px-5 py-2 text-xs uppercase tracking-wider bg-[#141413] text-[#FAF9F6] font-medium">
-          Lưu cấu hình
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    let allNews = [];
-    let currentFilter = 'all';
-    let currentDisplayedList = [];
-    let currentChatArticle = null;
-
-    let followedIds = JSON.parse(localStorage.getItem('followed_news') || '[]');
-    let savedArticles = JSON.parse(localStorage.getItem('saved_case_studies') || '[]');
-
-    async function loadNews() {
-      try {
-        const res = await fetch('./news.json?t=' + new Date().getTime());
-        if (!res.ok) throw new Error('Chưa có file news.json');
-        const data = await res.json();
-        document.getElementById('updated-time').innerText = 'Cập nhật: ' + data.updated_at;
-        allNews = data.news || [];
-        renderNews();
-      } catch (err) {
-        document.getElementById('news-container').innerHTML = `
-          <div class="py-16 text-center space-y-3">
-            <p class="font-editorial text-xl text-[#141413]">Chưa có dữ liệu ấn bản hôm nay</p>
-            <p class="text-xs text-[#57554F]">Hãy chạy workflow trên GitHub Actions để tạo dữ liệu lần đầu.</p>
-          </div>`;
-      }
-    }
-
-    function setFilter(filter) {
-      currentFilter = filter;
-      ['all', 'followed', 'saved'].forEach(t => {
-        const btn = document.getElementById('tab-' + t);
-        if (t === filter) {
-          btn.className = 'pb-1.5 border-b border-[#141413] text-[#141413] font-medium uppercase tracking-wider text-[11px]';
-        } else {
-          btn.className = 'pb-1.5 border-b border-transparent text-[#8C8980] hover:text-[#141413] transition uppercase tracking-wider text-[11px]';
-        }
-      });
-      renderNews();
-    }
-
-    function toggleFollowByIndex(idx) {
-      const article = currentDisplayedList[idx];
-      if (!article) return;
-      if (followedIds.includes(article.title)) {
-        followedIds = followedIds.filter(item => item !== article.title);
-      } else {
-        followedIds.push(article.title);
-      }
-      localStorage.setItem('followed_news', JSON.stringify(followedIds));
-      renderNews();
-    }
-
-    function toggleSaveByIndex(idx) {
-      const article = currentDisplayedList[idx];
-      if (!article) return;
-      const exists = savedArticles.some(a => a.title === article.title);
-      if (exists) {
-        savedArticles = savedArticles.filter(a => a.title !== article.title);
-      } else {
-        savedArticles.unshift(article);
-      }
-      localStorage.setItem('saved_case_studies', JSON.stringify(savedArticles));
-      renderNews();
-    }
-
-    function openChatByIndex(idx) {
-      const article = currentDisplayedList[idx] || null;
-      openChat(article);
-    }
-
-    function renderNews() {
-      const container = document.getElementById('news-container');
-      if (currentFilter === 'all') currentDisplayedList = allNews;
-      else if (currentFilter === 'followed') currentDisplayedList = allNews.filter(a => followedIds.includes(a.title));
-      else if (currentFilter === 'saved') currentDisplayedList = savedArticles;
-
-      document.getElementById('article-count').innerText =
-        String(currentDisplayedList.length).padStart(2, '0') + ' Briefings';
-
-      if (currentDisplayedList.length === 0) {
-        container.innerHTML = `<div class="py-20 text-center font-editorial italic text-[#8C8980]">Chưa có bài viết nào trong chuyên mục này.</div>`;
-        return;
-      }
-
-      container.innerHTML = currentDisplayedList.map((item, idx) => {
-        const isFollowed = followedIds.includes(item.title);
-        const isSaved = savedArticles.some(a => a.title === item.title);
-        const isWildcard = item.category && item.category.toLowerCase().includes('phá bong bóng');
-        const indexNum = String(idx + 1).padStart(2, '0');
-
-        return `
-        <article class="py-10 first:pt-2 space-y-6">
-          <!-- Meta top -->
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-3">
-              <span class="font-editorial italic text-lg text-[#8C8980]">${indexNum}.</span>
-              <span class="text-[10px] uppercase tracking-editorial font-semibold ${isWildcard ? 'text-[#8B261D]' : 'text-[#57554F]'}">
-                ${item.category || 'Điểm tin'}
-              </span>
-            </div>
-            <a href="${item.source_url}" target="_blank"
-              class="text-[11px] uppercase tracking-wider text-[#57554F] hover:text-[#141413] border-b border-transparent hover:border-[#141413] transition">
-              Nguồn: ${item.source_name || 'Bài gốc'} &nearr;
-            </a>
-          </div>
-
-          <!-- Tiêu đề lớn chuẩn tạp chí -->
-          <h2 class="font-editorial text-2xl sm:text-3xl font-semibold text-[#141413] leading-snug">
-            ${item.title}
-          </h2>
-
-          <!-- Bảng cấu trúc 5W1H -->
-          <div class="grid grid-cols-1 md:grid-cols-3 border-t border-b border-[#E6E2D8] divide-y md:divide-y-0 md:divide-x divide-[#E6E2D8] bg-white">
-            <div class="p-4 space-y-2.5 text-xs leading-relaxed">
-              <div>
-                <span class="block text-[10px] uppercase tracking-editorial text-[#8C8980]">Who &bull; Chủ thể</span>
-                <span class="text-[#141413]">${item.summary_5w1h?.who || '—'}</span>
-              </div>
-              <div class="pt-2 border-t border-[#F2EFE9]">
-                <span class="block text-[10px] uppercase tracking-editorial text-[#8C8980]">When &amp; Where</span>
-                <span class="text-[#57554F]">${item.summary_5w1h?.when || ''} &bull; ${item.summary_5w1h?.where || ''}</span>
-              </div>
-            </div>
-            <div class="p-4 space-y-2 text-xs leading-relaxed">
-              <span class="block text-[10px] uppercase tracking-editorial text-[#8C8980]">What &amp; How &bull; Diễn biến</span>
-              <p class="text-[#141413] font-medium">${item.summary_5w1h?.what || ''}</p>
-              <p class="text-[#57554F]">${item.summary_5w1h?.how || ''}</p>
-            </div>
-            <div class="p-4 space-y-2 text-xs leading-relaxed">
-              <span class="block text-[10px] uppercase tracking-editorial text-[#8C8980]">Why &bull; Bản chất &amp; Động cơ</span>
-              <p class="text-[#141413]">${item.summary_5w1h?.why || '—'}</p>
-            </div>
-          </div>
-
-          <!-- 2 Cột phân tích chuyên sâu: Góc nhìn PR & Phản biện -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-1">
-            <div class="border-l-2 border-[#141413] pl-4 space-y-1.5">
-              <p class="text-[10px] uppercase tracking-editorial font-semibold text-[#141413]">
-                Góc nhìn Chiến lược &amp; PR
-              </p>
-              <p class="text-sm text-[#3A3935] leading-relaxed">
-                ${item.pr_lens || ''}
-              </p>
-            </div>
-
-            <div class="border-l-2 border-[#8B261D] pl-4 space-y-1.5">
-              <p class="text-[10px] uppercase tracking-editorial font-semibold text-[#8B261D]">
-                Phản biện &amp; Nghi vấn
-              </p>
-              <p class="text-sm text-[#3A3935] leading-relaxed">
-                ${item.critical_thinking || ''}
-              </p>
-            </div>
-          </div>
-
-          <!-- Thanh tác vụ tối giản -->
-          <div class="pt-3 flex flex-wrap items-center justify-between gap-3">
-            <div class="flex items-center gap-4 text-[11px] uppercase tracking-wider">
-              <button onclick="toggleFollowByIndex(${idx})"
-                class="py-1 transition ${isFollowed ? 'text-[#141413] font-semibold underline underline-offset-4' : 'text-[#8C8980] hover:text-[#141413]'}">
-                ${isFollowed ? '&#9733; Đang theo dõi' : '&#9734; Theo dõi diễn biến'}
-              </button>
-              <button onclick="toggleSaveByIndex(${idx})"
-                class="py-1 transition ${isSaved ? 'text-[#8B261D] font-semibold underline underline-offset-4' : 'text-[#8C8980] hover:text-[#141413]'}">
-                ${isSaved ? '&#10003; Đã lưu Case Study' : '+ Lưu Case Study'}
-              </button>
-            </div>
-
-            <button onclick="openChatByIndex(${idx})"
-              class="text-[11px] uppercase tracking-wider font-medium px-3.5 py-1.5 border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-[#FAF9F6] transition">
-              Đối thoại &amp; Phản biện &rarr;
-            </button>
-          </div>
-        </article>`;
-      }).join('');
-    }
-
-    // Logic Drawer Chatbot & Cài đặt
-    function openSettings() {
-      document.getElementById('api-key-input').value = localStorage.getItem('user_gemini_key') || '';
-      document.getElementById('settings-modal').classList.replace('hidden', 'flex');
-    }
-    function closeSettings() {
-      document.getElementById('settings-modal').classList.replace('flex', 'hidden');
-    }
-    function saveApiKey() {
-      localStorage.setItem('user_gemini_key', document.getElementById('api-key-input').value.trim());
-      closeSettings();
-    }
-
-    function openChat(article) {
-      currentChatArticle = article;
-      document.getElementById('chat-context-label').innerText = article
-        ? 'Chủ đề: ' + article.title
-        : 'Toàn bộ ấn bản ngày hôm nay';
-      document.getElementById('chat-modal').classList.replace('hidden', 'flex');
-    }
-    function closeChat() {
-      document.getElementById('chat-modal').classList.replace('flex', 'hidden');
-    }
-
-    async function sendMessage(e) {
-      e.preventDefault();
-      const apiKey = localStorage.getItem('user_gemini_key');
-      if (!apiKey) {
-        alert('Bạn hãy bấm nút "API Key" ở góc trên để dán Gemini API Key trước nhé.');
-        openSettings();
-        return;
-      }
-
-      const input = document.getElementById('chat-input');
-      const question = input.value.trim();
-      if (!question) return;
-      input.value = '';
-
-      const chatBox = document.getElementById('chat-messages');
-      chatBox.innerHTML += `
-        <div class="bg-[#141413] text-[#FAF9F6] p-4 ml-8 text-sm">
-          <p class="text-[10px] uppercase tracking-editorial text-[#8C8980] mb-1">Bạn</p>
-          ${question}
-        </div>`;
-      const loadingId = 'load-' + Date.now();
-      chatBox.innerHTML += `<div id="${loadingId}" class="bg-white border border-[#E6E2D8] p-4 mr-8 font-editorial italic text-[#8C8980]">Đang phân tích...</div>`;
-      chatBox.scrollTop = chatBox.scrollHeight;
-
-      const contextText = currentChatArticle
-        ? `Ngữ cảnh bài báo: ${JSON.stringify(currentChatArticle)}`
-        : `Ngữ cảnh bản tin hôm nay: ${JSON.stringify(allNews.map(a => a.title))}`;
-
-      try {
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: `Bạn là Giám đốc Chiến lược Truyền thông đang cố vấn cho sinh viên Truyền thông đa phương tiện. Trả lời sắc sảo, có tư duy phản biện, ngắn gọn bằng tiếng Việt.\n${contextText}\nCâu hỏi: ${question}` }] }]
-          })
-        });
-        const data = await res.json();
-        const reply = data.candidates?.[0]?.content?.parts?.[0]?.text || 'Xin lỗi, mình không nhận được phản hồi.';
-        document.getElementById(loadingId).outerHTML = `
-          <div class="bg-white border border-[#E6E2D8] p-4 mr-8 text-[#141413] whitespace-pre-wrap">
-            <p class="text-[10px] uppercase tracking-editorial text-[#8B261D] font-semibold mb-1.5">AI Desk</p>
-            ${reply}
-          </div>`;
-      } catch (err) {
-        document.getElementById(loadingId).innerText = 'Lỗi kết nối API. Hãy kiểm tra lại API Key của bạn.';
-      }
-      chatBox.scrollTop = chatBox.scrollHeight;
-    }
-
-    loadNews();
-  </script>
-</body>
-</html>
+      <input id="api-key-input" type="password" placeholder="Dán Gemini API Key của bạn vào đây..."
+        class="w-full px-4 py-3 text-sm bg-[#F7F5F0] border border-[#E2
