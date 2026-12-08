@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bản Tin Sáng — Góc Nhìn Truyền Thông</title>
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-20">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 class="text-xl font-bold tracking-tight text-slate-900">Bản Tin Sáng 7:00</h1>
+        <p id="updated-time" class="text-xs text-slate-500">Đang tải bản tin mới nhất...</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="openSettings()" class="text-xs px-3 py-1.5 rounded-lg border border-slate-300 hover:bg-slate-100 font-medium">
+          Cài đặt API Chat
+        </button>
+        <button onclick="openChat(null)" class="text-xs px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-slate-700 font-medium">
+          Hỏi AI
+        </button>
+      </div>
+    </div>
+
+    <!-- Tabs lọc tin -->
+    <div class="max-w-4xl mx-auto px-4 flex gap-4 text-sm font-medium border-t border-slate-100">
+      <button onclick="setFilter('all')" id="tab-all" class="py-2.5 border-b-2 border-slate-900 text-slate-900">Tất cả hôm nay</button>
+      <button onclick="setFilter('followed')" id="tab-followed" class="py-2.5 border-b-2 border-transparent text-slate-500 hover:text-slate-800">Đang quan tâm</button>
+      <button onclick="setFilter('saved')" id="tab-saved" class="py-2.5 border-b-2 border-transparent text-slate-500 hover:text-slate-800">Kho Case Study</button>
+    </div>
+  </header>
+
+  <!-- Nội dung chính -->
+  <main id="news-container" class="max-w-4xl mx-auto px-4 py-6 space-y-6">
+    <p class="text-center text-slate-400 py-10">Đang tải dữ liệu...</p>
+  </main>
+
+  <!-- Modal Chatbot -->
+  <div id="chat-modal" class="fixed inset-0 bg-black/40 hidden items-center justify-center z-50 p-4">
+    <div class="bg-white rounded-2xl w-full max-w-lg flex flex-col max-h-[85vh] shadow-xl overflow-hidden">
+      <div class="p-4 border-b border-slate-200 flex justify-between items-center bg-slate-50">
+        <div>
+          <h2 class="font-bold text-slate-900 text-sm">Trợ lý AI phản biện & giải đáp</h2>
+          <p id="chat-context-label" class="text-xs text-slate-500 truncate max-w-xs">Hỏi bất cứ điều gì về tin tức hôm nay</p>
+        </div>
+        <button onclick="closeChat()" class="text-slate-400 hover:text-slate-700 text-lg font-bold">&times;</button>
+      </div>
+      <div id="chat-messages" class="p-4 overflow-y-auto flex-1 space-y-3 text-sm bg-white">
+        <div class="bg-slate-100 p-3 rounded-xl text-slate-700">
+          Chào bạn! Bạn muốn đào sâu chi tiết nào, hay muốn mình cùng phản biện thêm về tin này?
+        </div>
+      </div>
+      <form onsubmit="sendMessage(event)" class="p-3 border-t border-slate-200 flex gap-2 bg-slate-50">
+        <input id="chat-input" type="text" placeholder="Nhập câu hỏi của bạn..." required
+          class="flex-1 px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:border-slate-900">
+        <button type="submit" class="px-4 py-2 bg-slate-900 text-white text-sm font-medium rounded-xl hover:bg-slate-700">Gửi</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Cài đặt API Key -->
+  <div id="settings-modal" class="fixed inset-0 bg-black/40 hidden items-center justify-center z-50 p-4">
+    <div class="bg-white rounded-2xl w-full max-w-md p-5 shadow-xl space-y-4">
+      <h2 class="font-bold text-slate-900">Cài đặt Gemini API Key cho Chatbot</h2>
+      <p class="text-xs text-slate-500">Key chỉ lưu trên trình duyệt của riêng bạn (localStorage), không gửi đi đâu khác.</p>
+      <input id="api-key-input" type="password" placeholder="Dán Gemini API Key của bạn vào đây..."
+        class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl">
+      <div class="flex justify-end gap-2">
+        <button onclick="closeSettings()" class="px-3 py-1.5 text-sm text-slate-600">Hủy</button>
+        <button onclick="saveApiKey()" class="px-4 py-1.5 text-sm bg-slate-900 text-white rounded-xl">Lưu Key</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let allNews = [];
+    let currentFilter = 'all';
+    let currentChatArticle = null;
+
+    // Lấy danh sách đã bấm Quan tâm / Lưu Case Study từ trình duyệt
+    let followedIds = JSON.parse(localStorage.getItem('followed_news') || '[]');
+    let savedArticles = JSON.parse(localStorage.getItem('saved_case_studies') || '[]');
+
+    async function loadNews() {
+      try {
+        const res = await fetch('./news.json?t=' + new Date().getTime());
+        if (!res.ok) throw new Error('Chưa có file news.json');
+        const data = await res.json();
+        document.getElementById('updated-time').innerText = 'Cập nhật lúc: ' + data.updated_at;
+        allNews = data.news || [];
+        renderNews();
+      } catch (err) {
+        document.getElementById('news-container').innerHTML = `
+          <div class="bg-white p-6 rounded-2xl border border-slate-200 text-center space-y-2">
+            <p class="font-semibold text-slate-800">Chưa có dữ liệu bản tin hôm nay</p>
+            <p class="text-sm text-slate-500">Hãy vào tab Actions trên GitHub và bấm "Run workflow" để AI tạo file news.json lần đầu nhé.</p>
+          </div>`;
+      }
+    }
+
+    function setFilter(filter) {
+      currentFilter = filter;
+      ['all', 'followed', 'saved'].forEach(t => {
+        const btn = document.getElementById('tab-' + t);
+        if (t === filter) {
+          btn.className = 'py-2.5 border-b-2 border-slate-900 text-slate-900';
+        } else {
+          btn.className = 'py-2.5 border-b-2 border-transparent text-slate-500 hover:text-slate-800';
+        }
+      });
+      renderNews();
+    }
+
+    function toggleFollow(title) {
+      if (followedIds.includes(title)) {
+        followedIds = followedIds.filter(item => item !== title);
+      } else {
+        followedIds.push(title);
+      }
+      localStorage.setItem('followed_news', JSON.stringify(followedIds));
+      renderNews();
+    }
+
+    function toggleSave(index) {
+      const article = allNews[index];
+      const exists = savedArticles.some(a => a.title === article.title);
+      if (exists) {
+        savedArticles = savedArticles.filter(a => a.title !== article.title);
+      } else {
+        savedArticles.unshift(article);
+      }
+      localStorage.setItem('saved_case_studies', JSON.stringify(savedArticles));
+      renderNews();
+    }
+
+    function renderNews() {
+      const container = document.getElementById('news-container');
+      let list = [];
+
+      if (currentFilter === 'all') list = allNews;
+      else if (currentFilter === 'followed') list = allNews.filter(a => followedIds.includes(a.title));
+      else if (currentFilter === 'saved') list = savedArticles;
+
+      if (list.length === 0) {
+        container.innerHTML = `<p class="text-center text-slate-400 py-10 text-sm">Chưa có tin nào trong mục này.</p>`;
+        return;
+      }
+
+      container.innerHTML = list.map((item, idx) => {
+        const isFollowed = followedIds.includes(item.title);
+        const isSaved = savedArticles.some(a => a.title === item.title);
+        const isWildcard = item.category && item.category.toLowerCase().includes('phá bong bóng');
+        const badgeClass = isWildcard
+          ? 'bg-purple-100 text-purple-800'
+          : 'bg-slate-100 text-slate-700';
+
+        return `
+        <article class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full ${badgeClass}">${item.category || 'Tin tức'}</span>
+            <a href="${item.source_url}" target="_blank" class="text-xs text-blue-600 hover:underline font-medium">
+              Nguồn: ${item.source_name || 'Xem bài gốc'} ↗
+            </a>
+          </div>
+
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900 leading-snug">${item.title}</h2>
+
+          <!-- Tóm tắt 5W1H -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm bg-slate-50 p-4 rounded-xl border border-slate-100">
+            <div><span class="font-semibold text-slate-900">Ai (Who):</span> ${item.summary_5w1h?.who || ''}</div>
+            <div><span class="font-semibold text-slate-900">Khi nào (When):</span> ${item.summary_5w1h?.when || ''}</div>
+            <div><span class="font-semibold text-slate-900">Ở đâu (Where):</span> ${item.summary_5w1h?.where || ''}</div>
+            <div><span class="font-semibold text-slate-900">Chuyện gì (What):</span> ${item.summary_5w1h?.what || ''}</div>
+            <div class="sm:col-span-2"><span class="font-semibold text-slate-900">Tại sao (Why):</span> ${item.summary_5w1h?.why || ''}</div>
+            <div class="sm:col-span-2"><span class="font-semibold text-slate-900">Diễn biến (How):</span> ${item.summary_5w1h?.how || ''}</div>
+          </div>
+
+          <!-- Góc nhìn Truyền thông -->
+          <div class="bg-blue-50/70 border-l-4 border-blue-500 p-3.5 rounded-r-xl text-sm">
+            <p class="font-semibold text-blue-900 mb-1">Góc nhìn Truyền thông</p>
+            <p class="text-blue-950/90 leading-relaxed">${item.pr_lens || ''}</p>
+          </div>
+
+          <!-- Phản biện & Nghi vấn -->
+          <div class="bg-amber-50/80 border-l-4 border-amber-500 p-3.5 rounded-r-xl text-sm">
+            <p class="font-semibold text-amber-900 mb-1">Phản biện & Nghi vấn</p>
+            <p class="text-amber-950/90 leading-relaxed">${item.critical_thinking || ''}</p>
+          </div>
+
+          <!-- Thanh hành động -->
+          <div class="pt-2 flex flex-wrap gap-2 border-t border-slate-100">
+            <button onclick="toggleFollow('${item.title.replace(/'/g, "\\'")}')"
+              class="text-xs px-3 py-1.5 rounded-lg font-medium border transition ${isFollowed ? 'bg-slate-900 text-white border-slate-900' : 'border-slate-300 text-slate-700 hover:bg-slate-50'}">
+              ${isFollowed ? '★ Đang quan tâm' : '☆ Quan tâm'}
+            </button>
+            ${currentFilter !== 'saved' ? `
+            <button onclick="toggleSave(${idx})"
+              class="text-xs px-3 py-1.5 rounded-lg font-medium border transition ${isSaved ? 'bg-emerald-700 text-white border-emerald-700' : 'border-slate-300 text-slate-700 hover:bg-slate-50'}">
+              ${isSaved ? '✓ Đã lưu Case Study' : '+ Lưu Case Study'}
+            </button>` : ''}
+            <button onclick='openChat(${JSON.stringify(item).replace(/'/g, "&#39;")})'
+              class="text-xs px-3 py-1.5 rounded-lg font-medium border border-slate-300 text-slate-700 hover:bg-slate-100 ml-auto">
+              Hỏi AI về tin này
+            </button>
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    // Logic Chatbot & Cài đặt
+    function openSettings() {
+      document.getElementById('api-key-input').value = localStorage.getItem('user_gemini_key') || '';
+      document.getElementById('settings-modal').classList.replace('hidden', 'flex');
+    }
+    function closeSettings() {
+      document.getElementById('settings-modal').classList.replace('flex', 'hidden');
+    }
+    function saveApiKey() {
+      localStorage.setItem('user_gemini_key', document.getElementById('api-key-input').value.trim());
+      closeSettings();
+    }
+
+    function openChat(article) {
+      currentChatArticle = article;
+      document.getElementById('chat-context-label').innerText = article ? 'Đang hỏi về: ' + article.title : 'Hỏi đáp chung về bản tin hôm nay';
+      document.getElementById('chat-modal').classList.replace('hidden', 'flex');
+    }
+    function closeChat() {
+      document.getElementById('chat-modal').classList.replace('flex', 'hidden');
+    }
+
+    async function sendMessage(e) {
+      e.preventDefault();
+      const apiKey = localStorage.getItem('user_gemini_key');
+      if (!apiKey) {
+        alert('Bạn hãy bấm nút "Cài đặt API Chat" ở góc trên để dán Gemini API Key trước nhé.');
+        return;
+      }
+
+      const input = document.getElementById('chat-input');
+      const question = input.value.trim();
+      if (!question) return;
+      input.value = '';
+
+      const chatBox = document.getElementById('chat-messages');
+      chatBox.innerHTML += `<div class="bg-slate-900 text-white p-3 rounded-xl ml-8">${question}</div>`;
+      const loadingId = 'load-' + Date.now();
+      chatBox.innerHTML += `<div id="${loadingId}" class="bg-slate-100 p-3 rounded-xl mr-8 text-slate-400">Đang suy nghĩ...</div>`;
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      const contextText = currentChatArticle
+        ? `Ngữ cảnh bài báo: ${JSON.stringify(currentChatArticle)}`
+        : `Ngữ cảnh bản tin hôm nay: ${JSON.stringify(allNews.map(a => a.title))}`;
+
+      try {
+        const res = await fetch(`[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$){apiKey}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: `Bạn là trợ lý phản biện tin tức cho sinh viên Truyền thông. Trả lời ngắn gọn, sắc sảo bằng tiếng Việt.\n${contextText}\nCâu hỏi: ${question}` }] }]
+          })
+        });
+        const data = await res.json();
+        const reply = data.candidates?.[0]?.content?.parts?.[0]?.text || 'Xin lỗi, mình không nhận được phản hồi.';
+        document.getElementById(loadingId).outerHTML = `<div class="bg-slate-100 p-3 rounded-xl mr-8 text-slate-800 whitespace-pre-wrap">${reply}</div>`;
+      } catch (err) {
+        document.getElementById(loadingId).innerText = 'Lỗi kết nối API. Hãy kiểm tra lại API Key của bạn.';
+      }
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    loadNews();
+  </script>
+</body>
+</html>
