@@ -9,7 +9,6 @@ import feedparser
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
-# Ưu tiên các nguồn RSS trực tiếp để robot có thể truy cập và đọc toàn văn bài báo
 RSS_FEEDS = [
     ("VnExpress - Tin nổi bật", "https://vnexpress.net/rss/tin-noi-bat.rss"),
     ("VnExpress - Số hóa & AI", "https://vnexpress.net/rss/so-hoa.rss"),
@@ -51,7 +50,6 @@ def extract_image_from_entry(entry):
     return ""
 
 def scrape_full_article(article_url):
-    """Truy cập vào link bài báo để lấy ảnh đại diện và toàn bộ nội dung các đoạn văn."""
     if not article_url or "news.google.com" in article_url:
         return "", ""
     try:
@@ -64,7 +62,6 @@ def scrape_full_article(article_url):
         res.encoding = res.apparent_encoding or "utf-8"
         page_html = res.text
 
-        # Lấy ảnh og:image
         og_img = ""
         img_match = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', page_html, re.IGNORECASE)
         if not img_match:
@@ -72,7 +69,6 @@ def scrape_full_article(article_url):
         if img_match and img_match.group(1).startswith("http"):
             og_img = img_match.group(1)
 
-        # Trích xuất các đoạn văn <p> có nội dung thực chất (> 60 ký tự)
         paragraphs = re.findall(r'<p[^>]*>(.*?)</p>', page_html, flags=re.DOTALL | re.IGNORECASE)
         clean_paras = []
         for p in paragraphs:
@@ -80,7 +76,7 @@ def scrape_full_article(article_url):
             if len(p_text) > 60 and not any(skip in p_text.lower() for skip in ["cookie", "bản quyền", "đăng nhập", "quảng cáo", "theo dõi chúng tôi"]):
                 clean_paras.append(p_text)
 
-        full_text = "\n".join(clean_paras)[:3200] # Lấy tối đa ~3200 ký tự mỗi bài báo
+        full_text = "\n".join(clean_paras)[:3200]
         return og_img, full_text
     except Exception:
         return "", ""
@@ -138,14 +134,13 @@ def call_gemini_json(prompt, max_attempts=4):
     raise Exception(f"Gọi Gemini thất bại sau {max_attempts} vòng. Chi tiết: {last_error}")
 
 def select_top_stories(articles):
-    """Bước 1: Lọc 5 sự việc đáng chú ý nhất và gom các bài viết cùng chủ đề."""
     prompt = f"""
-Bạn là Tổng biên tập đang chọn tin cho Hinna (Meo Meo) — sinh viên ngành Truyền thông đa phương tiện.
+Bạn là Tổng biên tập đang chọn tin cho Hinna — sinh viên ngành Truyền thông đa phương tiện.
 Danh sách các tin mới nhất trong 24h qua:
 {json.dumps(articles, ensure_ascii=False)}
 
-Hãy chọn ra đúng 5 sự việc/chủ đề có giá trị thảo luận cao nhất (ưu tiên Truyền thông, Thương hiệu, Công nghệ/AI, Văn hóa/Giải trí). BẮT BUỘC có 1 chủ đề thuộc nhóm "Phá bong bóng" (kinh tế vĩ mô, chính sách hoặc xu hướng xã hội nằm ngoài vùng thuật toán thông thường).
-Với mỗi chủ đề, hãy gom từ 2 đến 3 bài báo liên quan nhất trong danh sách trên (ưu tiên các link trực tiếp từ VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, CafeF, GenK, The Verge để đọc được nội dung sâu).
+Chọn đúng 5 sự việc có giá trị thảo luận cao nhất (ưu tiên Truyền thông, Thương hiệu, Công nghệ/AI, Văn hóa/Giải trí). BẮT BUỘC có 1 chủ đề thuộc nhóm "Phá bong bóng" (kinh tế vĩ mô, chính sách hoặc xu hướng xã hội nằm ngoài vùng thuật toán thông thường).
+Với mỗi chủ đề, gom 2 đến 3 bài báo liên quan nhất trong danh sách trên (ưu tiên link trực tiếp từ VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, CafeF, GenK, The Verge).
 
 Trả về JSON THUẦN TÚY dạng mảng 5 object:
 [
@@ -161,39 +156,40 @@ Trả về JSON THUẦN TÚY dạng mảng 5 object:
     return call_gemini_json(prompt)
 
 def write_deep_briefings(enriched_topics):
-    """Bước 2: Đọc toàn văn các bài báo đã cào được và viết bản phân tích chiều sâu."""
     prompt = f"""
-Bạn là Giám đốc Chiến lược Truyền thông & Biên tập viên cao cấp viết ấn bản chuyên sâu dành riêng cho Hinna (biệt danh: Meo Meo) — sinh viên năm 2 ngành Truyền thông đa phương tiện tại Việt Nam.
+Bạn là Giám đốc Chiến lược Truyền thông viết ấn bản chuyên sâu buổi sáng cho một độc giả duy nhất (tên là Hinna, biệt danh ở nhà là Meo Meo — sinh viên Truyền thông đa phương tiện).
 
-Dưới đây là 5 chủ đề đã được thu thập TOÀN VĂN nội dung từ nhiều nguồn báo khác nhau:
+Dữ liệu TOÀN VĂN 5 chủ đề từ nhiều nguồn báo:
 {json.dumps(enriched_topics, ensure_ascii=False)}
 
-YÊU CẦU CHẤT LƯỢNG NỘI DUNG (CỰC KỲ QUAN TRỌNG):
-- KHÔNG tóm tắt sơ sài 3-4 dòng. Hinna cần đọc một bản tin có chiều sâu như đọc một bài phân tích tạp chí thực thụ (tổng độ dài mỗi bài khoảng 350 - 500 chữ).
-- "deep_dive": Viết thành 3 đến 4 đoạn văn mạch lạc (ngăn cách bằng dấu xuống dòng \\n\\n). Kể rõ toàn cảnh sự việc, bối cảnh tại sao chuyện này xảy ra, các con số/dữ kiện quan trọng từ các bài báo, và nút thắt cốt lõi của vấn đề.
-- "core_message": Phân tích rõ MỤC ĐÍCH của loạt bài viết này là gì? Tại sao truyền thông lại đưa tin này vào thời điểm hiện tại, và tác giả/bên liên quan muốn truyền tải thông điệp hay định hướng dư luận như thế nào? (3-4 câu sắc sảo).
-- "key_quotes": Trích xuất 1 đến 2 câu nói, phát ngôn nguyên văn hoặc nhận định đắt giá nhất xuất hiện trong các bài báo gốc (nếu bài gốc có phát ngôn của nhân vật/chuyên gia thì trích nguyên văn; nếu là bài phân tích không có người phát ngôn thì trích câu luận điểm sắc bén nhất kèm tên tờ báo).
-- "pr_lens": Bài học quản trị danh tiếng, chiến lược truyền thông hoặc rủi ro khủng hoảng rút ra cho người làm nghề (3-4 câu).
-- "critical_thinking": Chỉ ra điểm mâu thuẫn giữa các nguồn báo (nếu có), góc khuất chưa được đề cập, hoặc 2 câu hỏi phản biện sắc bén để Hinna không bị dẫn dắt một chiều.
+QUY TẮC DIỄN ĐẠT BẮT BUỘC:
+1. VĂN PHONG THUẦN VIỆT SẮC SẢO: Tuyệt đối KHÔNG mở ngoặc dịch nghĩa tiếng Anh sau cụm từ tiếng Việt đã rõ nghĩa (cấm viết kiểu "định vị thương hiệu (brand positioning)", "khủng hoảng truyền thông (media crisis)", "trí tuệ nhân tạo (AI)"). Chỉ giữ thuật ngữ tiếng Anh chuyên ngành thật sự cần thiết và không giải thích lặp lại.
+2. TÁCH BIỆT TÊN GỌI: Ở lời chào buổi sáng, chỉ dùng DUY NHẤT một tên ("Dear Meo Meo," hoặc "Dear Hinna,"), tuyệt đối không ghép cả hai tên cùng lúc.
+3. ĐỘ SÂU NỘI DUNG:
+   - "deep_dive": Viết 3 đến 4 đoạn văn mạch lạc (ngăn cách bằng \\n\\n) kể rõ bối cảnh, diễn biến, số liệu thực tế và nút thắt vấn đề.
+   - "key_quotes": Trích 1 đến 2 phát ngôn nguyên văn hoặc nhận định đắt giá nhất từ bài báo gốc.
+   - "core_message": Phân tích rõ mục đích của loạt bài viết này và thông điệp ngầm mà truyền thông/chủ thể muốn truyền tải (3-4 câu).
+   - "pr_lens": Bài học chiến lược PR, quản trị danh tiếng hoặc rủi ro khủng hoảng (3-4 câu).
+   - "critical_thinking": Điểm mâu thuẫn giữa các nguồn báo (nếu có), góc khuất bị bỏ qua hoặc 2 câu hỏi phản biện sắc bén.
 
-Trả về JSON THUẦN TÚY theo đúng cấu trúc:
+Trả về JSON THUẦN TÚY:
 {{
-  "greeting_title": "Dear Hinna (Meo Meo),",
-  "daily_quote": "Lời nhắn buổi sáng cá nhân hóa + 1 câu quote truyền cảm hứng về tư duy truyền thông và phản biện (2-3 câu).",
+  "greeting_title": "Dear Meo Meo,",
+  "daily_quote": "Lời nhắn buổi sáng ngắn gọn + 1 câu quote truyền cảm hứng về tư duy truyền thông và phản biện (2-3 câu).",
   "articles": [
     {{
       "id": "tin-1",
       "category": "Truyền thông | Công nghệ & AI | Thời sự | Thương hiệu | Phá bong bóng",
-      "title": "Tiêu đề báo chí sắc sảo, giàu sức gợi bằng tiếng Việt",
-      "image_url": "Chọn link ảnh đẹp nhất từ dữ liệu đầu vào",
-      "deep_dive": "Đoạn 1: Bối cảnh & Khởi nguồn vấn đề...\\n\\nĐoạn 2: Diễn biến chi tiết & Dữ liệu từ đa nguồn...\\n\\nĐoạn 3: Hệ quả & Tác động thực tế...",
-      "core_message": "Mục đích bài viết & Thông điệp cốt lõi mà truyền thông/chủ thể muốn truyền tải...",
+      "title": "Tiêu đề báo chí sắc sảo bằng tiếng Việt",
+      "image_url": "Link ảnh đẹp nhất từ dữ liệu đầu vào",
+      "deep_dive": "Đoạn 1...\\n\\nĐoạn 2...\\n\\nĐoạn 3...",
       "key_quotes": [
         {{
-          "quote": "Câu nói nguyên văn hoặc luận điểm đắt giá nhất trong bài...",
+          "quote": "Câu nói nguyên văn hoặc luận điểm đắt giá nhất...",
           "speaker": "Tên nhân vật / Chức danh hoặc Tên nguồn báo"
         }}
       ],
+      "core_message": "Mục đích và thông điệp cốt lõi...",
       "summary_5w1h": {{
         "who": "Chủ thể liên quan",
         "what": "Sự việc cốt lõi",
@@ -202,8 +198,8 @@ Trả về JSON THUẦN TÚY theo đúng cấu trúc:
         "why": "Nguyên nhân sâu xa",
         "how": "Cách thức diễn ra"
       }},
-      "pr_lens": "Góc nhìn Chiến lược & PR...",
-      "critical_thinking": "Phản biện & Nghi vấn...",
+      "pr_lens": "Góc nhìn PR...",
+      "critical_thinking": "Phản biện...",
       "sources": [
         {{"name": "Tên nguồn 1", "url": "Link gốc 1"}},
         {{"name": "Tên nguồn 2", "url": "Link gốc 2"}}
@@ -218,13 +214,9 @@ def main():
     if not GEMINI_API_KEY:
         raise ValueError("Chưa cấu hình GEMINI_API_KEY!")
 
-    print("1. Đang quét tiêu đề từ các nguồn RSS...")
     raw_articles = fetch_rss_items()
-
-    print("2. Đang chọn 5 sự việc trọng tâm...")
     topics = select_top_stories(raw_articles)
 
-    print("3. Đang truy cập các bài báo gốc để đọc toàn văn và lấy ảnh...")
     enriched_topics = []
     for topic in topics:
         full_articles_data = []
@@ -253,10 +245,8 @@ def main():
             "articles": full_articles_data
         })
 
-    print("4. Đang biên tập bản phân tích chiều sâu...")
     result = write_deep_briefings(enriched_topics)
 
-    # Đảm bảo bài nào cũng có ảnh hợp lệ
     for idx, item in enumerate(result.get("articles", [])):
         if not item.get("image_url") or not str(item.get("image_url")).startswith("http"):
             fallback = enriched_topics[idx]["best_image"] if idx < len(enriched_topics) else FALLBACK_IMAGES["Truyền thông"]
@@ -265,14 +255,14 @@ def main():
     vn_time = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
     output = {
         "updated_at": vn_time.strftime("%H:%M - %d/%m/%Y"),
-        "greeting_title": result.get("greeting_title", "Dear Hinna (Meo Meo),"),
+        "greeting_title": result.get("greeting_title", "Dear Meo Meo,"),
         "daily_quote": result.get("daily_quote", "Đọc sâu để thấy bản chất, đặt nghi vấn để giữ vững lập trường."),
         "news": result.get("articles", [])
     }
 
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Hoàn tất cập nhật ấn bản chuyên sâu!")
+    print("Hoàn tất cập nhật bản tin!")
 
 if __name__ == "__main__":
     main()
