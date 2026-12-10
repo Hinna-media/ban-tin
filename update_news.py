@@ -99,7 +99,7 @@ def fetch_rss_items():
             print(f"Lỗi đọc nguồn {source_name}: {e}")
     return articles
 
-def call_gemini_json(prompt, max_attempts=6):
+def call_gemini_json(prompt, max_attempts=5):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"}
@@ -110,9 +110,8 @@ def call_gemini_json(prompt, max_attempts=6):
     for attempt in range(1, max_attempts + 1):
         for model in models:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-            print(f"[Vòng {attempt}/{max_attempts}] Đang gọi {model}...")
             try:
-                response = requests.post(url, json=payload, timeout=110)
+                response = requests.post(url, json=payload, timeout=90)
                 if response.status_code == 200:
                     data = response.json()
                     text_result = data["candidates"][0]["content"]["parts"][0]["text"].strip()
@@ -120,29 +119,29 @@ def call_gemini_json(prompt, max_attempts=6):
                         text_result = text_result.strip("`").replace("json\n", "", 1).strip()
                     return json.loads(text_result)
                 else:
-                    last_error = f"{model} -> {response.status_code}: {response.text}"
-                    print(f"Chưa thành công ({response.status_code}), thử tiếp...")
+                    last_error = f"{model} -> {response.status_code}"
+                    print(f"[Vòng {attempt}] {last_error}, thử tiếp...")
             except Exception as e:
-                last_error = f"{model} -> Exception: {e}"
+                last_error = f"{model} -> {e}"
                 print(last_error)
-            time.sleep(4)
+            time.sleep(3)
 
-        wait_seconds = min(attempt * 15, 60)
-        print(f"Server Google đang bận, đợi {wait_seconds} giây...")
+        wait_seconds = min(attempt * 12, 45)
+        print(f"Server Google bận, đợi {wait_seconds} giây...")
         time.sleep(wait_seconds)
 
-    raise Exception(f"Gọi Gemini thất bại sau {max_attempts} vòng. Chi tiết: {last_error}")
+    raise Exception(f"Gọi Gemini thất bại sau {max_attempts} vòng: {last_error}")
 
 def select_top_stories(articles):
     prompt = f"""
-Bạn là Tổng biên tập đang chọn tin cho Hinna — sinh viên ngành Truyền thông đa phương tiện.
-Danh sách các tin mới nhất trong 24h qua:
+Bạn là Tổng biên tập chọn tin cho Hinna — sinh viên ngành Truyền thông đa phương tiện.
+Danh sách các tin mới nhất:
 {json.dumps(articles, ensure_ascii=False)}
 
-Chọn đúng 5 sự việc/chủ đề có giá trị thảo luận cao nhất (ưu tiên Truyền thông, Thương hiệu, Công nghệ/AI, Văn hóa/Giải trí). BẮT BUỘC có 1 chủ đề thuộc nhóm "Phá bong bóng" (kinh tế vĩ mô, chính sách hoặc xu hướng xã hội nằm ngoài vùng thuật toán thông thường).
+BẮT BUỘC chọn ra ĐÚNG 5 sự việc/chủ đề khác nhau (không được ít hơn 5). Ưu tiên Truyền thông, Thương hiệu, Công nghệ/AI, Văn hóa/Giải trí và bắt buộc có 1 chủ đề thuộc nhóm "Phá bong bóng" (kinh tế vĩ mô, chính sách hoặc xu hướng xã hội).
 Với mỗi chủ đề, gom 2 đến 3 bài báo liên quan nhất trong danh sách trên.
 
-Trả về JSON THUẦN TÚY dạng mảng 5 object:
+Trả về JSON THUẦN TÚY dạng mảng gồm ĐÚNG 5 object:
 [
   {{
     "category": "Truyền thông | Công nghệ & AI | Thời sự | Thương hiệu | Phá bong bóng",
@@ -153,72 +152,98 @@ Trả về JSON THUẦN TÚY dạng mảng 5 object:
   }}
 ]
 """
-    return call_gemini_json(prompt)
+    result = call_gemini_json(prompt)
+    if isinstance(result, dict) and "topics" in result:
+        return result["topics"][:5]
+    return result[:5] if isinstance(result, list) else []
 
-def write_deep_briefings(enriched_topics):
+def write_single_article(topic_data, index_num):
+    """Biên tập chuyên sâu từng bài một để đảm bảo đủ 5 bài đầy đặn, không bị cắt xén."""
     prompt = f"""
-Bạn là Giám đốc Chiến lược Truyền thông viết ấn bản chuyên sâu dành riêng cho Hinna (biệt danh thân mật: Meo Meo) — sinh viên năm 2 ngành Truyền thông đa phương tiện tại Việt Nam.
+Bạn là Giám đốc Chiến lược Truyền thông viết bài phân tích chuyên sâu số {index_num}/5 dành riêng cho Hinna — sinh viên ngành Truyền thông đa phương tiện tại Việt Nam.
 
-Dưới đây là 5 chủ đề đã được thu thập TOÀN VĂN nội dung từ nhiều nguồn báo khác nhau:
-{json.dumps(enriched_topics, ensure_ascii=False)}
+Dữ liệu toàn văn của chủ đề này từ các nguồn báo:
+{json.dumps(topic_data, ensure_ascii=False)}
 
-QUY TẮC VĂN PHONG & BỐ CỤC (BẮT BUỘC TUÂN THỦ):
-1. KHÔNG CHÈN TIẾNG ANH THỪA: Tuyệt đối không viết từ tiếng Việt rồi mở ngoặc giải thích bằng tiếng Anh đồng nghĩa (cấm viết kiểu: "khủng hoảng truyền thông (media crisis)", "định vị thương hiệu (brand positioning)"). Chỉ dùng từ tiếng Anh nếu đó là thuật ngữ chuyên ngành quốc tế không có từ tiếng Việt thay thế gọn hơn (như PR, KPI, AI, Data Center).
-2. TÁCH BIỆT TÊN GỌI: Ở "greeting_title" chỉ viết "Dear Meo Meo," (tuyệt đối không viết ghép cả Hinna và Meo Meo cạnh nhau). Trong "daily_quote" có thể xưng gọi "Meo Meo" hoặc "Hinna" một cách tự nhiên, chỉ dùng một tên.
-3. CHIỀU SÂU NỘI DUNG:
+QUY TẮC BẮT BUỘC:
+1. KHÔNG CHÈN TIẾNG ANH THỪA: Tuyệt đối không viết từ tiếng Việt rồi mở ngoặc giải thích bằng tiếng Anh đồng nghĩa. Chỉ dùng thuật ngữ tiếng Anh chuyên ngành thật sự cần thiết (PR, KPI, AI, Data Center).
+2. CHIỀU SÂU NỘI DUNG:
    - "deep_dive": Viết 3 đoạn văn mạch lạc (ngăn cách bằng \\n\\n, tổng ~300-400 chữ) kể rõ bối cảnh, diễn biến, số liệu thực tế và nút thắt vấn đề.
-   - "key_quotes": Trích 1 câu nói nguyên văn hoặc luận điểm đắt giá nhất, ngắn gọn súc tích (dưới 45 chữ) để trình bày đẹp ở cột hẹp bên trái.
-   - "core_message": Phân tích rõ mục đích của bài viết và thông điệp cốt lõi mà truyền thông/chủ thể muốn truyền tải (3-4 câu sắc sảo).
+   - "key_quotes": Trích 1 câu nói nguyên văn hoặc luận điểm đắt giá nhất (dưới 45 chữ).
+   - "core_message": Phân tích rõ mục đích bài viết và thông điệp cốt lõi mà truyền thông/chủ thể muốn truyền tải (3-4 câu sắc sảo).
    - "pr_lens": Bài học chiến lược PR, quản trị danh tiếng hoặc rủi ro khủng hoảng (3 câu).
    - "critical_thinking": Điểm mâu thuẫn giữa các nguồn, góc khuất bị bỏ qua hoặc 2 câu hỏi phản biện sắc bén (3 câu).
 
-Trả về JSON THUẦN TÚY theo cấu trúc:
+Trả về JSON THUẦN TÚY gồm 1 object duy nhất:
 {{
-  "greeting_title": "Dear Meo Meo,",
-  "daily_quote": "Lời nhắn buổi sáng truyền cảm hứng + 1 câu quote sắc sảo về tư duy truyền thông và phản biện (2 câu).",
-  "articles": [
+  "id": "tin-{index_num}",
+  "category": "{topic_data.get('category', 'Điểm tin')}",
+  "title": "Tiêu đề báo chí sắc sảo bằng tiếng Việt",
+  "image_url": "{topic_data.get('best_image', '')}",
+  "deep_dive": "Đoạn 1...\\n\\nĐoạn 2...\\n\\nĐoạn 3...",
+  "core_message": "Mục đích và thông điệp cốt lõi...",
+  "key_quotes": [
     {{
-      "id": "tin-1",
-      "category": "Truyền thông | Công nghệ & AI | Thời sự | Thương hiệu | Phá bong bóng",
-      "title": "Tiêu đề báo chí sắc sảo bằng tiếng Việt",
-      "image_url": "Link ảnh đẹp nhất từ dữ liệu đầu vào",
-      "deep_dive": "Đoạn 1...\\n\\nĐoạn 2...\\n\\nĐoạn 3...",
-      "core_message": "Mục đích và thông điệp cốt lõi...",
-      "key_quotes": [
-        {{
-          "quote": "Câu nói nguyên văn hoặc luận điểm đắt giá nhất...",
-          "speaker": "Tên nhân vật / Chức danh hoặc Tên báo"
-        }}
-      ],
-      "summary_5w1h": {{
-        "who": "Chủ thể liên quan",
-        "what": "Sự việc cốt lõi",
-        "when": "Thời điểm",
-        "where": "Địa điểm / Phạm vi",
-        "why": "Nguyên nhân sâu xa",
-        "how": "Cách thức diễn ra"
-      }},
-      "pr_lens": "Góc nhìn PR...",
-      "critical_thinking": "Phản biện...",
-      "sources": [
-        {{"name": "Tên nguồn 1", "url": "Link gốc 1"}},
-        {{"name": "Tên nguồn 2", "url": "Link gốc 2"}}
-      ]
+      "quote": "Câu nói nguyên văn hoặc luận điểm đắt giá nhất...",
+      "speaker": "Tên nhân vật / Chức danh hoặc Tên báo"
     }}
+  ],
+  "summary_5w1h": {{
+    "who": "Chủ thể liên quan",
+    "what": "Sự việc cốt lõi",
+    "when": "Thời điểm",
+    "where": "Địa điểm / Phạm vi",
+    "why": "Nguyên nhân sâu xa",
+    "how": "Cách thức diễn ra"
+  }},
+  "pr_lens": "Góc nhìn PR...",
+  "critical_thinking": "Phản biện...",
+  "sources": [
+    {{"name": "Tên nguồn 1", "url": "Link gốc 1"}}
   ]
 }}
 """
-    return call_gemini_json(prompt)
+    article = call_gemini_json(prompt)
+    if isinstance(article, list) and len(article) > 0:
+        article = article[0]
+    if not article.get("image_url") or not str(article.get("image_url")).startswith("http"):
+        article["image_url"] = topic_data.get("best_image", FALLBACK_IMAGES["Truyền thông"])
+    if not article.get("sources"):
+        article["sources"] = [
+            {"name": a.get("source", "Nguồn báo"), "url": a.get("link", "")}
+            for a in topic_data.get("articles", []) if a.get("link")
+        ]
+    return article
+
+def generate_morning_note(titles):
+    prompt = f"""
+Viết lời nhắn buổi sáng ngắn gọn dành riêng cho "Meo Meo" (tuyệt đối chỉ dùng tên Meo Meo, không ghép tên Hinna vào cùng chỗ) dựa trên không khí 5 tin tức hôm nay: {json.dumps(titles, ensure_ascii=False)}.
+Trả về JSON THUẦN TÚY:
+{{
+  "greeting_title": "Dear Meo Meo,",
+  "daily_quote": "Lời nhắn buổi sáng + 1 câu quote truyền cảm hứng về tư duy truyền thông và phản biện (2 câu, không mở ngoặc tiếng Anh thừa)."
+}}
+"""
+    try:
+        res = call_gemini_json(prompt, max_attempts=3)
+        return res.get("greeting_title", "Dear Meo Meo,"), res.get("daily_quote", "Đọc sâu để thấy bản chất, đặt nghi vấn để giữ vững lập trường.")
+    except Exception:
+        return "Dear Meo Meo,", "Đọc sâu để thấy bản chất, đặt nghi vấn để giữ vững lập trường."
 
 def main():
     if not GEMINI_API_KEY:
         raise ValueError("Chưa cấu hình GEMINI_API_KEY!")
 
+    print("1. Đang quét tin từ các nguồn RSS...")
     raw_articles = fetch_rss_items()
-    topics = select_top_stories(raw_articles)
 
-    enriched_topics = []
-    for topic in topics:
+    print("2. Đang lọc 5 chủ đề trọng tâm...")
+    topics = select_top_stories(raw_articles)
+    print(f"Đã chọn được {len(topics)} chủ đề.")
+
+    final_articles = []
+    for idx, topic in enumerate(topics, start=1):
+        print(f"3.{idx}. Đang đọc toàn văn và biên tập bài {idx}/{len(topics)}...")
         full_articles_data = []
         best_image = ""
         for item in topic.get("selected_articles", [])[:3]:
@@ -238,31 +263,70 @@ def main():
         if not best_image:
             best_image = FALLBACK_IMAGES.get(cat, FALLBACK_IMAGES["Truyền thông"])
 
-        enriched_topics.append({
+        topic_payload = {
             "category": cat,
             "topic_hint": topic.get("topic_hint", ""),
             "best_image": best_image,
             "articles": full_articles_data
-        })
+        }
 
-    result = write_deep_briefings(enriched_topics)
+        try:
+            written_article = write_single_article(topic_payload, idx)
+            final_articles.append(written_article)
+            time.sleep(2)
+        except Exception as e:
+            print(f"Bỏ qua bài {idx} do lỗi tạm thời: {e}")
 
-    for idx, item in enumerate(result.get("articles", [])):
-        if not item.get("image_url") or not str(item.get("image_url")).startswith("http"):
-            fallback = enriched_topics[idx]["best_image"] if idx < len(enriched_topics) else FALLBACK_IMAGES["Truyền thông"]
-            item["image_url"] = fallback
+    if not final_articles:
+        raise Exception("Không tạo được bài viết nào trong lần chạy này.")
+
+    greeting_title, daily_quote = generate_morning_note([a.get("title", "") for a in final_articles])
 
     vn_time = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
+    updated_str = vn_time.strftime("%H:%M - %d/%m/%Y")
+
+    new_edition = {
+        "id": vn_time.strftime("%Y%m%d_%H%M"),
+        "label": vn_time.strftime("%d/%m/%Y (%H:%M)"),
+        "updated_at": updated_str,
+        "greeting_title": greeting_title,
+        "daily_quote": daily_quote,
+        "news": final_articles
+    }
+
+    # Đọc lại lịch sử các số báo cũ để lưu trữ (giữ tối đa 5 số gần nhất)
+    past_editions = []
+    if os.path.exists("news.json"):
+        try:
+            with open("news.json", "r", encoding="utf-8") as f:
+                old_data = json.load(f)
+                if isinstance(old_data.get("editions"), list):
+                    past_editions = old_data["editions"]
+                elif isinstance(old_data.get("news"), list) and len(old_data["news"]) > 0:
+                    past_editions = [{
+                        "id": "prev",
+                        "label": old_data.get("updated_at", "Số trước"),
+                        "updated_at": old_data.get("updated_at", ""),
+                        "greeting_title": old_data.get("greeting_title", "Dear Meo Meo,"),
+                        "daily_quote": old_data.get("daily_quote", ""),
+                        "news": old_data["news"]
+                    }]
+        except Exception:
+            pass
+
+    all_editions = [new_edition] + past_editions[:4]
+
     output = {
-        "updated_at": vn_time.strftime("%H:%M - %d/%m/%Y"),
-        "greeting_title": result.get("greeting_title", "Dear Meo Meo,"),
-        "daily_quote": result.get("daily_quote", "Đọc sâu để thấy bản chất, đặt nghi vấn để giữ vững lập trường."),
-        "news": result.get("articles", [])
+        "updated_at": updated_str,
+        "greeting_title": greeting_title,
+        "daily_quote": daily_quote,
+        "news": final_articles,
+        "editions": all_editions
     }
 
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Hoàn tất cập nhật ấn bản v4.1!")
+    print(f"Hoàn tất cập nhật {len(final_articles)} bài viết (Lưu trữ {len(all_editions)} số báo)!")
 
 if __name__ == "__main__":
     main()
