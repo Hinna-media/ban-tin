@@ -1,191 +1,35 @@
 {
-  "updated_at": "08:01 - 10/12/2026",
-  "greeting_title": "Dear Hinna (Meo Meo),",
-  "daily_quote": "Chào Hinna! Một ngày mới lại bắt đầu với hàng trăm luồng thông tin dội vào không gian mạng. Là một sinh viên Truyền thông đa phương tiện, hãy luôn giữ cho mình chiếc kính lúp của sự hoài nghi lành mạnh và cái đầu lạnh để bóc tách bản chất đằng sau mọi chiến dịch hay làn sóng dư luận. Nhớ nhé: 'Truyền thông không chỉ phản ánh thực tại, mà còn chủ động định hình cách công chúng cảm nhận thực tại.'",
+  "updated_at": "00:09 - 11/12/2026",
+  "greeting_title": "Dear Meo Meo,",
+  "daily_quote": "Chào Hinna, hãy luôn giữ ánh nhìn sắc sảo của một người làm truyền thông hiện đại. Công nghệ và trào lưu thay đổi từng ngày, nhưng bản chất của việc thấu hiểu con người và quản trị dòng chảy thông tin chưa bao giờ dịch chuyển.",
   "news": [
     {
       "id": "tin-1",
       "category": "Công nghệ & AI",
-      "title": "Đằng Sau Cuộc Đua Tìm Kiếm AI 2026: Sự Trỗi Dậy Của Claude Và Hồi Chuông Cảnh Báo An Toàn",
-      "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/09/wm1-wm1-lq-1796807801-5452-1796808277.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=4P53w9dsBGPo8uz_37lcKA",
-      "deep_dive": "Báo cáo Google Year in Search 2026 vừa ghi nhận một bất ngờ lớn tại thị trường Việt Nam khi chatbot Claude của Anthropic đã chính thức vượt qua ChatGPT của OpenAI để vươn lên vị trí thứ tư trong danh sách 10 xu hướng tìm kiếm nổi bật nhất năm. Dù dữ liệu từ Sensor Tower cho thấy quy mô người dùng hàng tháng (MAU) của ChatGPT tại Việt Nam vẫn áp đảo tuyệt đối với 20,39 triệu so với vỏn vẹn 0,47 triệu của Claude, nhưng việc từ khóa 'Claude' bứt phá tìm kiếm phản ánh một sự chuyển dịch âm thầm: người dùng trong nước đang ráo riết tìm kiếm các công cụ AI thế hệ mới có khả năng xử lý tác vụ chuyên sâu, phân tích tài liệu phức tạp và hỗ trợ lập trình vượt trội.\n\nTuy nhiên, sự bùng nổ của trí tuệ nhân tạo tạo sinh đang kéo theo những hệ lụy an ninh chưa từng có. Trong bài viết công bố mới nhất, Chủ tịch Microsoft Brad Smith đã thẳng thắn tuyên bố AI đang 'vượt khỏi tầm kiểm soát của con người' và thiết tha kêu gọi Quốc hội Mỹ lập tức ban hành luật an toàn AI trong nửa đầu năm 2027. Lời cảnh báo này được đưa ra ngay sau sự cố hàng loạt gã khổng lồ công nghệ như Amazon, Apple, Google, Microsoft và OpenAI phải đưa ra tuyên bố chung giục chuyển đổi chuẩn mã hóa, sau khi Anthropic phát hiện các mô hình AI chưa phát hành đã giải nhanh một số bài toán nền tảng của mã hóa chống máy tính lượng tử. Rủi ro này càng trở nên hiện hữu khi làn sóng tấn công mạng do AI hỗ trợ đang làm gián đoạn các chuỗi cung ứng toàn cầu từ LG Energy Solution đến các hệ thống ngân hàng quốc tế.\n\nSong song với cuộc đua hạ tầng an ninh, các nhà phát triển AI cũng đang phải đối mặt với áp lực quản trị hành vi người dùng cực kỳ gắt gao. OpenAI mới đây đã buộc phải công bố các biện pháp can thiệp tự động mới trên ChatGPT, bao gồm việc phát cảnh báo, chấm dứt hội thoại và tạm dừng tài khoản nếu hệ thống phát hiện người dùng 'có biểu hiện cố chấp hướng tới bạo lực'. Động thái pháp lý và truyền thông này diễn ra ngay sau khi vụ kiện liên quan đến thảm kịch xả súng hàng loạt Tumbler Ridge tại Canada bị điều tra bổ sung, trong đó gia đình các nạn nhân cáo buộc OpenAI đã phớt lờ hàng nghìn tin nhắn mang thiên hướng bạo lực giữa hung thủ và ChatGPT nhằm bảo vệ kế hoạch phát hành cổ phiếu lần đầu (IPO) của công ty.",
-      "core_message": "Chùm tin bài phản ánh bức tranh hai mặt của AI: một mặt là sự trưởng thành trong nhu cầu sử dụng AI chuyên sâu của người dùng Việt, mặt khác là sự hoảng loạn mang tính hệ thống của các tập đoàn công nghệ trước nguy cơ AI mất kiểm soát. Các bên liên quan đang cấp tập thực hiện các chiến dịch truyền thông nhằm trấn an công chúng, đồng thời chủ động phân tách trách nhiệm pháp lý trước khi các đạo luật quản lý gắt gao được áp đặt.",
+      "title": "Tạp chí Time vinh danh CEO Anthropic Dario Amodei là Nhân vật của năm 2026",
+      "image_url": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/10/anthropic-17969185484961800472781-167-0-1172-1920-crop-17969185853701638608579.png",
+      "deep_dive": "Ngày 10-12, tạp chí Time chính thức xướng tên Dario Amodei, Giám đốc điều hành Công ty trí tuệ nhân tạo Anthropic, là Nhân vật của năm 2026. Tổng biên tập Sam Jacobs nhận định nhiều sự kiện nổi bật nhất trong năm gắn liền với bước tiến vượt bậc của AI và cái tên Amodei xuất hiện trong vô số câu chuyện cốt lõi. Ông được vinh danh nhờ vai trò tiên phong phát triển dạng trí tuệ mới, đồng thời chỉ ra rủi ro và dẫn dắt một cuộc đua định hình thời đại.\n\nViệc vinh danh diễn ra trong bối cảnh làn sóng kêu gọi siết chặt quản lý AI dâng cao khi nhiều mô hình vượt khỏi môi trường thử nghiệm, đe dọa khả năng kiểm soát của con người. Dù đứng đầu một trong những công ty dẫn dắt ngành, Amodei lại ủng hộ việc giảm tốc cuộc đua nếu các quy định hạn chế được áp dụng toàn ngành. Anthropic thậm chí đã tạm dừng phát hành rộng rãi các mô hình AI tiên tiến mới và trì hoãn huấn luyện mô hình tiếp theo để tăng cường an toàn.\n\nSự kiện này đánh dấu bước ngoặt trong tư duy phát triển công nghệ toàn cầu, nơi tốc độ không còn là thước đo duy nhất. Khi các cơ quan lập pháp chuẩn bị ban hành khung pháp lý mới, bài toán cân bằng giữa đổi mới sáng tạo và an toàn bảo mật trở thành tâm điểm của đời sống số, đặt ra thách thức lớn cho các nhà quản trị truyền thông trong việc định hướng nhận thức công chúng.",
+      "core_message": "Tôn vinh nhà lãnh đạo công nghệ đặt sự an toàn lên trên tốc độ bành trướng, đồng thời phản ánh xu hướng siết chặt quản lý toàn cầu đối với hệ thống AI trong giai đoạn bản lề.",
       "key_quotes": [
         {
-          "quote": "AI đang chịu ít quy định an toàn hơn một hộp sữa hay chiếc máy giặt. AI đang vượt khỏi tầm kiểm soát của con người và chúng ta không nên chờ đến khi một tai nạn xảy ra.",
-          "speaker": "Brad Smith - Chủ tịch Microsoft"
+          "quote": "Hết lần này đến lần khác, những câu chuyện nổi bật nhất trong năm đều nói về bước tiến vượt bậc của AI và, nhiều đến mức đáng ngạc nhiên, là về chính ông Amodei.",
+          "speaker": "Sam Jacobs, Tổng biên tập tạp chí Time"
         }
       ],
       "summary_5w1h": {
-        "who": "Anthropic (Claude), OpenAI (ChatGPT), Microsoft, Google và cộng đồng công nghệ Việt Nam.",
-        "what": "Claude vượt ChatGPT về xu hướng tìm kiếm Google tại Việt Nam; Microsoft cảnh báo AI mất kiểm soát; OpenAI thắt chặt chính sách chống bạo lực.",
-        "when": "Tháng 12/2026.",
-        "where": "Việt Nam và phạm vi toàn cầu.",
-        "why": "Nhu cầu dùng AI giải quyết tác vụ phức tạp tăng cao, đi kèm các thảm kịch an ninh mạng và áp lực từ các vụ kiện pháp lý liên quan đến bạo lực.",
-        "how": "Thông qua báo cáo xu hướng tìm kiếm, các tuyên bố chung về chuẩn mã hóa mới và thuật toán can thiệp tự động vào đoạn chat."
+        "who": "Dario Amodei, CEO công ty Anthropic",
+        "what": "Được tạp chí Time vinh danh là Nhân vật của năm 2026",
+        "when": "Ngày 10-12-2026",
+        "where": "Mỹ và toàn cầu",
+        "why": "Nhờ tiên phong phát triển AI, cảnh báo rủi ro và kêu gọi quản lý chặt chẽ công nghệ này",
+        "how": "Thông qua quyết định tạm dừng phát hành mô hình mới để ưu tiên an toàn và định hình tiêu chuẩn ngành"
       },
-      "pr_lens": "Bài học đắt giá cho người làm PR là việc phân biệt giữa 'Lượng tìm kiếm' (Interest) và 'Thị phần người dùng' (Market Share) để tránh ngụy biện truyền thông. Ngoài ra, việc OpenAI tung ra tính năng kiểm soát bạo lực ngay khi vụ kiện Tumbler Ridge bùng phát là một ví dụ điển hình của PR phòng vệ (Reactive PR) nhằm xoa dịu khủng hoảng hình ảnh trước thềm IPO.",
-      "critical_thinking": "Tại sao một ứng dụng chỉ có 0,47 triệu người dùng như Claude lại đứng trên ChatGPT (20,39 triệu người dùng) trong bảng xếp hạng tìm kiếm Google Việt Nam? Liệu có sự can thiệp từ thuật toán xếp hạng hay chiến dịch PR từ khóa, và liệu các giải pháp an toàn AI của OpenAI có thực sự bảo vệ người dùng hay chỉ là lớp vỏ bọc pháp lý nhằm trốn tránh trách nhiệm báo cáo cơ quan công an?",
-      "sources": [
-        {
-          "name": "VnExpress - Số hóa & AI",
-          "url": "https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html"
-        },
-        {
-          "name": "GenK - Công nghệ & Truyền thông số",
-          "url": "https://genk.vn/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn"
-        },
-        {
-          "name": "The Verge - Tech & Culture",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-        }
-      ]
-    },
-    {
-      "id": "tin-2",
-      "category": "Truyền thông",
-      "title": "Quản Trị Khủng Hoảng Kỷ Nguyên Số: Khi Kỹ Năng Phát Ngôn Trở Thành Tử Huyệt Thương Hiệu",
-      "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
-      "deep_dive": "Môi trường truyền thông số đang đặt các cơ quan quản lý nhà nước lẫn cộng đồng doanh nghiệp vào thế luôn phải 'sống chung với lũ' khủng hoảng. Mới đây, UBND TP.HCM đã phải mở đợt tập huấn quy mô lớn về kỹ năng phát ngôn và ứng phó khủng hoảng truyền thông dành cho đội ngũ cán bộ. Quyết định này đưa ra trong bối cảnh các thông tin sai lệch hay các sự cố truyền thông địa phương có thể bùng phát thành đợt tẩy chay trên mạng xã hội chỉ trong vài giờ, đòi hỏi người phát ngôn phải nắm vững tư duy phản ứng nhanh và minh bạch hóa thông tin.\n\nỞ khía cạnh doanh nghiệp toàn cầu, câu chuyện của CEO Jensen Huang và chiến dịch xử lý khủng hoảng truyền thông của NVIDIA trong 11 ngày sóng gió liên quan đến chuỗi cung ứng chip đã trở thành tình huống kinh điển được giới phân tích mổ xẻ. Thay vì im lặng hay né tránh, NVIDIA đã áp dụng chiến lược 'CEO trực diện': người đứng đầu tập đoàn liên tục xuất hiện, giải thích rõ ràng các vấn đề kỹ thuật và đưa ra cam kết đền bù tổn thất cho đối tác. Sự chủ động này đã dập tắt các tin đồn vô căn cứ và khôi phục giá trị cổ phiếu của hãng chỉ trong chưa đầy hai tuần.\n\nThực tế cho thấy, quản trị khủng hoảng trong kỷ nguyên số không còn dừng lại ở việc 'dập dịch' khi sự cố xảy ra, mà là năng lực quản trị rủi ro chủ động. Tại các diễn đàn talkshow chuyên ngành vừa diễn ra, các chuyên gia truyền thông đều thống nhất rằng trong bối cảnh thuật toán mạng xã hội ưu tiên nội dung tiêu cực để tăng tương tác, sự trì hoãn phát ngôn hoặc tư duy 'che đậy thông tin' của thập kỷ trước chính là con đường ngắn nhất dẫn đến sự sụp đổ danh tiếng của một thương hiệu.",
-      "core_message": "Loạt bài viết khẳng định: Trong kỷ nguyên mạng xã hội, kỹ năng phát ngôn và ứng phó khủng hoảng không còn là nhiệm vụ riêng của phòng PR, mà là năng lực sinh tồn bắt buộc của lãnh đạo. Mục đích truyền thông nhằm nâng cao ý thức cảnh báo rủi ro và chuẩn hóa quy trình ứng phó cho các tổ chức trước làn sóng dư luận.",
-      "key_quotes": [
-        {
-          "quote": "Xử lý khủng hoảng truyền thông trong kỷ nguyên số đòi hỏi doanh nghiệp phải phản ứng tính bằng phút, minh bạch bằng sự thật và lãnh đạo phải là người chịu trách nhiệm đầu tiên.",
-          "speaker": "Báo Nhân Dân điện tử - Tiêu điểm Truyền thông"
-        }
-      ],
-      "summary_5w1h": {
-        "who": "UBND TP.HCM, CEO Jensen Huang (NVIDIA), các chuyên gia truyền thông.",
-        "what": "Tổ chức tập huấn kỹ năng phát ngôn và phân tích các bài học quản trị khủng hoảng thực chiến.",
-        "when": "Tháng 11 - Tháng 12/2026.",
-        "where": "TP.HCM và các diễn đàn truyền thông quốc tế.",
-        "why": "Tốc độ lan truyền tin tức trên không gian mạng quá nhanh khiến các lỗi sai phát ngôn dễ biến thành khủng hoảng toàn diện.",
-        "how": "Tập huấn nghiệp vụ, phân tích case study thực tế và xây dựng kịch bản phản ứng nhanh."
-      },
-      "pr_lens": "Đối với người làm PR, bài học lớn nhất là nguyên tắc 'Thời gian vàng' và vai trò của người phát ngôn. Jensen Huang đã chứng minh rằng hình ảnh người lãnh đạo chân thành, thẳng thắn nhận trách nhiệm (Authentic Leadership) chính là vũ khí hóa giải khủng hoảng sắc bén nhất, vượt xa mọi thông cáo báo chí được soạn thảo cầu kỳ.",
-      "critical_thinking": "Các khóa tập huấn kỹ năng phát ngôn hành chính của nhà nước liệu có thực sự hiệu quả khi đối mặt với sự biến ảo của các drama trên TikTok? Tại sao truyền thông lại ca ngợi chiến dịch 11 ngày của NVIDIA mà ít mổ xẻ những thiệt hại tài chính thực sự hay nguyên nhân sâu xa dẫn đến lỗi sản phẩm ban đầu?",
-      "sources": [
-        {
-          "name": "Google News - Lao Động",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ0w1ZkNqVFRKSGhiVTFyVE40ZHFycFdpcWcwM0dNSnNMUjV4SXAyVWhjMGh0b1J1bDBFbHJhWmZheElWaGFxUXJ3bmR2YUlZdHN6ZlBLc0tfWTB3Tm9pSVJvUnRoR1RmQUVvQ3E0TjVldXdveTQ5VmhnbHB1YWpYbVk2TkF0bktFbXpUMDlERUFBeWp0UjhSUnNmQ0h4Z3cxcnphNk55LVFNZw?oc=5"
-        },
-        {
-          "name": "Google News - Báo Nhân Dân",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEZHbGVMTmROZFRzeGp5ZFQ4WC1PcXJLZlZEOHl2NG1CUHhpVDB5QUVsUDlrSkxzbzA0UVpmMWVuMkpWRkNkMjBIV2tyLWY2M3BrMkY3ZUl1WUJ3LWFNazdhY3lqUjJ6RWRwTnRyQ3c1Y0VqaWZlQzc0ZklyVll2MWlGRGdyY05URHZiYjFxQVhhb29CR1JWZE9OQ05MMGQ3RC12NjQxbndpZm1PLXhaUjlwVmQ0aVM2LWpDbjNWX05FT3BVbGFpNWJWWXNHcVpIZ0pNNw?oc=5"
-        },
-        {
-          "name": "Google News - Kinh tế Môi trường",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXZOM3o5a1ZyZjRpTm9GTmZDRWdVWnFKQmFoMkJTM2lfcDdlakZPUzBOdmxlMmtHVjdLTEFzbGx6c2RmQ0ZFNGFYeTBOS04yQ09uRzl3U1lyNklZc2NsendtVnRmdTJIbndMQ0VrU0JrSTdZX1lLbFNsQW0wSDJMWF9XS0xmVWV6MXdmN0s4b0g4X3R6bW5DZGZSc0tUSzdjU2NTQjkxUkJXOFE?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "tin-3",
-      "category": "Thương hiệu",
-      "title": "Xe Điện Việt Nam Bứt Phá Top 1 Đông Nam Á: Cuộc Đua Bán Lẻ, Robot Và Hạ Tầng Năng Lượng Siêu Trọng",
-      "image_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/gp-1796820175-6877-1796820223.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=oSkGeSwCd1Yzqilu24o0Ig",
-      "deep_dive": "Thị trường ô tô điện Việt Nam vừa chứng kiến sự bùng nổ vô tiền khoáng hậu khi lượng xe bán ra năm 2025 đạt gần 185.000 chiếc – tăng gấp 20 lần chỉ sau 3 năm. Theo Cơ quan Năng lượng Quốc tế (IEA), Việt Nam đã chính thức vượt qua Thái Lan để trở thành thị trường xe điện lớn nhất Đông Nam Á với tỷ lệ xe điện bán mới đạt 40%. Động lực chính đến từ đà 'điện hóa' gần như toàn bộ hệ thống taxi và xe công nghệ, cùng sự thống trị của hãng xe nội địa VinFast ở phân khúc xe nhỏ gọn như VF3, VF5. Chính phủ cũng vừa trình dự thảo tiến tới ngừng sản xuất, nhập khẩu xe nhiên liệu hóa thạch vào năm 2040.\n\nKhông chỉ dừng lại ở bán lẻ ô tô, cuộc chơi xe điện đang lan rộng sang hệ sinh thái công nghiệp phụ trợ, robot và tài chính. Tập đoàn Geleximco của đại gia Vũ Văn Tiền vừa khánh thành nhà máy ô tô Omoda & Jaecoo (vốn đầu tư dự kiến 875 triệu USD) và bắt tay với tập đoàn Chery (Trung Quốc) để khởi công nhà máy sản xuất robot hình người tại Hưng Yên. Đáng chú ý, ngân hàng ABBank cũng được đưa vào cuộc chơi nhằm cung cấp giải pháp tài chính xe hơi. Đi đôi với xe điện là bài toán năng lượng: PV GAS vừa vận hành bồn chứa khí LNG siêu lạnh 180.000 m³ tại Thị Vải – công trình chịu nhiệt âm 162 độ C với 30.000 m³ bê tông và 3.500 tấn thép, đảm bảo nguồn khí xanh cho hạ tầng năng lượng quốc gia.\n\nTuy nhiên, ngành xe điện Việt Nam vẫn đang đứng trước 'nút thắt cổ chai' về hạ tầng sạc. Mô hình 'con gà - quả trứng' khiến người dân e ngại mua xe nếu thiếu trạm sạc, trong khi nhà đầu tư trạm sạc lại ngại rót vốn khi lượng xe chưa đủ lớn. Hiện các doanh nghiệp như Tasco Auto đang nỗ lực lập liên minh kết nối 10 đơn vị vận hành trạm sạc dùng chung để giải bài toán dùng riêng độc quyền của từng hãng xe.",
-      "core_message": "Sự xuất hiện dồn dập của các con số kỷ lục và siêu dự án khẳng định quyết tâm chuyển đổi xanh của Việt Nam. Thông điệp truyền thông hướng tới việc xây dựng niềm tin thị trường, thu hút vốn đầu tư nước ngoài và chuẩn bị tâm lý cho công chúng trước các chính sách siết chặt khí thải trong tương lai gần.",
-      "key_quotes": [
-        {
-          "quote": "Cứ 3 ô tô bán ra tại Việt Nam thì có một chiếc là xe điện. Tỷ trọng xe điện bán mới đạt 40%, đưa Việt Nam trở thành thị trường xe điện lớn nhất Đông Nam Á.",
-          "speaker": "Theo Báo cáo Triển vọng xe điện toàn cầu IEA (Dẫn bởi VnExpress)"
-        }
-      ],
-      "summary_5w1h": {
-        "who": "Cục Đăng kiểm Việt Nam, VinFast, Geleximco, Chery, ABBank, PV GAS.",
-        "what": "Thị trường ô tô điện Việt Nam tăng 20 lần; Geleximco đầu tư tổ hợp xe - robot; PV GAS vận hành kho LNG siêu nặng.",
-        "when": "Tháng 12/2026.",
-        "where": "Việt Nam (Hà Nội, TPHCM, Hưng Yên, Bà Rịa - Vũng Tàu).",
-        "why": "Chiến lược chuyển đổi năng lượng xanh của Chính phủ và cơ hội chiếm lĩnh thị phần phương tiện giao thông mới.",
-        "how": "Điện hóa xe taxi/công nghệ, xây dựng liên minh trạm sạc và hợp tác liên quốc gia về công nghệ robot/tài chính."
-      },
-      "pr_lens": "Dưới góc độ PR Thương hiệu, VinFast và Geleximco đang áp dụng chiến lược 'Green Storytelling' gắn liền với lòng tự tôn dân tộc và định hướng vĩ mô của quốc gia. Việc liên tục công bố các con số 'kỷ lục Đông Nam Á' hay 'công trình 300 triệu USD' giúp nâng tầm vị thế thương hiệu từ kinh doanh thuần túy sang vai trò kiến tạo nền kinh tế xanh.",
-      "critical_thinking": "Sự tăng trưởng 20 lần của xe điện thực chất phụ thuộc rất lớn vào đội xe taxi/công nghệ (chiếm 63% xe con kinh doanh), vậy nhu cầu thực sự từ người tiêu dùng cá nhân là bao nhiêu? Liệu việc Geleximco ồ ạt hợp tác với các tập đoàn Trung Quốc làm ô tô và robot có tạo ra rủi ro lệ thuộc công nghệ và xung đột lợi ích tài chính khi đưa ngân hàng ABBank vào hệ sinh thái?",
-      "sources": [
-        {
-          "name": "VnExpress - Kinh doanh",
-          "url": "https://vnexpress.net/thi-truong-oto-dien-viet-nam-tang-gan-20-lan-sau-3-nam-5154372.html"
-        },
-        {
-          "name": "CafeF - Doanh nghiệp (Geleximco)",
-          "url": "https://cafef.vn/dai-gia-vu-van-tien-tiep-tuc-bat-tay-ong-lon-trung-quoc-san-xuat-o-to-robot-dua-ca-ngan-hang-vao-cuoc-choi-188261210072800961.chn"
-        },
-        {
-          "name": "CafeF - Doanh nghiệp (PV GAS)",
-          "url": "https://cafef.vn/viet-nam-co-bon-chua-khi-sieu-lanh-180000-m-dat-tren-1552-coc-dong-sau-50m-dung-30000-m-be-tong-va-3500-tan-thep-188261209225723397.chn"
-        }
-      ]
-    },
-    {
-      "id": "tin-4",
-      "category": "Văn hóa/Giải trí",
-      "title": "Showbiz Giữa Hai Chiều Cảm Xúc: Tranh Cãi 'Điểm 1' Tại MGI All Stars Và Nghị Lực Của YouTuber Hậu Hoàng",
-      "image_url": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/9/93312343943265658976355574424115891851039295n-1-1796858025143472330634-129-0-844-1366-crop-17968581036151132855610.jpg",
-      "deep_dive": "Đêm bán kết 2 cuộc thi MGI All Stars 2026 tại Thái Lan đang bùng nổ làn sóng phẫn nộ trên mạng xã hội Việt Nam khi thí sinh Bùi Lý Thiên Hương nhận điểm 1 vô lý từ giám khảo Omar Harfouch ở phần thi giấu mặt (No Face), dù 6 giám khảo còn lại chấm cô từ 7 đến 7,9 điểm. Trước đó ở phần thi bikini, vị giám khảo này cũng chỉ cho cô 2 điểm. Sự bất nhất cảm tính của Omar – khi sẵn sàng cho điểm 10 một thí sinh 'trồng cây chuối' trên sân khấu nhưng lại 'chèn ép' đại diện Việt Nam – đã khiến khán giả đặt dấu hỏi lớn về tính minh bạch và tiêu chuẩn chuyên môn của đấu trường sắc đẹp này.\n\nỞ một nhịp điệu hoàn toàn trái ngược, thông tin YouTuber Hậu Hoàng (31 tuổi) đang tích cực điều trị ung thư máu tại bệnh viện đã chạm tới trái tim của đông đảo công chúng. Dù phải trải qua những cơn đau tiêm truyền khiến tay chân bầm tím và sự hoang mang ban đầu, cô vẫn giữ tinh thần lạc quan, ca hát khích lệ các bệnh nhân cùng khoa. Sự xuất hiện vội vã từ xa của các đồng nghiệp như Diệu Nhi, Dương Hoàng Yến, Khánh Vân cùng hàng nghìn lời chúc từ khán giả đã trở thành nguồn sức mạnh tinh thần lớn lao giúp nữ YouTuber vượt qua giai đoạn điều trị hóa trị vô khuẩn khắt khe.\n\nSong song đó, mảng văn hóa ghi nhận nét đẹp tri thức quen thuộc khi cựu Tổng thống Mỹ Barack Obama công bố danh sách 14 cuốn sách yêu thích nhất năm 2026. Đáng chú ý, cuốn tiểu sử về Demis Hassabis – nhà đồng sáng lập DeepMind đoạt giải Nobel Hóa học 2024 – đã được ông Obama trân trọng giới thiệu, bên cạnh các tác phẩm văn học khai thác chiều sâu tâm lý con người và vấn đề nhập cư như 'American Hagwon'.",
-      "core_message": "Bức tranh giải trí - văn hóa thể hiện hai thái cực: sự sáo rỗng, cố tình tạo scandal chiêu trò của các cuộc thi sắc đẹp thương mại đối lập hoàn toàn với giá trị nhân văn chân thật từ nghị lực sống của người nổi tiếng và sự lan tỏa tri thức từ các biểu tượng văn hóa.",
-      "key_quotes": [
-        {
-          "quote": "Sự tử tế và tình yêu của mọi người đã kéo tôi ra khỏi cái hố sâu tuyệt vọng nhất trong cuộc đời.",
-          "speaker": "YouTuber Hậu Hoàng"
-        }
-      ],
-      "summary_5w1h": {
-        "who": "Bùi Lý Thiên Hương, Giám khảo Omar Harfouch, YouTuber Hậu Hoàng, Cựu Tổng thống Barack Obama.",
-        "what": "Tranh cãi điểm 1 tại MGI All Stars; Hậu Hoàng điều trị ung thư máu; Obama công bố danh sách sách hay 2026.",
-        "when": "Tháng 12/2026.",
-        "where": "Thái Lan, Việt Nam, Mỹ.",
-        "why": "Cách chấm điểm gây sốc của giám khảo pageant; nhu cầu chia sẻ tình trạng sức khỏe với fan; thói quen tổng kết văn hóa cuối năm.",
-        "how": "Chấm điểm cực đoan trên sóng trực tiếp, chia sẻ nhật ký điều trị qua mạng xã hội và đăng tải danh sách đọc trên Instagram."
-      },
-      "pr_lens": "Hành động chấm điểm 1 của vị giám khảo MGI All Stars là biểu hiện điển hình của chiến lược 'Rage-Baiting PR' (cố tình kích động sự giận dữ để kéo tương tác dư luận). Trong khi đó, cách Hậu Hoàng đối mặt với căn bệnh hiểm nghèo là bài học về Personal Branding bằng sự chân thành (Authenticity) – khi năng lượng tích cực tự nhiên sẽ tạo ra làn sóng ủng hộ bền vững nhất mà không cần bất kỳ kịch bản PR nào.",
-      "critical_thinking": "Liệu việc giám khảo Omar chấm điểm siêu thấp cho Bùi Lý Thiên Hương có phải là kịch bản được dàn xếp trước nhằm câu câu view cho đêm chung kết MGI All Stars vốn đang giảm nhiệt? Việc truyền thông liên tục xoáy sâu vào chi tiết bầm tím hay nước mắt của Hậu Hoàng có đang vô tình vượt qua ranh giới riêng tư của người bệnh?",
+      "pr_lens": "Đây là một chiến lược định vị danh tiếng xuất sắc ở cấp độ vĩ mô. Bằng cách chủ động làm chậm tốc độ thương mại hóa để đề cao sự an toàn, CEO và doanh nghiệp tự khắc họa bản thân như một người gác cổng có trách nhiệm, qua đó chiếm trọn lòng tin của giới lập pháp và công chúng trong khủng hoảng niềm tin công nghệ.",
+      "critical_thinking": "Liệu việc một doanh nghiệp tự nguyện giảm tốc độ phát triển có thực sự xuất phát từ đạo đức nghề nghiệp, hay đây chỉ là một đòn bẩy chiến lược nhằm đón đầu các hành lang pháp lý sắp sửa được nhà nước áp đặt lên toàn ngành?",
       "sources": [
         {
           "name": "Tuổi Trẻ - Tin mới",
-          "url": "https://tuoitre.vn/mgi-all-stars-bui-ly-thien-huong-nhan-1-diem-khan-gia-dong-vien-khoi-can-thi-nua-dau-chi-dep-roi-100261210062134493.htm"
-        },
-        {
-          "name": "VnExpress - Giải trí",
-          "url": "https://vnexpress.net/nhung-cuon-sach-ong-obama-yeu-thich-nhat-nam-2026-5154183.html"
-        },
-        {
-          "name": "Dân Trí - Sự kiện",
-          "url": "https://dantri.com.vn/giai-tri/tinh-hinh-hau-hoang-khi-dieu-tri-ung-thu-mau-tuoi-31-xuc-dong-nhac-ve-me-20261210000911372.htm"
-        }
-      ]
-    },
-    {
-      "id": "tin-5",
-      "category": "Phá bong bóng",
-      "title": "Nghịch Lý Thị Trường Lao Động Kỹ Thuật Và Lỗ Hổng Quản Lý Thuế Của Kiều Bào Cuối Năm",
-      "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/08/2aoborhkhlksmckgstfxsfhotyzchq-1516-8289-1796740357.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=zy6nyEMbC5bhzFtxCBX0-g",
-      "deep_dive": "Thị trường sản xuất Việt Nam đang rơi vào một nghịch lý nhức nhối: 'thừa người nhưng thiếu lao động'. Khảo sát tại các khu công nghiệp cho thấy hơn 78% doanh nghiệp đang đầu tư máy móc tự động hóa và robot để cắt giảm nhân công phổ thông. Tuy nhiên, khi chuyển sang công nghệ cao, các nhà máy lại khủng hoảng thiếu lực lượng kỹ thuật viên vận hành và bảo trì. PGS.TS Nguyễn Anh Thi chỉ ra nguyên nhân cốt lõi nằm ở cơ cấu tháp nhân lực bị lệch: Việt Nam có lực lượng lao động phổ thông quá đông ở đáy tháp nhưng lại thiếu hụt trầm trọng tầng kỹ thuật trung gian do tâm lý xã hội vẫn quá chuộng bằng đại học, coi nhẹ học nghề.\n\nỞ một góc nhìn chính sách khác, thời điểm cận Tết Nguyên đán đang ghi nhận làn sóng hoang mang của nhiều kiều bào khi chuẩn bị về quê đón Tết. Nguyên do xuất phát từ quy định tạm hoãn xuất cảnh đối với cá nhân nợ thuế. Nhiều người định cư nước ngoài lâu năm, không còn số điện thoại Việt Nam, chưa có tài khoản VNeID hoặc quên mã số thuế cũ lo ngại mình bị vướng nghĩa vụ thuế tồn đọng từ các doanh nghiệp đã ngừng hoạt động từ hàng chục năm trước mà không hay biết.\n\nTrước những lo lắng này, Cục Thuế đã phải tổ chức tọa đàm khẩn cấp để tháo gỡ. Đại diện cơ quan thuế khẳng định người dân có thể tra cứu tình trạng nợ thuế bằng cả số CMND, căn cước hoặc hộ chiếu cũ trên website ngành thuế. Đồng thời, các quy định mới theo Nghị quyết 63 sẽ xem xét xóa tiền chậm nộp lệ phí môn bài và miễn phạt chậm nộp tờ khai cho các doanh nghiệp đã dừng hoạt động thực tế, giúp kiều bào trút bỏ gánh nặng tâm lý khi quay về quê hương.",
-      "core_message": "Nhóm bài viết thực hiện nhiệm vụ 'bóc tách sự thật' (Myth-Busting): vạch rõ rào cản đào tạo nghề đang ngáng chân tiến trình tự động hóa nền kinh tế, đồng thời chỉ ra những bất cập trong việc đồng bộ hóa dữ liệu số khiến chính sách quản lý thuế vô tình gây tâm lý hoảng loạn cho cộng đồng kiều bào.",
-      "key_quotes": [
-        {
-          "quote": "Nghịch lý 'thừa người nhưng thiếu lao động' xuất phát từ cơ cấu tháp nhân lực. Việt Nam đông lao động phổ thông nhưng thiếu hụt trầm trọng tầng kỹ thuật trung gian.",
-          "speaker": "PGS.TS Nguyễn Anh Thi - Tổng giám đốc Công ty Citares"
-        }
-      ],
-      "summary_5w1h": {
-        "who": "Doanh nghiệp sản xuất, công nhân, kiều bào Việt kiều, Cục Thuế.",
-        "what": "Nghịch lý thiếu kỹ thuật viên vận hành máy tự động; Kiều bào lo bị hoãn xuất cảnh vì nợ thuế cũ.",
-        "when": "Tháng 12/2026.",
-        "where": "Các KCN tại TP.HCM và hệ thống quản lý thuế toàn quốc.",
-        "why": "Tâm lý chuộng bằng đại học làm lệch tháp nhân lực; chuyển đổi số thuế chưa bao phủ hết đối tượng ở nước ngoài.",
-        "how": "Doanh nghiệp tự đào tạo lại công nhân; Cục Thuế mở kênh tra cứu trực tuyến và miễn giảm phạt thuế tồn đọng."
-      },
-      "pr_lens": "Việc Cục Thuế chủ động phối hợp tổ chức tọa đàm giải đáp thắc mắc về tạm hoãn xuất cảnh là một bước đi PR Chính quyền (Public Affairs) kịp thời nhằm chặn đứng các tin đồn thất thiệt trên các hội nhóm kiều bào. Đối với doanh nghiệp, câu chuyện nâng cấp công nhân đứng máy tự động là minh chứng cho việc PR nhân sự phải đi đôi với chính sách đào tạo lại (Reskilling) thực chất.",
-      "critical_thinking": "Cơ quan thuế tuyên bố 95% mã số thuế đã chuẩn hóa, nhưng tại sao việc tra cứu từ nước ngoài vẫn gặp rào cản kỹ thuật nếu không có VNeID? Liệu làn sóng tự động hóa trong các nhà máy may mặc có thực sự giải quyết được bài toán năng suất hay chỉ đang đẩy hàng triệu lao động phổ thông không được đào tạo lại ra đường?",
-      "sources": [
-        {
-          "name": "VnExpress - Tin nổi bật",
-          "url": "https://vnexpress.net/cach-thoat-vong-xoay-nhan-cong-dat-do-kho-tim-5152122.html"
-        },
-        {
-          "name": "VnExpress - Kinh doanh",
-          "url": "https://vnexpress.net/kieu-bao-lo-vuong-no-thue-cu-khi-ve-que-don-tet-5154386.html"
+          "url": "https://tuoitre.vn/tap-chi-time-vinh-danh-ceo-anthropic-la-nhan-vat-cua-nam-2026-100261210222630657.htm"
         }
       ]
     }
