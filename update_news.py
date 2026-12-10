@@ -76,7 +76,7 @@ def scrape_full_article(article_url):
             if len(p_text) > 60 and not any(skip in p_text.lower() for skip in ["cookie", "bản quyền", "đăng nhập", "quảng cáo", "theo dõi chúng tôi"]):
                 clean_paras.append(p_text)
 
-        full_text = "\n".join(clean_paras)[:3200]
+        full_text = "\n".join(clean_paras)[:2600]
         return og_img, full_text
     except Exception:
         return "", ""
@@ -86,8 +86,8 @@ def fetch_rss_items():
     for source_name, url in RSS_FEEDS:
         try:
             feed = feedparser.parse(url)
-            for entry in feed.entries[:6]:
-                raw_summary = clean_html(entry.get("summary", ""))[:250]
+            for entry in feed.entries[:4]:
+                raw_summary = clean_html(entry.get("summary", ""))[:180]
                 articles.append({
                     "source": source_name,
                     "title": entry.get("title", ""),
@@ -99,7 +99,7 @@ def fetch_rss_items():
             print(f"Lỗi đọc nguồn {source_name}: {e}")
     return articles
 
-def call_gemini_json(prompt, max_attempts=4):
+def call_gemini_json(prompt, max_attempts=6):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"}
@@ -125,9 +125,9 @@ def call_gemini_json(prompt, max_attempts=4):
             except Exception as e:
                 last_error = f"{model} -> Exception: {e}"
                 print(last_error)
-            time.sleep(3)
+            time.sleep(4)
 
-        wait_seconds = attempt * 15
+        wait_seconds = min(attempt * 15, 60)
         print(f"Server Google đang bận, đợi {wait_seconds} giây...")
         time.sleep(wait_seconds)
 
@@ -262,7 +262,7 @@ def main():
 
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Hoàn tất cập nhật ấn bản v4!")
+    print("Hoàn tất cập nhật ấn bản v4.1!")
 
 if __name__ == "__main__":
     main()
