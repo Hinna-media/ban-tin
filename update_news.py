@@ -139,8 +139,8 @@ Bạn là Tổng biên tập đang chọn tin cho Hinna — sinh viên ngành Tr
 Danh sách các tin mới nhất trong 24h qua:
 {json.dumps(articles, ensure_ascii=False)}
 
-Chọn đúng 5 sự việc có giá trị thảo luận cao nhất (ưu tiên Truyền thông, Thương hiệu, Công nghệ/AI, Văn hóa/Giải trí). BẮT BUỘC có 1 chủ đề thuộc nhóm "Phá bong bóng" (kinh tế vĩ mô, chính sách hoặc xu hướng xã hội nằm ngoài vùng thuật toán thông thường).
-Với mỗi chủ đề, gom 2 đến 3 bài báo liên quan nhất trong danh sách trên (ưu tiên link trực tiếp từ VnExpress, Tuổi Trẻ, Thanh Niên, Dân Trí, CafeF, GenK, The Verge).
+Chọn đúng 5 sự việc/chủ đề có giá trị thảo luận cao nhất (ưu tiên Truyền thông, Thương hiệu, Công nghệ/AI, Văn hóa/Giải trí). BẮT BUỘC có 1 chủ đề thuộc nhóm "Phá bong bóng" (kinh tế vĩ mô, chính sách hoặc xu hướng xã hội nằm ngoài vùng thuật toán thông thường).
+Với mỗi chủ đề, gom 2 đến 3 bài báo liên quan nhất trong danh sách trên.
 
 Trả về JSON THUẦN TÚY dạng mảng 5 object:
 [
@@ -157,25 +157,25 @@ Trả về JSON THUẦN TÚY dạng mảng 5 object:
 
 def write_deep_briefings(enriched_topics):
     prompt = f"""
-Bạn là Giám đốc Chiến lược Truyền thông viết ấn bản chuyên sâu buổi sáng cho một độc giả duy nhất (tên là Hinna, biệt danh ở nhà là Meo Meo — sinh viên Truyền thông đa phương tiện).
+Bạn là Giám đốc Chiến lược Truyền thông viết ấn bản chuyên sâu dành riêng cho Hinna (biệt danh thân mật: Meo Meo) — sinh viên năm 2 ngành Truyền thông đa phương tiện tại Việt Nam.
 
-Dữ liệu TOÀN VĂN 5 chủ đề từ nhiều nguồn báo:
+Dưới đây là 5 chủ đề đã được thu thập TOÀN VĂN nội dung từ nhiều nguồn báo khác nhau:
 {json.dumps(enriched_topics, ensure_ascii=False)}
 
-QUY TẮC DIỄN ĐẠT BẮT BUỘC:
-1. VĂN PHONG THUẦN VIỆT SẮC SẢO: Tuyệt đối KHÔNG mở ngoặc dịch nghĩa tiếng Anh sau cụm từ tiếng Việt đã rõ nghĩa (cấm viết kiểu "định vị thương hiệu (brand positioning)", "khủng hoảng truyền thông (media crisis)", "trí tuệ nhân tạo (AI)"). Chỉ giữ thuật ngữ tiếng Anh chuyên ngành thật sự cần thiết và không giải thích lặp lại.
-2. TÁCH BIỆT TÊN GỌI: Ở lời chào buổi sáng, chỉ dùng DUY NHẤT một tên ("Dear Meo Meo," hoặc "Dear Hinna,"), tuyệt đối không ghép cả hai tên cùng lúc.
-3. ĐỘ SÂU NỘI DUNG:
-   - "deep_dive": Viết 3 đến 4 đoạn văn mạch lạc (ngăn cách bằng \\n\\n) kể rõ bối cảnh, diễn biến, số liệu thực tế và nút thắt vấn đề.
-   - "key_quotes": Trích 1 đến 2 phát ngôn nguyên văn hoặc nhận định đắt giá nhất từ bài báo gốc.
-   - "core_message": Phân tích rõ mục đích của loạt bài viết này và thông điệp ngầm mà truyền thông/chủ thể muốn truyền tải (3-4 câu).
-   - "pr_lens": Bài học chiến lược PR, quản trị danh tiếng hoặc rủi ro khủng hoảng (3-4 câu).
-   - "critical_thinking": Điểm mâu thuẫn giữa các nguồn báo (nếu có), góc khuất bị bỏ qua hoặc 2 câu hỏi phản biện sắc bén.
+QUY TẮC VĂN PHONG & BỐ CỤC (BẮT BUỘC TUÂN THỦ):
+1. KHÔNG CHÈN TIẾNG ANH THỪA: Tuyệt đối không viết từ tiếng Việt rồi mở ngoặc giải thích bằng tiếng Anh đồng nghĩa (cấm viết kiểu: "khủng hoảng truyền thông (media crisis)", "định vị thương hiệu (brand positioning)"). Chỉ dùng từ tiếng Anh nếu đó là thuật ngữ chuyên ngành quốc tế không có từ tiếng Việt thay thế gọn hơn (như PR, KPI, AI, Data Center).
+2. TÁCH BIỆT TÊN GỌI: Ở "greeting_title" chỉ viết "Dear Meo Meo," (tuyệt đối không viết ghép cả Hinna và Meo Meo cạnh nhau). Trong "daily_quote" có thể xưng gọi "Meo Meo" hoặc "Hinna" một cách tự nhiên, chỉ dùng một tên.
+3. CHIỀU SÂU NỘI DUNG:
+   - "deep_dive": Viết 3 đoạn văn mạch lạc (ngăn cách bằng \\n\\n, tổng ~300-400 chữ) kể rõ bối cảnh, diễn biến, số liệu thực tế và nút thắt vấn đề.
+   - "key_quotes": Trích 1 câu nói nguyên văn hoặc luận điểm đắt giá nhất, ngắn gọn súc tích (dưới 45 chữ) để trình bày đẹp ở cột hẹp bên trái.
+   - "core_message": Phân tích rõ mục đích của bài viết và thông điệp cốt lõi mà truyền thông/chủ thể muốn truyền tải (3-4 câu sắc sảo).
+   - "pr_lens": Bài học chiến lược PR, quản trị danh tiếng hoặc rủi ro khủng hoảng (3 câu).
+   - "critical_thinking": Điểm mâu thuẫn giữa các nguồn, góc khuất bị bỏ qua hoặc 2 câu hỏi phản biện sắc bén (3 câu).
 
-Trả về JSON THUẦN TÚY:
+Trả về JSON THUẦN TÚY theo cấu trúc:
 {{
   "greeting_title": "Dear Meo Meo,",
-  "daily_quote": "Lời nhắn buổi sáng ngắn gọn + 1 câu quote truyền cảm hứng về tư duy truyền thông và phản biện (2-3 câu).",
+  "daily_quote": "Lời nhắn buổi sáng truyền cảm hứng + 1 câu quote sắc sảo về tư duy truyền thông và phản biện (2 câu).",
   "articles": [
     {{
       "id": "tin-1",
@@ -183,13 +183,13 @@ Trả về JSON THUẦN TÚY:
       "title": "Tiêu đề báo chí sắc sảo bằng tiếng Việt",
       "image_url": "Link ảnh đẹp nhất từ dữ liệu đầu vào",
       "deep_dive": "Đoạn 1...\\n\\nĐoạn 2...\\n\\nĐoạn 3...",
+      "core_message": "Mục đích và thông điệp cốt lõi...",
       "key_quotes": [
         {{
           "quote": "Câu nói nguyên văn hoặc luận điểm đắt giá nhất...",
-          "speaker": "Tên nhân vật / Chức danh hoặc Tên nguồn báo"
+          "speaker": "Tên nhân vật / Chức danh hoặc Tên báo"
         }}
       ],
-      "core_message": "Mục đích và thông điệp cốt lõi...",
       "summary_5w1h": {{
         "who": "Chủ thể liên quan",
         "what": "Sự việc cốt lõi",
@@ -262,7 +262,7 @@ def main():
 
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Hoàn tất cập nhật bản tin!")
+    print("Hoàn tất cập nhật ấn bản v4!")
 
 if __name__ == "__main__":
     main()
