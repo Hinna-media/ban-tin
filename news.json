@@ -1,192 +1,359 @@
 {
-  "updated_at": "07:25 - 23/12/2026",
+  "updated_at": "07:26 - 24/12/2026",
   "greeting_title": "Dear Meo Meo,",
-  "daily_quote": "Chào Meo Meo, thế giới truyền thông số hôm nay chuyển động không ngừng, hãy luôn giữ cái đầu lạnh và tư duy phản biện sắc bén để làm chủ mọi tình huống. Bản lĩnh thực sự nằm ở việc nhìn thấu bản chất đằng sau mỗi làn sóng thông tin.",
+  "daily_quote": "Chào buổi sáng Meo Meo, chúc bạn một ngày mới đầy tỉnh táo để làm chủ chiến lược truyền thông và bản lĩnh vượt qua mọi giới hạn đạo đức số. Tư duy phản biện sắc bén chính là chiếc khiên vững chắc nhất giúp định vị giá trị thực giữa vô vàn biến động của thời đại.",
   "news": [
     {
       "id": "tin-1",
       "category": "Truyền thông",
-      "title": "Quản trị khủng hoảng truyền thông kỷ nguyên số: Bài học từ 11 ngày sóng gió của NVIDIA đến tư duy phát ngôn hiện đại",
+      "title": "Xu hướng truyền thông sáng tạo 2026: Khi trải nghiệm dài hạn và tư duy chiến lược toàn cầu định hình tương lai ngành",
       "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
-      "deep_dive": "Kỷ nguyên số với tốc độ lan truyền thông tin theo chiều ngang đặt các thương hiệu toàn cầu lẫn cơ quan quản lý trước những rủi ro truyền thông chưa từng có. Câu chuyện Jensen Huang cùng NVIDIA chèo lái tập đoàn qua 11 ngày sóng gió trước những nghi ngại về nguồn cung và căng thẳng địa chính trị là minh chứng điển hình. Không né tránh hay trì hoãn, vị Tổng Giám đốc này đã trực tiếp xuất hiện, minh bạch hóa dữ liệu và khẳng định tầm nhìn dài hạn, biến rủi ro rớt giá cổ phiếu thành cơ hội củng cố niềm tin với các nhà đầu tư.\n\nỞ góc độ quản trị công tại Việt Nam, TP.HCM mới đây cũng đẩy mạnh các khóa tập huấn kỹ năng phát ngôn và ứng phó khủng hoảng cho đội ngũ cán bộ. Điều này thể hiện sự chuyển dịch chiến lược từ thế phòng ngự thụ động sang chủ động đối thoại. Việc xử lý thông tin sai lệch hay các tình huống nhạy cảm trên không gian mạng hiện không còn là bài toán riêng của doanh nghiệp thương mại, mà đã trở thành kỹ năng sinh tồn bắt buộc của mọi tổ chức.\n\nNhìn về bức tranh ngành truyền thông sáng tạo đến năm 2026, quản trị rủi ro và đầu tư trải nghiệm dài hạn sẽ là hai trụ cột song hành cùng doanh nghiệp. Tốc độ lan truyền tin tức và sự can thiệp của AI đòi hỏi nhân sự truyền thông thế hệ mới phải sở hữu tư duy dữ liệu sắc bén cùng bản lĩnh linh hoạt. Đối với một sinh viên ngành Truyền thông đa phương tiện như Hinna, việc làm chủ kỹ năng thẩm định thông tin và chuẩn bị kịch bản ứng biến chính là chìa khóa để giữ vững vị thế chủ động.",
-      "core_message": "Mục đích cốt lõi của bài phân tích là trang bị cho nhân sự truyền thông tương lai cái nhìn toàn diện về bản chất khủng hoảng trong môi trường số. Khủng hoảng không đơn thuần là một sự cố truyền thông, mà là bài kiểm tra thực lực và độ tin cậy của thương hiệu. Thông điệp then chốt gửi tới Hinna: Sự chủ động, tốc độ phản ứng dựa trên dữ liệu chuẩn xác và tính nhất quán trong thông điệp chính là chiếc khiên vững chắc nhất bảo vệ danh tiếng tổ chức.",
+      "deep_dive": "Ngành truyền thông sáng tạo tại Việt Nam đang đứng trước một bước ngoặt bản lề khi bước vào năm 2026. Các báo cáo chuyên gia chỉ ra rằng các thương hiệu không thể tiếp tục duy trì các chiến dịch ngắn hạn mang tính bề nổi, mà buộc phải chuyển dịch sang đầu tư bài bản vào trải nghiệm dài hạn và nâng cao năng lực quản trị khủng hoảng. Sự thay đổi hành vi của công chúng số đòi hỏi nguồn nhân lực ngành không chỉ vững chuyên môn kỹ thuật mà còn phải linh hoạt thích ứng với các biến động khôn lường của thị trường.\n\nSong hành cùng sự chuyển dịch trong nước, vị thế của giới học thuật và chiến lược gia Việt Nam trên trường quốc tế cũng ghi nhận bước tiến quan trọng. Việc các học giả Việt Nam trực tiếp tham gia biên soạn chuyên khảo quốc tế về truyền thông chiến lược trong khối BRICS cho thấy tư duy nghiên cứu và thực tiễn của nước ta đang dần vươn  tầm khu vực. Đây là bảo chứng cho thấy năng lực tiếp cận các vấn đề vĩ mô, vượt ra khỏi lằn ranh của các chiến dịch quảng cáo thông thường để tiến tới tầm nhìn chiến lược dài hạn.\n\nTuy nhiên, nút thắt lớn nhất hiện nay nằm ở khoảng cách giữa lý luận vĩ mô và năng lực thực thi tại các doanh nghiệp vừa và nhỏ. Trong khi thị trường đòi hỏi sự thích ứng linh hoạt với công nghệ và dữ liệu, hệ thống đào tạo nhân sự trẻ vẫn đang chật vật bắt kịp tốc độ. Nếu không sớm giải quyết bài toán đồng bộ hóa giữa tư duy chiến lược toàn cầu và kỹ năng thực chiến bản địa, ngành truyền thông Việt Nam sẽ khó lòng bứt phá bền vững trong thập kỷ mới.",
+      "core_message": "Bài viết nhằm cung cấp cho sinh viên ngành Truyền thông đa phương tiện cái nhìn toàn cảnh về bức tranh chiến lược năm 2026, nơi đòi hỏi sự kết hợp giữa trải nghiệm thương hiệu dài hạn và tầm nhìn nghiên cứu quốc tế. Thông điệp cốt lõi là nhân sự trẻ cần chủ động nâng cao tư duy quản trị rủi ro và khả năng thích ứng linh hoạt thay vì chỉ tập trung vào kỹ năng sáng tạo bề nổi.",
       "key_quotes": [
         {
-          "quote": "Thương hiệu nên đầu tư trải nghiệm dài hạn và quản trị khủng hoảng; nhân sự cần vững chuyên môn, linh hoạt thích ứng với thị trường.",
+          "quote": "Thương hiệu nên đầu tư trải nghiệm dài hạn và quản trị khủng hoảng; Nhân sự cần vững chuyên môn, linh hoạt thích ứng.",
           "speaker": "Advertising Vietnam"
         }
       ],
       "summary_5w1h": {
-        "who": "NVIDIA (Jensen Huang), chính quyền TP.HCM và các đơn vị truyền thông sáng tạo",
-        "what": "Ứng phó khủng hoảng truyền thông và xây dựng chiến lược phát ngôn chủ động trong kỷ nguyên số",
-        "when": "Các sự kiện diễn ra gần đây và định hướng chiến lược phát triển đến năm 2026",
-        "where": "Thị trường toàn cầu và Việt Nam",
-        "why": "Môi trường số khiến thông tin tiêu cực phát tán tức thì, đe dọa trực tiếp đến danh tiếng và giá trị thương hiệu",
-        "how": "Trực tiếp đối thoại, minh bạch dữ liệu, tập huấn kỹ năng phát ngôn và xây dựng kịch bản rủi ro linh hoạt"
+        "who": "Các thương hiệu, chuyên gia truyền thông và học giả Việt Nam",
+        "what": "Định hướng xu hướng truyền thông sáng tạo 2026 và dấu ấn nghiên cứu chiến lược quốc tế",
+        "when": "Năm 2026",
+        "where": "Việt Nam và trường quốc tế",
+        "why": "Thị trường đòi hỏi sự chuyển dịch từ chiến dịch ngắn hạn sang giá trị dài hạn và năng lực quản trị rủi ro",
+        "how": "Thông qua báo cáo chuyên gia, nghiên cứu chuyên khảo quốc tế và đổi mới năng lực nhân sự"
       },
-      "pr_lens": "Quản trị khủng hoảng hiện đại không phải là dập tắt dư luận hay che đậy sự thật, mà là nghệ thuật kiểm soát thời gian vàng để tái định hướng dòng thông tin. Việc chủ động xây dựng kịch bản rủi ro và duy trì thông điệp nhất quán giúp tổ chức duy trì niềm tin của công chúng. Một danh tiếng bền vững phải được bồi đắp từ trải nghiệm thực tế dài hạn chứ không thể dựa vào giải pháp đối phó ngắn hạn.",
-      "critical_thinking": "Điểm mâu thuẫn lớn nhất hiện nay nằm ở khoảng cách tốc độ giữa quy trình duyệt phát ngôn truyền thống và áp lực thời gian thực của mạng xã hội. Nhiều tổ chức vẫn lúng túng giữa việc công bố thông tin ngay lập tức hay chờ đợi phê duyệt qua nhiều cấp thẩm quyền. Liệu việc lạm dụng các thông điệp PR được gọt giũa kỹ lưỡng có thực sự xoa dịu công chúng hay đang vô tình làm giảm độ chân thành của thương hiệu?",
+      "pr_lens": "Dưới lăng kính PR, năm 2026 đánh dấu sự lên ngôi của chiến lược quản trị danh tiếng dựa trên nền tảng trải nghiệm bền vững thay vì chỉ xử lý khủng hoảng sự vụ. Các tổ chức phải xem truyền thông chiến lược là một phần cốt lõi của quản trị doanh nghiệp, đòi hỏi sự thấu sâu sắc về tâm lý công chúng và năng lực phản ứng nhanh trước mọi biến động.",
+      "critical_thinking": "Có một khoảng cách đáng kể giữa việc hội nhập học thuật quốc tế vĩ mô và thực trạng năng lực thực thi của nhân sự mới ra trường tại các doanh nghiệp nội địa. Câu hỏi đặt ra là các cơ sở đào tạo tại Việt Nam sẽ thu hẹp khoảng cách này bằng cách nào, và liệu các doanh nghiệp vừa và nhỏ có đủ nguồn lực để đầu tư vào chiến lược dài hạn giữa áp lực doanh số ngắn hạn?",
       "sources": [
         {
           "name": "Advertising Vietnam",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXRvZEx0dv02Zk45NmdfaEFhMUVEYzR0NGVLQXJlakllOEhISHFyQUN0cmh2MWk1RWFIY0FhenZ1bk9jenc4bHhRYjBaeWMwNnZyN2h5ZXN4bWFFdERyN1hiUzYxa0prLUtIQkNJUGlsZ0Ezb1pIbF9OLUtYVUpLYmFmWXVoNDZiZWtiOWQ3NVkxSlhzc1pBZk1TNUhTU2tuVVVDNjNLWTRyb29pT3FqUDQ3RjBPTG5iN2hoZllrcklOcWNQcGFuYjg3SVJ3LUlfcDI1WkxR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXRvZEx0djA2Zk45NmdfaEFhMUVEYzR0NGVLQXJlakllOEhISHFyQUN0cmh2MWk1RWFIY0FhenZ1bk9jenc4bHhRYjBaeWMwNnZyN2h5ZXN4bWFFdERyN1hiUzYxa0prLUtIQkNJUGlsZ0Ezb1pIbF9OLUtYVUpLYmFmWXVoNDZiZWtiOWQ3NVkxSlhzc1pBZk1TTUhTU2tuVVVDNjNLWTRyb29pT3FqUDQ3FjBPTG5iN2hoZllrcklOcWNQcGFuYjg3SVJ3LUlfcDI1WkxR?oc=5"
         },
         {
-          "name": "Báo Nhân Dân điện tử",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEZHbGVMTmROZFRzeGp5ZFQ4WC1PcXJLZlZEOHl2NG1CUHhpVDB5QUVsUDlrSkxzbzA0UVpmMWVuMkpWRkNkMjBIV2tyLWY2M3BrMkY3ZUl1WUJ3LWFNazdhY3lqUjJ6RWRwTnRyQ3c1Y0VqaWZlQzc0ZklyVll2MWlGRGdyY05URHZiYjFxQVhhb29CR1JWZE9OQ05MMGQ3RC12NjQxbndpZm1PLXhaUjlwVmQ0aVM2LWpDbjNWX05FT3BVbGFpNWJWWXNHcVpIZ0pNNw?oc=5"
-        },
-        {
-          "name": "Laodong.vn",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ0w1ZkNqVFRKSGhiVTFyVE40ZHFycFdpcWcwM0dNSnNMUjV4SXAyVWhjMGh0b1J1bDBFbHJhWmZheElWaGFxUXJ3bmR2YUlZdHN6ZlBLc0tfWTB3Tm9pSVJvUnRoR1RmQUVvQ3E0TjVldXdveTQ5VmhnbHB1YWpYbVk2TkF0bktFbXpUMDlERUFBeWp0UjhSUnNmQ0h4Z3cxcnphNk55LVFNZw?oc=5"
+          "name": "Thông tấn xã Việt Nam (TTXVN)",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc0xQcE93Tjg1SW1wLXVUdlpVZjBXaUNLX3dkNmVFdFBodzJYS2thQnlPeEluOXlUSGlkcUdydzlWazVUZ0hERFRSbWJEWWNUSkVMZmxXMmJaY2VMVEQ4MFBnNjUxM1ZPS2l1MGRRam8yeDdWakJ2NTRYQTdkb2ozZjdJdlJhVW11TlpDRjMzOUt6Q0w2Znl3a0JSZXpZZHFtR0FfZGlXenRSVzgxSGtpQnBtZXNZTzF0X3g4NEVFMmxPY1VHa2NsbWNfRlViRWozOXNLc2o1Rkg4M2VDMkE?oc=5"
         }
       ]
     },
     {
       "id": "tin-2",
-      "category": "Công nghệ & AI",
-      "title": "Từ 'Đại chiến AI' đến lập trình viên Việt vượt mặt Google Maps: Khi công cụ biến người trẻ thành một thế lực truyền thông độc lập",
-      "image_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/18/dai-chien-ai-1797496085-2456-1797578415.jpg?w=1200&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=31lQs8LzxrmIZfvb8gVlIA",
-      "deep_dive": "Bối cảnh công nghệ toàn cầu đang chứng kiến cuộc đua khốc liệt của các tập đoàn tỷ đô, từ những buổi ăn tối định mệnh định hình 'Đại chiến AI' cho đến các vụ kiện pháp lý đắt đỏ xung quanh bản quyền trí tuệ trí tuệ nhân tạo như vụ Grammarly đền bù triệu đô cho nhà báo. Thế nhưng, bức tranh công nghệ ấy không chỉ thuộc về các siêu cường hay doanh nghiệp lớn, mà còn nổi lên những tia sáng đột phá từ các cá nhân đơn lẻ.\n\nTại Việt Nam, một lập trình viên vừa ra trường tên là Nguyễn Thanh Hưng đã minh chứng sức mạnh của AI khi một mình tự tay làm ứng dụng dẫn đường G Navigation dành riêng cho đồng hồ thông minh chỉ trong vòng một tuần với sự trợ giúp đắc lực của công cụ Claude. Ứng dụng này đã tạo ra cơn sốt lớn trên App Store vào tháng 12/2026, có thời điểm vươn lên vị trí số 1 tại thị trường Việt Nam và xuất hiện trên bảng xếp hạng của 30 quốc gia, vượt qua cả những tên tuổi khổng lồ như Google Maps hay Vietmap trong một phân khúc ngách.\n\nDù thành công này vấp phải nhiều góc nhìn thực tế từ cộng đồng khi cho rằng ứng dụng chỉ giải quyết nhu cầu đặc thù của màn hình thiết bị đeo nhỏ và mức độ quan tâm chỉ mang tính bùng nổ ngắn hạn, nhưng nó đã mở ra một hướng đi mới hoàn toàn. Không cần đội ngũ lập trình cồng kềnh hay chiến dịch tiếp thị tốn kém, một cá nhân hoàn toàn có thể tận dụng AI để giải quyết chính xác nỗi đau của thị trường và tạo ra sức lan tỏa tự nhiên mạnh mẽ trong cộng đồng số.",
-      "core_message": "Bài viết nhằm phân tích sự dịch chuyển quyền lực trong ngành công nghệ và truyền thông, nơi trí tuệ nhân tạo trao quyền cho các cá nhân độc lập tạo ra sản phẩm đột phá mà không cần nguồn lực tài chính lớn. Thông điệp cốt lõi gửi đến Hinna và những nhà làm truyền thông trẻ là việc thấu hiểu thị trường ngách kết hợp tối ưu hóa công nghệ có thể tạo ra tiếng vang truyền thông tự nhiên mạnh mẽ hơn cả các chiến dịch quảng cáo truyền thống.",
+      "category": "Thương hiệu",
+      "title": "Quản trị khủng hoảng truyền thông: Bài học ứng phó từ doanh nghiệp tỷ USD đến cấp cơ sở",
+      "image_url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80",
+      "deep_dive": "Trong bối cảnh môi trường số phát triển bùng nổ, rủi ro thông tin có thể gõ cửa bất kỳ tổ chức nào, từ các cơ quan quản lý cấp cơ sở cho đến các tập đoàn quy mô hàng tỷ USD. Khủng hoảng hiện nay không còn bị giới hạn ở phạm vi địa phương mà nhanh chóng lan rộng với tốc độ chóng mặt trên mạng xã hội. Thực tế ứng phó cho thấy sự chậm trễ hoặc lúng túng trong giai đoạn đầu bùng phát chính là ngòi nổ biến một sự cố vận hành nhỏ thành mối đe dọa trực tiếp tới uy tín và sự tồn vong của thương hiệu.\n\nTrường hợp các tập đoàn lớn gặp sự cố phản ánh một bài học đắt giá về quản trị rủi ro hệ thống. Khi dòng tin tiêu cực xuất hiện, phản ứng phản vệ tự nhiên của nhiều đơn vị là chọn giải pháp im lặng hoặc đưa ra phản hồi mang tính đối phó. Việc thiếu một kịch bản ứng phó chuẩn hóa, cùng sự đứt gãy trong luồng thông tin nội bộ, khiến doanh nghiệp dễ dàng đánh mất thời gian vàng trong 24 giờ đầu tiên để định hướng dư luận và minh bạch hóa bản chất vấn đề.\n\nNgược lại, việc chủ động kiểm soát tình hình ngay từ tuyến cơ sở giúp dập tắt nguy cơ tin đồn thất thiệt trước khi tạo thành làn sóng phẫn nộ công cộng. Nút thắt cốt lõi không nằm ở công nghệ hay ngân sách PR khổng lồ, mà ở năng lực dự báo rủi ro, thái độ cầu thị và quy trình phát ngôn nhất quán. Một chiến lược phòng thủ chủ động luôn tiết kiệm chi phí và giữ vững niềm tin công chúng hiệu quả hơn nhiều so với việc loay hoay khắc phục hậu quả.",
+      "core_message": "Bài phân tích nhằm cung cấp cho người làm truyền thông cái nhìn toàn diện về bản chất của khủng hoảng hiện đại. Thông điệp cốt lõi nhấn mạnh rằng quản trị rủi ro không phải là hành vi chữa cháy bộc phát, mà là một quy trình chủ động kiểm soát thông tin ngay từ sớm. Sự minh bạch, tốc độ và thái độ trách nhiệm là ba trụ cột sống còn để giữ vững giá trị thương hiệu trước sóng gió dư luận.",
       "key_quotes": [
         {
-          "quote": "Đứng ở vị trí số 1 không phải những tên tuổi quen thuộc như Google Maps hay Vietmap, mà là một cái tên mới mẻ: G Navigation.",
-          "speaker": "GenK - Công nghệ & Truyền thông số"
+          "quote": "Phản ứng chậm trễ trong thời gian vàng không chỉ làm bùng phát dư luận tiêu cực mà còn phá hủy niềm tin thương hiệu tích lũy nhiều năm.",
+          "speaker": "Tạp chí Thủy sản Việt Nam"
         }
       ],
       "summary_5w1h": {
-        "who": "Lập trình viên trẻ Nguyễn Thanh Hưng và cộng đồng công nghệ",
-        "what": "Ứng dụng dẫn đường G Navigation sử dụng AI vượt mặt Google Maps trên App Store",
-        "when": "Tháng 12/2026",
-        "where": "Việt Nam và trên bảng xếp hạng App Store của 30 quốc gia",
-        "why": "Đánh đúng thị trường ngách của thiết bị đeo thông minh và tận dụng hiệu quả sự hỗ trợ của trí tuệ nhân tạo",
-        "how": "Một mình tự lập trình trong thời gian ngắn với Claude AI và phát triển cộng đồng người dùng tự nhiên"
+        "who": "Các cơ quan quản lý cấp cơ sở và các tập đoàn doanh nghiệp quy mô lớn.",
+        "what": "Bài học kinh nghiệm về quản trị rủi ro và xử lý khủng hoảng truyền thông.",
+        "when": "Trong giai đoạn bùng nổ thông tin số và mạng xã hội hiện nay.",
+        "where": "Trên môi trường truyền thông số và thực tế vận hành tại Việt Nam.",
+        "why": "Do thiếu sự chuẩn bị kịch bản ứng phó và phản ứng chậm trễ trước tin tức tiêu cực.",
+        "how": "Chủ động phát hiện rủi ro từ sớm, kiểm soát thông tin tuyến cơ sở và phản hồi minh bạch."
       },
-      "pr_lens": "Đây là một case study điển hình về sức mạnh của truyền thông lan tỏa tự nhiên thông qua việc giải quyết trúng 'nỗi đau' của thị trường ngách. Quản trị danh tiếng trong kỷ nguyên AI đòi hỏi sự minh bạch và thực tế, bởi sự bùng nổ thứ hạng trên cửa hàng ứng dụng cần được soi chiếu khách quan để tránh khủng hoảng kỳ vọng từ công chúng.",
-      "critical_thinking": "Liệu việc đạt thứ hạng cao trên bảng xếp hạng App Store trong ngắn hạn có thực sự phản ánh năng lực cạnh tranh dài hạn của một ứng dụng do một cá nhân phát triển trước các ông lớn công nghệ? Đồng thời, ranh giới nào giữa việc tận dụng AI để tối ưu hóa sáng tạo và nguy cơ phụ thuộc công nghệ trong bối cảnh các vấn đề về bản quyền đang siết chặt toàn cầu?",
+      "pr_lens": "Trong quản trị danh tiếng, việc xây dựng kịch bản ứng phó rủi ro trước khi sự cố xảy ra là yếu tố quyết định sự sống còn của thương hiệu. Doanh nghiệp cần thiết lập kênh truyền thông hai chiều hiệu quả để giải tỏa thắc mắc của công chúng ngay trong khung giờ vàng. Sự đồng bộ giữa thông điệp phát ngôn và hành động khắc phục thực tế là cách duy nhất để tái tạo niềm tin người dùng.",
+      "critical_thinking": "Nhiều tổ chức thường tập trung dập tắt truyền thông thay vì giải quyết tận gốc nguyên nhân kỹ thuật hoặc quản trị dẫn đến sự cố. Liệu việc dập khủng hoảng bằng cách kiểm soát dòng tin trên mạng xã hội có thực sự bảo vệ thương hiệu bền vững hay chỉ đang che giấu yếu kém nội bộ? Làm thế nào để cân bằng giữa yêu cầu bảo mật thông tin doanh nghiệp và tính minh bạch tuyệt đối mà công chúng đòi hỏi?",
       "sources": [
         {
-          "name": "VnExpress - Giải trí",
-          "url": "https://vnexpress.net/buoi-an-toi-mo-man-dai-chien-ai-5157211.html"
+          "name": "Báo Thanh Niên",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEhpOC1HUDlLZDA4TjdMX2FfT19yUmgxaEptanprejBjdEltdHVlSGV0TzRDN3R2TGZhdGZ6cjh6dTNUR0V0TXBvY0JSUkZNLW51X0hWaEUxSi0tMVQyYWxwV05pc1FIblZhOVRhcHF4VjZxVGxuWURSTWtVVWJQM29ySXhvZVVMQ2FKVTdvRmhTdkkyekM1M1BlTHlNdw?oc=5"
         },
         {
-          "name": "GenK - Công nghệ & Truyền thông số",
-          "url": "https://genk.vn/vua-ra-truong-lap-trinh-vien-viet-dung-claude-tu-lam-app-dan-duong-bat-ngo-vuot-mat-google-maps-tren-app-store-165261222201616689.chn"
-        },
-        {
-          "name": "The Verge - Tech & Culture",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-settles-lawsuit-from-authors-over-its-ai-expert-review-feature"
+          "name": "Tạp chí Thủy sản Việt Nam",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNfcU5DMFQtNjZ5TTByQTY1Tjg4UmZKM1gxRjVKa0JZMTZzZDFCU2xBVy1oTkpGMjNOQmVoQVhaNWxWbVRLZ2hpWm1EZFNpR0FkT3ZnY0ZBdFlGOURkdXF4WDF0SERqSnY2WWlRTHRqMFBxVW0zU1lsQTJCc1NlSTloVTR3YWNsTFNTYVhoR1BEaU10QmhELUoxZ3pYUmc?oc=5"
         }
       ]
     },
     {
       "id": "tin-3",
-      "category": "Văn hóa/Giải trí",
-      "title": "Nghệ thuật thị trường và ranh giới mong manh giữa giải trí thuần túy và thử thách tâm lý khán giả",
-      "image_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/22/nu-assis-au-collier-1797919569.jpg?w=1200&amp;h=0&amp;q=100&amp;dpr=1&amp;fit=crop&amp;s=Y5v22WvmZKnpMGV3lwVjnA",
-      "deep_dive": "Bối cảnh văn hóa giải trí cuối năm 2026 chứng kiến những gam màu đối lập rõ rệt giữa thị trường nghệ thuật đỉnh cao và đời sống showbiz nội địa. Trong khi thị trường quốc tế ghi nhận các tác phẩm hội họa của Mark Rothko hay Amedeo Modigliani đạt mức giá kỷ lục hàng chục triệu USD, thì tại Việt Nam, công chúng lại đang đối mặt với những làn sóng tranh luận gay gắt quanh các sản phẩm văn hóa đại chúng. Tiêu biểu là trường hợp bộ phim truyền hình \"Căn nhà không mái che\" vấp phải phản ứng dữ dội từ người xem khi bất ngờ bẻ lái cốt truyện từ không gian gia đình bình dị sang các tình tiết rượt đuổi, tang tóc đầy căng thẳng.\n\nDiễn biến sự việc cho thấy sức mạnh của cộng đồng mạng nay đã trở thành một thứ quyền lực mềm định hình nội dung nghệ thuật. Khi tập 31 và 32 đẩy nhân vật vào nghịch cảnh mất mát, hàng loạt khán giả bày tỏ sự ức chế, thậm chí tuyên bố bỏ xem vì cảm thấy bị ám ảnh và kiệt quệ tinh thần. Đứng trước áp lực khủng hoảng truyền thông tự phát này, đội ngũ sản xuất gồm biên kịch Nguyễn Thu Thủy cùng các diễn viên chính đã phải lập tức lên tiếng trấn an dư luận trên mạng xã hội, giải thích rằng đây chỉ là dụng ý nghệ thuật nhằm tạo cao trào chứ không phải sự kết thúc viên mãn hụt hẫng như lầm tưởng ban đầu.\n\nNút thắt của vấn đề nằm ở sự vênh pha kỳ vọng giữa nhà sáng tạo nội dung và thị hiếu đại chúng. Khán giả truyền hình dài tập thường tìm kiếm sự giải trí nhẹ nhàng, chốn nương náu tinh thần sau một ngày làm việc mệt mỏi, trong khi người làm phim lại muốn thử nghiệm cấu trúc kịch tính nặng đô để tạo đột phá. Sự xung đột này đặt ra bài toán lớn cho ngành công nghiệp truyền thông đa phương tiện về cách quản trị kỳ vọng công chúng ngay từ giai đoạn quảng bá mở màn, tránh việc tạo ra những cú sốc tâm lý phản tác dụng đối với người xem trung thành.",
-      "core_message": "Bài phân tích nhằm mổ xẻ xung đột giữa dụng ý nghệ thuật của nhà sản xuất và nhu cầu giải trí thuần túy của khán giả đại chúng. Thông điệp cốt lõi là các nhà sáng tạo nội dung truyền thông cần thấu hiểu tâm lý công chúng, cân bằng giữa yếu tố kịch tính và sự chịu đựng tâm lý của người xem để bảo vệ giá trị tác phẩm.",
+      "category": "Công nghệ & AI",
+      "title": "Khi trí tuệ nhân tạo tự kiểm duyệt: Bài toán tốc độ và giới hạn đạo đức trong kỷ nguyên số",
+      "image_url": "https://genk.mediacdn.vn/thumb_w/1200/139269124445442048/2026/12/23/image20261223152231-0-0-1000-1600-crop-1798039362637317446515.png",
+      "deep_dive": "Trong bối cảnh công nghệ phần cứng và trí tuệ nhân tạo đang tăng tốc không ngừng, ngành truyền thông đa phương tiện đang chứng kiến những bước dịch chuyển mang tính bước ngoặt. Không chỉ dừng lại ở các thiết bị phần cứng tối tân như bàn phím Hall Effect với cảm biến từ trường mang lại độ chính xác cao cho người dùng, tâm điểm của công nghệ thế giới còn đổ dồn vào cuộc đua phát triển AI. Mới đây, Anthropic đã công bố hoàn thành việc huấn luyện mô hình nội bộ mang tên Model 8 vào ngày 3/12, vượt trước thời điểm ra mắt của Claude Opus 5.6.\n\nĐiều bất ngờ và gây tò mò lớn nhất trong cộng đồng công nghệ chính là quyết định mang tính phòng thủ của Anthropic: cấm chính nhân viên sử dụng mô hình này trong vòng 14 ngày để nghiên cứu tạo ra các thế hệ AI mạnh hơn. Hãng gọi đây là một thử nghiệm giới hạn tốc độ nhằm kiểm soát tình trạng AI tự sinh ra AI với tốc độ chóng mặt. Mặc dù Model 8 sở hữu khả năng tối ưu hóa mã nguồn và hỗ trợ thuật toán vượt trội, việc kiềm chế sức mạnh của nó cho thấy những lo ngại sâu sắc về mặt an toàn và đạo đức trong việc kiểm soát công nghệ tương lai.\n\nSự kiện này đặt ra một góc nhìn hoàn toàn mới về cách các tập đoàn công nghệ lớn quản trị rủi ro trong quá trình sáng tạo. Thay vì chạy đua vô điều kiện theo tư duy thương mại hóa nhanh nhất, việc chủ động thiết lập các khoảng lặng kiểm duyệt kỹ thuật chính là minh chứng cho trách nhiệm xã hội của doanh nghiệp. Đối với sinh viên ngành truyền thông, đây là một bài học đắt giá về cách thức xây dựng chiến lược định hướng dư luận trước những bước nhảy vọt của công nghệ toàn cầu.",
+      "core_message": "Bài viết nhằm phân tích chiến lược tự kiểm soát rủi ro của các doanh nghiệp công nghệ lớn khi đối mặt với sự bùng nổ của trí tuệ nhân tạo. Thông điệp cốt lõi truyền tải rằng tốc độ phát triển công nghệ phải luôn đi song hành cùng các tiêu chuẩn an toàn và đạo đức để bảo vệ kiểm soát của con người.",
       "key_quotes": [
         {
-          "quote": "Có lẽ vì chúng mình đã mở bài quá sức cồng kềnh khiến mọi người nghĩ đám cưới là xong phim.",
-          "speaker": "Nguyễn Thu Thủy - Biên kịch phim"
+          "quote": "Nếu mỗi mô hình mới lập tức được dùng để xây mô hình kế tiếp, tốc độ phát triển có thể tăng nhanh đến mức con người không kịp kiểm tra xem chúng có an toàn hay không.",
+          "speaker": "Anthropic / GenK"
         }
       ],
       "summary_5w1h": {
-        "who": "Khán giả truyền hình, ê-kíp sản xuất phim Căn nhà không mái che và các nghệ sĩ showbiz",
-        "what": "Tranh luận căng thẳng về việc phim truyền hình đẩy nhân vật vào nghịch cảnh quá mức, khiến khán giả đòi tẩy chay và từ bỏ theo dõi",
+        "who": "Tập đoàn Anthropic và giới công nghệ",
+        "what": "Huấn luyện thành công mô hình AI nội bộ mới nhưng áp dụng lệnh cấm nhân viên sử dụng để tự phát triển AI trong 14 ngày",
         "when": "Tháng 12 năm 2026",
-        "where": "Việt Nam",
-        "why": "Sự lệch pha giữa kỳ vọng giải trí nhẹ nhàng của công chúng và dụng ý tạo cao trào, kịch tính của nhà làm phim",
-        "how": "Khán giả phản ứng mạnh trên mạng xã hội, buộc biên kịch và diễn viên phải lên tiếng giải thích, trấn an"
+        "where": "Toàn cầu",
+        "why": "Nhằm kiểm soát rủi ro an toàn và ngăn chặn tốc độ tự tiến hóa quá nhanh của trí tuệ nhân tạo",
+        "how": "Thông qua báo cáo chính thức và thử nghiệm chính sách giới hạn tốc độ nội bộ"
       },
-      "pr_lens": "Đây là bài học điển hình về quản trị khủng hoảng truyền thông và điều hướng kỳ vọng công chúng trong ngành giải trí. Khi sản phẩm lệch hướng so với định vị ban đầu trong tâm trí khách hàng, đội ngũ PR cần can thiệp kịp thời bằng thông điệp minh bạch, xoa dịu cảm xúc thay vì tranh cãi để giữ chân cộng đồng người theo dõi.",
-      "critical_thinking": "Có sự mâu thuẫn lớn giữa nhu cầu thưởng thức nghệ thuật đỉnh cao đắt đỏ trên thị trường và tâm lý muốn trốn tránh thực tại mệt mỏi qua phim ảnh bình dân của đại chúng. Liệu việc nhà sản xuất cố tình đánh lừa kỳ vọng khán giả bằng mở bài bình dị có phải là chiến lược câu view mạo hiểm đánh đổi lòng tin dài hạn?",
+      "pr_lens": "Trong quản trị danh tiếng và xử lý khủng hoảng truyền thông, việc một doanh nghiệp tự chủ động công khai lệnh hạn chế sản phẩm nội bộ trước khi ra mắt công chúng là một bước đi PR chiến lược tinh tế. Hành động này giúp xây dựng hình ảnh thương hiệu có trách nhiệm, đặt yếu tố an toàn của nhân loại lên trên lợi ích thương mại ngắn hạn, từ đó củng cố lòng tin vững chắc từ công chúng và giới chuyên môn.",
+      "critical_thinking": "Có sự mâu thuẫn rõ rệt giữa thông tin lan truyền trên mạng xã hội về việc Model 8 đi trước 'hai thế hệ' so với thực tế dè dặt trong báo cáo kỹ thuật chính thức của Anthropic. Liệu lệnh cấm 14 ngày này thực chất là một biện pháp an toàn kỹ thuật nghiêm túc, hay chỉ là một chiêu trò truyền thông khéo léo nhằm tạo hiệu ứng khan hiếm và thu hút sự chú ý của dư luận vào hệ sinh thái sản phẩm?",
       "sources": [
         {
-          "name": "VnExpress - Giải trí",
-          "url": "https://vnexpress.net/10-tac-pham-nghe-thuat-dat-nhat-the-gioi-trong-nam-5154706.html"
+          "name": "GenK - Công nghệ & Truyền thông số",
+          "url": "https://genk.vn/anthropic-tuyen-bo-huan-luyen-xong-ai-xin-hon-opus-56-nhung-cam-nhan-vien-dung-vao-mot-viec-165261223215519497.chn"
         },
         {
-          "name": "VnExpress - Giải trí",
-          "url": "https://vnexpress.net/tran-thanh-hari-won-dong-dieu-phong-cach-trong-10-nam-gan-bo-5158937.html"
-        },
-        {
-          "name": "Tuổi Trẻ - Tin mới",
-          "url": "https://tuoitre.vn/can-nha-khong-mai-che-qua-cang-thang-khan-gia-doi-bo-co-phim-truyen-hinh-la-de-giai-tri-nhe-nhang-100261222230954265.htm"
+          "name": "GenK - Công nghệ & Truyền thông số",
+          "url": "https://genk.vn/ban-phim-hall-effect-la-gi-giai-ma-suc-hut-phu-tu-chien-game-den-chay-deadline-165261223211837116.chn"
         }
       ]
     },
     {
       "id": "tin-4",
-      "category": "Thương hiệu",
-      "title": "Cuộc cách mạng Techfin của VietCredit và ván cước hạ tầng năng lượng tỷ đô",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/18/vietcredit-facebook-1500x768-17975621613371492100834-0-0-768-1467-crop-1797562184782322646124.jpg",
-      "deep_dive": "Trong bối cảnh ngành tài chính tiêu dùng đối mặt với vô số rủi ro, VietCredit đã thực hiện một bước chuyển mình gây chấn động khi từ bỏ chiến lược Thẻ Vay truyền thống để chuyển hoàn toàn sang mô hình Techfin. Vào năm 2024, công ty ghi nhận khoản lỗ lên tới 156 tỷ đồng, buộc ban lãnh đạo phải đưa ra quyết định táo bạo là đóng cửa 27 điểm giới thiệu dịch vụ trên toàn quốc và tinh gọn bộ máy. Thay vào đó, toàn bộ sản phẩm tín dụng tiêu dùng được đưa lên nền tảng số với quy trình định danh điện tử, phê duyệt và giải ngân chỉ trong vòng một phút.\n\nNhờ niềm tin vào công nghệ Internet và khả năng khai thác dữ liệu để đánh giá tín dụng, chỉ sau một năm thực hiện cuộc cải tổ, VietCredit đã bứt phá ngoạn mục để gia nhập câu lạc bộ lợi nhuận nghìn tỷ với mức lãi trước thuế hơn 1.300 tỷ đồng vào năm 2025. Sự thành công này chứng minh rằng việc tái cấu trúc mô hình vận hành dựa trên nền tảng số không chỉ giúp tiết giảm chi phí mà còn mở rộng khả năng tiếp cận hàng triệu khách hàng mà không cần phụ thuộc vào mạng lưới vật lý cồng kềnh.\n\nỞ một diễn biến khác trên thị trường doanh nghiệp, hệ sinh thái đầu tư quy mô lớn tiếp tục được mở rộng khi ba doanh nhân họ Trần gồm tỷ phú Trần Đình Long, Trần Bá Dương và đại gia Trần Đăng Khoa tiếp tục bắt tay thành lập CTCP Nhà máy Nhiệt điện Tân Mai tại Nghệ An. Doanh nghiệp này đề xuất đầu tư dự án nhà máy nhiệt điện than với công suất 3.000 MW tại Khu công nghiệp Đông Hồi. Động thái này nối dài chuỗi hợp tác chiến lược trong các lĩnh vực hạ tầng, năng lượng và bất động sản của nhóm cổ đông lớn, thể hiện tầm nhìn dài hạn đối với các dự án trọng điểm quốc gia.",
-      "core_message": "Bài phân tích nhằm cung cấp cho Hinna góc nhìn toàn diện về chiến lược tái định vị thương hiệu và chuyển đổi mô hình kinh doanh của các doanh nghiệp lớn tại Việt Nam. Thông điệp cốt lõi là sự dũng cảm từ bỏ lối mòn truyền thống để ứng dụng triệt để nền tảng số và dữ liệu chính là chìa khóa sinh tử giúp doanh nghiệp vượt qua khủng hoảng và bứt phá ngoạn mục.",
+      "category": "Văn hóa/Giải trí",
+      "title": "Nghệ thuật định vị danh tiếng: Khi đời tư ngôi sao trở thành chất liệu chiến lược",
+      "image_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/23/612059572-n-1797998088-7339-1797998695.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=uo6Ci88lgBVE8UR5updUNg",
+      "deep_dive": "Truyền thông giải trí hiện đại luôn đứng trước bài toán cân bằng giữa đời tư cá nhân và dấu ấn nghệ thuật của người nổi tiếng. Nhìn vào hành trình một thập niên vượt qua điều tiếng của Trấn Thành và Hari Won, công chúng thấy rõ sức mạnh của việc chủ động kiểm soát thông tin thay vì để khủng hoảng dẫn dắt. Thay vì né tránh những tin đồn độc hại như hợp đồng hôn nhân hay rạn nứt tình cảm, cặp nghệ sĩ này đã chọn cách đối diện bằng sự hài hước và tính minh bạch trong đời sống thực tế.\n\nỞ một chiều kích khác, tượng đài điện ảnh Clint Eastwood lại minh chứng cho một chiến lược định vị hình ảnh ngược lại: dùng tác phẩm và phong cách nghệ thuật để định nghĩa thương hiệu cá nhân xuyên suốt bảy thập niên. Sự chuyển dịch từ một diễn viên truyền hình rập khuôn sang gã cao bồi bất quy tắc trong dòng phim spaghetti western cho thấy cách phá vỡ khuôn mẫu truyền thống tạo ra sức sống trường tồn. Cả hai câu chuyện tưởng chừng khác biệt này đều gặp nhau ở điểm cốt lõi: danh tiếng bền vững không đến từ sự hoàn hảo, mà đến từ bản lĩnh kiểm soát câu chuyện của chính mình trước áp lực dư luận.\n\nĐối với sinh viên ngành Truyền thông đa phương tiện, đây là những case study kinh điển về quản trị thương hiệu cá nhân và khủng hoảng truyền thông trong môi trường số. Bất kỳ hình ảnh công khai nào cũng cần được xây dựng dựa trên sự thấu hiểu công chúng, chiến lược nội dung nhất quán và khả năng chuyển hóa tiêu cực thành lợi thế truyền thông. Việc phân tích cách các ngôi sao lớn định hình góc nhìn của báo chí và mạng xã hội sẽ cung cấp góc nhìn thực chiến quan trọng cho các nhà hoạch định chiến lược tương lai.",
+      "core_message": "Bài viết phân tích nghệ thuật xây dựng và bảo vệ danh tiếng của người nổi tiếng qua hai trường hợp điển hình: cách xử lý khủng hoảng đời tư của Trấn Thành - Hari Won và việc định hình thương hiệu nghệ thuật bền bỉ của Clint Eastwood. Thông điệp cốt lõi là trong truyền thông hiện đại, sự chân thật, chiến lược chủ động đối diện khủng hoảng và bản lĩnh phá vỡ khuôn mẫu là chìa khóa tối thượng để giữ vững giá trị thương hiệu cá nhân trước mọi biến động của dư luận.",
       "key_quotes": [
         {
-          "quote": "Chúng tôi không bước vào ngành tài chính với tư duy của những người vận hành một công ty cho vay truyền thống, mà với cách nhìn của những người làm sản phẩm công nghệ Internet nhiều năm.",
-          "speaker": "Đại diện VietCredit"
+          "quote": "Anh chẳng có gì dành tặng bà xã ngoài cuộc đời bé nhỏ này.",
+          "speaker": "Trấn Thành"
         }
       ],
       "summary_5w1h": {
-        "who": "VietCredit, các định chế tài chính và nhóm doanh nhân họ Trần",
-        "what": "Chuyển đổi chiến lược sang mô hình Techfin thành công và đề xuất dự án năng lượng nhiệt điện tỷ đô",
-        "when": "Giai đoạn 2024 - 2026",
-        "where": "Việt Nam",
-        "why": "Nhằm tối ưu hóa vận hành, thích ứng với hành vi số hóa của người tiêu dùng và mở rộng đầu tư hạ tầng",
-        "how": "Cắt giảm mạng lưới vật lý, đưa toàn bộ quy trình lên nền tảng số và thành lập các pháp nhân mới để huy động nguồn vốn lớn"
+        "who": "Trấn Thành, Hari Won và cố nghệ sĩ Clint Eastwood",
+        "what": "Nhìn lại hành trình 10 năm vượt điều tiếng hôn nhân và sự nghiệp điện ảnh huy hoàng kéo dài bảy thập niên của các biểu tượng giải trí",
+        "when": "Tháng 12 năm 2026",
+        "where": "Việt Nam và Hollywood, Mỹ",
+        "why": "Nhằm tôn vinh dấu ấn nghệ thuật đồng thời phân tích cách các ngôi sao đối phó với áp lực dư luận và định hình thương hiệu cá nhân",
+        "how": "Thông qua tiệc kỷ niệm, các bộ phim điện ảnh kinh điển và chiến lược đối diện truyền thông minh bạch, hài hước"
       },
-      "pr_lens": "Trong quản trị danh tiếng, việc VietCredit dám công khai nhìn nhận thua lỗ và dũng cảm thay đổi toàn bộ mô hình kinh doanh là minh chứng cho thấy chiến lược minh bạch hóa khủng hoảng tạo ra niềm tin vững chắc từ thị trường. Truyền thông doanh nghiệp cần biết biến một cuộc khủng hoảng thành cơ hội tái định vị thương hiệu thông qua năng lực đổi mới sáng tạo.",
-      "critical_thinking": "Liệu việc số hóa toàn bộ quy trình tín dụng có thực sự loại bỏ hoàn toàn rủi ro nợ xấu trong bối cảnh hành vi người tiêu dùng biến động khó lường? Việc các tập đoàn lớn ồ ạt chuyển dịch sang các dự án năng lượng nhiệt điện than đặt ra câu hỏi gì về cam kết phát triển bền vững và chiến lược truyền thông xanh của doanh nghiệp?",
+      "pr_lens": "Trong quản trị khủng hoảng và danh tiếng, việc im lặng hay né tránh thường đẩy mức độ sát thương lên cao hơn. Trường hợp của Trấn Thành và Hari Won minh chứng rằng biến tin đồn thành câu chuyện hài hước kết hợp với sự minh bạch tài chính là cách vô hiệu hóa khủng hoảng hiệu quả. Đối với người làm truyền thông, chủ động nắm giữ khung thông tin (framing) giúp định hướng dư luận theo chiều hướng có lợi thay vì để truyền thông đen dẫn dắt.",
+      "critical_thinking": "Các bài báo khai thác đời tư ngôi sao thường dễ rơi vào bẫy giật gân, làm lu mờ giá trị lao động nghệ thuật thực sự của họ. Liệu việc công khai quá mức các chi tiết đời tư có đang làm xói mòn ranh giới giữa sản phẩm sáng tạo và chuyện hậu trường? Làm thế nào để nhà truyền thông vạch rõ lằn ranh bảo vệ đời sống cá nhân nghệ sĩ mà vẫn đảm bảo hiệu quả thu hút công chúng?",
       "sources": [
         {
-          "name": "CafeF - Doanh nghiệp",
-          "url": "https://cafef.vn/ba-niem-tin-nguoc-dong-tao-nen-cuoc-cach-mang-tai-vietcredit-188261218095108405.chn"
+          "name": "VnExpress - Giải trí",
+          "url": "https://vnexpress.net/10-nam-vuot-dieu-tieng-trong-hon-nhan-cua-tran-thanh-hari-won-5159224.html"
         },
         {
-          "name": "CafeF - Doanh nghiệp",
-          "url": "https://cafef.vn/ty-phu-tran-dinh-long-tran-ba-duong-lai-cung-dai-gia-khoa-khan-lap-mot-cong-ty-moi-tai-nghe-an-de-xuat-nha-may-nhiet-dien-3000-mw-188261222232611732.chn"
+          "name": "VnExpress - Giải trí",
+          "url": "https://vnexpress.net/clint-eastwood-ga-cao-boi-bat-quy-tac-o-hollywood-5159462.html"
         }
       ]
     },
     {
       "id": "tin-5",
       "category": "Phá bong bóng",
-      "title": "Sự dịch chuyển tài nguyên xã hội: Từ cơn khát tấc đất đô thị đến xu hướng bỏ phố về rừng",
-      "image_url": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-photo-1797946672521-17979466731931934211038-1797946780022895158789-0-163-1148-2000-crop-1797946944393438945066.jpeg",
-      "deep_dive": "Bức tranh tài nguyên xã hội đang chứng kiến một sự dịch chuyển cấu trúc mang tính đối lập rõ rệt giữa hai đầu chiến tuyến đô thị và nông thôn. Tại TP.HCM, nghịch lý đất đai bộc lộ gay gắt khi hàng nghìn mét vuông đất công như khu đất 19/20 Tự Quyết hay số 129 Lê Văn Duyệt rơi vào cảnh bỏ hoang, sử dụng sai mục đích hoặc xuống cấp trầm trọng suốt hơn một thập kỷ. Trong khi các doanh nghiệp chậm trễ hoàn thiện thủ tục pháp lý hoặc tự ý biến đất công thành kho bãi, người dân và học sinh tại nhiều phường lại khát khao từng mét vuông đất để mở rộng trường học và không gian sinh hoạt công cộng. Nút thắt này đặt ra bài toán cấp bách về năng lực quản trị tài sản công và sự cần thiết phải phân cấp triệt để cho chính quyền địa phương.\n\nỞ chiều ngược lại, dòng chảy tư duy quản lý nguồn lực cá nhân cũng ghi nhận những biến động sâu sắc thông qua xu hướng dịch chuyển lối sống của thế hệ trẻ. Điển hình như câu chuyện của cô gái trẻ Thu Duyên tại Nhật Bản, người đã từ bỏ nhịp sống hối hả, áp lực nơi phố thị để tìm về vùng quê Yamaguchi mua đất, làm nông nghiệp và chủ động chuẩn bị cho hành trình nghỉ hưu sớm. Sau nhiều năm gồng mình với guồng quay công việc cường độ cao và chi phí sinh hoạt đắt đỏ, việc lựa chọn không gian sống tối giản, gần gũi thiên nhiên phản ánh sự thức tỉnh của người trẻ trước những giá trị vật chất phù phiếm của xã hội hiện đại.\n\nSự song hành của hai hiện tượng này cho thấy một lát cắt trọn vẹn về sự tái định vị tài nguyên trong kỷ nguyên mới: Nhà nước đang nỗ lực thu hồi và tái cấu trúc quỹ đất công để phục vụ an sinh xã hội, trong khi cá nhân lại chủ động phá vỡ bong bóng tiêu dùng đô thị để tìm kiếm sự bình yên và bền vững. Cả hai xu hướng đều chung một đích đến là tối ưu hóa giá trị thực của nguồn lực, thay vì để chúng lãng phí trong những vòng xoáy hình thức hay đầu cơ kém hiệu quả.",
-      "core_message": "Bài viết nhằm phân tích sự chuyển dịch trong tư duy quản lý và sử dụng tài nguyên xã hội ở cả tầm vĩ mô và vi mô. Thông điệp cốt lõi mà truyền thông muốn truyền tải là việc phá vỡ các bong bóng về giá trị vật chất và sự lãng phí tài nguyên — dù là đất công đô thị hay thời gian của con người — để tái thiết lập sự cân bằng, hướng tới sự phát triển bền vững và phục vụ thiết thực cho đời sống con người.",
+      "title": "Chính sách giáo dục và đề xuất thuế vĩ mô: Khi áp lực đè nặng lên lộ trình điều chỉnh",
+      "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/23/z7884643317151f0b731d11e13e03c-6626-9504-1798020576.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=QdFP_imWqT4vi3ALkOE3sQ",
+      "deep_dive": "Bối cảnh vĩ mô cuối năm ghi nhận những điều chỉnh mang tính bước ngoặt từ hai cơ quan quản lý nhà nước lớn là Bộ Giáo dục và Đào tạo cùng Bộ Tài chính. Trong lĩnh vực giáo dục, thông tư mới quy định kỳ thi tuyển sinh lớp 10 năm 2027 vẫn giữ nguyên ba môn (Văn, Toán và môn thứ ba), và chỉ lùi lịch rút gọn còn hai môn sang năm 2028. Quyết định lùi lộ trình này xuất phát từ việc tiếp thu hàng loạt ý kiến góp ý, thừa nhận rằng một chính sách đổi mới cần có độ trễ để các bên liên quan kịp chuẩn bị, tránh gây xáo trộn và áp lực tâm lý không đáng có cho học sinh lẫn phụ huynh.\n\nSong song với áp lực giáo dục, thị trường năng lượng cũng đối mặt với bài toán điều tiết tài khóa khi Bộ Tài chính đề xuất thu lại mức thuế VAT 10% đối với xăng dầu từ đầu năm 2027. Sau chín tháng được miễn thuế nhằm hạ nhiệt giá cả trước biến động địa chính trị Trung Đông, việc áp dụng trở lại sắc thuế này được kỳ vọng giúp doanh nghiệp lọc hóa dầu khấu trừ thuế đầu vào tồn đọng và bổ sung nguồn thu ngân sách. Tuy nhiên, cơ quan quản lý cũng cân nhắc kỹ lưỡng khi chỉ đề xuất thu lại VAT 10% và tiếp tục duy trì thuế bảo vệ môi trường ở mức thấp để kiềm chế đà tăng giá sốc, hạn chế tối đa tác động dây chuyền đến lạm phát và tâm lý xã hội trước thềm năm mới.\n\nSự song hành của hai chính sách lớn trong cùng một thời điểm phản ánh bài toán quản trị vĩ mô đầy thách thức: vừa phải kiên định mục tiêu chiến lược dài hạn vừa phải uyển chuyển thích ứng với năng lực hấp thụ thực tế của nền kinh tế. Dù là giảm tải áp lực thi cử cho học sinh hay điều tiết giá nhiên liệu để bảo vệ sức mua của người dân, nhà nước đều cho thấy tinh thần cầu thị và thận trọng trong từng bước đi. Tuy nhiên, nút thắt cốt lõi vẫn nằm ở việc làm thế nào để truyền thông chính sách đạt hiệu quả minh bạch, hóa giải mọi lo âu lan truyền trong cộng đồng trước những biến động về chi phí và quyền lợi sát sườn.",
+      "core_message": "Mục đích của việc tổng hợp hai luồng thông tin chính sách này là làm nổi bật tư duy quản trị rủi ro và sự điều chỉnh linh hoạt của nhà nước trước các biến động xã hội. Thông điệp cốt lõi mà truyền thông muốn truyền tải là mọi quyết định vĩ mô, dù là giáo dục hay tài chính, đều phải đặt năng lực thích ứng của người dân và doanh nghiệp làm trọng tâm, qua đó củng cố niềm tin vào sự đồng hành của cơ quan quản lý.",
       "key_quotes": [
         {
-          "quote": "Quyết định rời thành phố về nông thôn sinh sống là bước khởi đầu cho hành trình nghỉ hưu. Tôi thích cuộc sống bình yên, gần gũi thiên nhiên, không phải chạy đua với cuộc đời.",
-          "speaker": "Thu Duyên"
+          "quote": "Đây là quy định có ý nghĩa quan trọng, thể hiện tinh thần cầu thị và trách nhiệm trong ban hành chính sách.",
+          "speaker": "Đại diện Bộ Giáo dục và Đào tạo"
         }
       ],
       "summary_5w1h": {
-        "who": "Chính quyền TP.HCM, các doanh nghiệp vi phạm và giới trẻ dịch chuyển lối sống",
-        "what": "Xử lý đất công bỏ trống và xu hướng dịch chuyển từ đô thị về nông thôn",
-        "when": "Tháng 12.2026",
-        "where": "TP.HCM và Nhật Bản",
-        "why": "Sự lãng phí tài nguyên đất đai đô thị và mong muốn thoát khỏi áp lực nhịp sống phố thị để tìm kiếm sự cân bằng",
-        "how": "Thu hồi đất công vi phạm pháp luật để xây dựng trường học và cá nhân tự chủ tài chính để mua đất vùng quê sinh sống"
+        "who": "Bộ Giáo dục và Đào tạo, Bộ Tài chính, học sinh, phụ huynh và các doanh nghiệp",
+        "what": "Điều chỉnh lộ trình thi lớp 10 sang năm 2028 và đề xuất áp trở lại thuế VAT 10% đối với xăng dầu từ đầu năm 2027",
+        "when": "Cuối tháng 12 năm 2026",
+        "where": "Việt Nam",
+        "why": "Nhằm cân đối mục tiêu đổi mới dài hạn với năng lực chuẩn bị thực tế của xã hội và đảm bảo nguồn thu ngân sách",
+        "how": "Ban hành thông tư điều chỉnh lộ trình và dự thảo nghị quyết lấy ý kiến công khai trước khi thực thi"
       },
-      "pr_lens": "Dưới góc độ truyền thông và quản trị danh tiếng, các cơ quan quản lý cần minh bạch hóa tiến độ xử lý tài sản công để củng cố niềm tin cộng đồng, tránh khủng hoảng truyền thông về sự thất thoát tài nguyên. Đồng thời, các hiện tượng dịch chuyển lối sống cá nhân là chất liệu storytelling giàu cảm xúc để xây dựng hình ảnh thương hiệu cá nhân tích cực và truyền cảm hứng về lối sống bền vững.",
-      "critical_thinking": "Liệu việc thu hồi đất công trả về cho địa phương có thực sự giải quyết triệt để cơn khát cơ sở hạ tầng khi thủ tục hành chính vẫn tiềm ẩn nhiều điểm nghẽn? Mặt khác, xu hướng 'bỏ phố về rừng' liệu có đang lãng mạn hóa thực tế khắc nghiệt của kinh tế nông nghiệp đối với phần lớn người trẻ thiếu nền tảng tài chính vững chắc?",
+      "pr_lens": "Bài học quản trị khủng hoảng và danh tiếng từ hai chính sách trên cho thấy tầm quan trọng của việc lắng nghe phản hồi công chúng để chủ động điều chỉnh lộ trình (lùi thời hạn thi hay giãn bậc thuế). Truyền thông chính sách hiệu quả không chỉ dừng lại ở việc thông báo mệnh lệnh hành chính mà phải giải thích rõ 'lợi ích cốt lõi' và 'bước đệm thời gian', qua đó triệt tiêu ngay từ đầu những tin đồn tiêu cực hoặc sự hoảng loạn tâm lý trong cộng đồng.",
+      "critical_thinking": "Liệu khoảng thời gian chuẩn bị thêm một năm cho kỳ thi lớp 10 hay việc giãn bớt thuế môi trường cho xăng dầu có thực sự đủ sức xoa dịu hoàn toàn những lo ngại về chi phí sinh hoạt và áp lực học tập đang ngày càng đè nặng lên các hộ gia đình? Khi các chính sách vĩ mô liên tục điều chỉnh theo phản ứng xã hội, cơ quan quản lý cần thiết lập những chỉ số đo lường tác động nào để đảm bảo niềm tin côngúng không bị xói mòn bởi cảm giác bất định?",
       "sources": [
         {
-          "name": "Thanh Niên - Thời sự",
-          "url": "https://thanhnien.vn/tphcm-giai-bai-toan-nha-dat-cong-bo-trong-185261222204231101.htm"
+          "name": "VnExpress - Thi lớp 10 năm 2027 vẫn với ba môn",
+          "url": "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html"
         },
         {
-          "name": "Dân Trí - Sự kiện",
-          "url": "https://dantri.com.vn/doi-song/co-gai-viet-mua-12ha-dat-vung-que-nhat-ban-trong-rau-chuan-bi-nghi-huu-som-20261220224448888.htm"
+          "name": "VnExpress - Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+          "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html"
         }
       ]
     }
   ],
   "editions": [
+    {
+      "id": "20261224_0726",
+      "label": "24/12/2026 (07:26)",
+      "updated_at": "07:26 - 24/12/2026",
+      "greeting_title": "Dear Meo Meo,",
+      "daily_quote": "Chào buổi sáng Meo Meo, chúc bạn một ngày mới đầy tỉnh táo để làm chủ chiến lược truyền thông và bản lĩnh vượt qua mọi giới hạn đạo đức số. Tư duy phản biện sắc bén chính là chiếc khiên vững chắc nhất giúp định vị giá trị thực giữa vô vàn biến động của thời đại.",
+      "news": [
+        {
+          "id": "tin-1",
+          "category": "Truyền thông",
+          "title": "Xu hướng truyền thông sáng tạo 2026: Khi trải nghiệm dài hạn và tư duy chiến lược toàn cầu định hình tương lai ngành",
+          "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
+          "deep_dive": "Ngành truyền thông sáng tạo tại Việt Nam đang đứng trước một bước ngoặt bản lề khi bước vào năm 2026. Các báo cáo chuyên gia chỉ ra rằng các thương hiệu không thể tiếp tục duy trì các chiến dịch ngắn hạn mang tính bề nổi, mà buộc phải chuyển dịch sang đầu tư bài bản vào trải nghiệm dài hạn và nâng cao năng lực quản trị khủng hoảng. Sự thay đổi hành vi của công chúng số đòi hỏi nguồn nhân lực ngành không chỉ vững chuyên môn kỹ thuật mà còn phải linh hoạt thích ứng với các biến động khôn lường của thị trường.\n\nSong hành cùng sự chuyển dịch trong nước, vị thế của giới học thuật và chiến lược gia Việt Nam trên trường quốc tế cũng ghi nhận bước tiến quan trọng. Việc các học giả Việt Nam trực tiếp tham gia biên soạn chuyên khảo quốc tế về truyền thông chiến lược trong khối BRICS cho thấy tư duy nghiên cứu và thực tiễn của nước ta đang dần vươn  tầm khu vực. Đây là bảo chứng cho thấy năng lực tiếp cận các vấn đề vĩ mô, vượt ra khỏi lằn ranh của các chiến dịch quảng cáo thông thường để tiến tới tầm nhìn chiến lược dài hạn.\n\nTuy nhiên, nút thắt lớn nhất hiện nay nằm ở khoảng cách giữa lý luận vĩ mô và năng lực thực thi tại các doanh nghiệp vừa và nhỏ. Trong khi thị trường đòi hỏi sự thích ứng linh hoạt với công nghệ và dữ liệu, hệ thống đào tạo nhân sự trẻ vẫn đang chật vật bắt kịp tốc độ. Nếu không sớm giải quyết bài toán đồng bộ hóa giữa tư duy chiến lược toàn cầu và kỹ năng thực chiến bản địa, ngành truyền thông Việt Nam sẽ khó lòng bứt phá bền vững trong thập kỷ mới.",
+          "core_message": "Bài viết nhằm cung cấp cho sinh viên ngành Truyền thông đa phương tiện cái nhìn toàn cảnh về bức tranh chiến lược năm 2026, nơi đòi hỏi sự kết hợp giữa trải nghiệm thương hiệu dài hạn và tầm nhìn nghiên cứu quốc tế. Thông điệp cốt lõi là nhân sự trẻ cần chủ động nâng cao tư duy quản trị rủi ro và khả năng thích ứng linh hoạt thay vì chỉ tập trung vào kỹ năng sáng tạo bề nổi.",
+          "key_quotes": [
+            {
+              "quote": "Thương hiệu nên đầu tư trải nghiệm dài hạn và quản trị khủng hoảng; Nhân sự cần vững chuyên môn, linh hoạt thích ứng.",
+              "speaker": "Advertising Vietnam"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Các thương hiệu, chuyên gia truyền thông và học giả Việt Nam",
+            "what": "Định hướng xu hướng truyền thông sáng tạo 2026 và dấu ấn nghiên cứu chiến lược quốc tế",
+            "when": "Năm 2026",
+            "where": "Việt Nam và trường quốc tế",
+            "why": "Thị trường đòi hỏi sự chuyển dịch từ chiến dịch ngắn hạn sang giá trị dài hạn và năng lực quản trị rủi ro",
+            "how": "Thông qua báo cáo chuyên gia, nghiên cứu chuyên khảo quốc tế và đổi mới năng lực nhân sự"
+          },
+          "pr_lens": "Dưới lăng kính PR, năm 2026 đánh dấu sự lên ngôi của chiến lược quản trị danh tiếng dựa trên nền tảng trải nghiệm bền vững thay vì chỉ xử lý khủng hoảng sự vụ. Các tổ chức phải xem truyền thông chiến lược là một phần cốt lõi của quản trị doanh nghiệp, đòi hỏi sự thấu sâu sắc về tâm lý công chúng và năng lực phản ứng nhanh trước mọi biến động.",
+          "critical_thinking": "Có một khoảng cách đáng kể giữa việc hội nhập học thuật quốc tế vĩ mô và thực trạng năng lực thực thi của nhân sự mới ra trường tại các doanh nghiệp nội địa. Câu hỏi đặt ra là các cơ sở đào tạo tại Việt Nam sẽ thu hẹp khoảng cách này bằng cách nào, và liệu các doanh nghiệp vừa và nhỏ có đủ nguồn lực để đầu tư vào chiến lược dài hạn giữa áp lực doanh số ngắn hạn?",
+          "sources": [
+            {
+              "name": "Advertising Vietnam",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXRvZEx0djA2Zk45NmdfaEFhMUVEYzR0NGVLQXJlakllOEhISHFyQUN0cmh2MWk1RWFIY0FhenZ1bk9jenc4bHhRYjBaeWMwNnZyN2h5ZXN4bWFFdERyN1hiUzYxa0prLUtIQkNJUGlsZ0Ezb1pIbF9OLUtYVUpLYmFmWXVoNDZiZWtiOWQ3NVkxSlhzc1pBZk1TTUhTU2tuVVVDNjNLWTRyb29pT3FqUDQ3FjBPTG5iN2hoZllrcklOcWNQcGFuYjg3SVJ3LUlfcDI1WkxR?oc=5"
+            },
+            {
+              "name": "Thông tấn xã Việt Nam (TTXVN)",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc0xQcE93Tjg1SW1wLXVUdlpVZjBXaUNLX3dkNmVFdFBodzJYS2thQnlPeEluOXlUSGlkcUdydzlWazVUZ0hERFRSbWJEWWNUSkVMZmxXMmJaY2VMVEQ4MFBnNjUxM1ZPS2l1MGRRam8yeDdWakJ2NTRYQTdkb2ozZjdJdlJhVW11TlpDRjMzOUt6Q0w2Znl3a0JSZXpZZHFtR0FfZGlXenRSVzgxSGtpQnBtZXNZTzF0X3g4NEVFMmxPY1VHa2NsbWNfRlViRWozOXNLc2o1Rkg4M2VDMkE?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "tin-2",
+          "category": "Thương hiệu",
+          "title": "Quản trị khủng hoảng truyền thông: Bài học ứng phó từ doanh nghiệp tỷ USD đến cấp cơ sở",
+          "image_url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80",
+          "deep_dive": "Trong bối cảnh môi trường số phát triển bùng nổ, rủi ro thông tin có thể gõ cửa bất kỳ tổ chức nào, từ các cơ quan quản lý cấp cơ sở cho đến các tập đoàn quy mô hàng tỷ USD. Khủng hoảng hiện nay không còn bị giới hạn ở phạm vi địa phương mà nhanh chóng lan rộng với tốc độ chóng mặt trên mạng xã hội. Thực tế ứng phó cho thấy sự chậm trễ hoặc lúng túng trong giai đoạn đầu bùng phát chính là ngòi nổ biến một sự cố vận hành nhỏ thành mối đe dọa trực tiếp tới uy tín và sự tồn vong của thương hiệu.\n\nTrường hợp các tập đoàn lớn gặp sự cố phản ánh một bài học đắt giá về quản trị rủi ro hệ thống. Khi dòng tin tiêu cực xuất hiện, phản ứng phản vệ tự nhiên của nhiều đơn vị là chọn giải pháp im lặng hoặc đưa ra phản hồi mang tính đối phó. Việc thiếu một kịch bản ứng phó chuẩn hóa, cùng sự đứt gãy trong luồng thông tin nội bộ, khiến doanh nghiệp dễ dàng đánh mất thời gian vàng trong 24 giờ đầu tiên để định hướng dư luận và minh bạch hóa bản chất vấn đề.\n\nNgược lại, việc chủ động kiểm soát tình hình ngay từ tuyến cơ sở giúp dập tắt nguy cơ tin đồn thất thiệt trước khi tạo thành làn sóng phẫn nộ công cộng. Nút thắt cốt lõi không nằm ở công nghệ hay ngân sách PR khổng lồ, mà ở năng lực dự báo rủi ro, thái độ cầu thị và quy trình phát ngôn nhất quán. Một chiến lược phòng thủ chủ động luôn tiết kiệm chi phí và giữ vững niềm tin công chúng hiệu quả hơn nhiều so với việc loay hoay khắc phục hậu quả.",
+          "core_message": "Bài phân tích nhằm cung cấp cho người làm truyền thông cái nhìn toàn diện về bản chất của khủng hoảng hiện đại. Thông điệp cốt lõi nhấn mạnh rằng quản trị rủi ro không phải là hành vi chữa cháy bộc phát, mà là một quy trình chủ động kiểm soát thông tin ngay từ sớm. Sự minh bạch, tốc độ và thái độ trách nhiệm là ba trụ cột sống còn để giữ vững giá trị thương hiệu trước sóng gió dư luận.",
+          "key_quotes": [
+            {
+              "quote": "Phản ứng chậm trễ trong thời gian vàng không chỉ làm bùng phát dư luận tiêu cực mà còn phá hủy niềm tin thương hiệu tích lũy nhiều năm.",
+              "speaker": "Tạp chí Thủy sản Việt Nam"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Các cơ quan quản lý cấp cơ sở và các tập đoàn doanh nghiệp quy mô lớn.",
+            "what": "Bài học kinh nghiệm về quản trị rủi ro và xử lý khủng hoảng truyền thông.",
+            "when": "Trong giai đoạn bùng nổ thông tin số và mạng xã hội hiện nay.",
+            "where": "Trên môi trường truyền thông số và thực tế vận hành tại Việt Nam.",
+            "why": "Do thiếu sự chuẩn bị kịch bản ứng phó và phản ứng chậm trễ trước tin tức tiêu cực.",
+            "how": "Chủ động phát hiện rủi ro từ sớm, kiểm soát thông tin tuyến cơ sở và phản hồi minh bạch."
+          },
+          "pr_lens": "Trong quản trị danh tiếng, việc xây dựng kịch bản ứng phó rủi ro trước khi sự cố xảy ra là yếu tố quyết định sự sống còn của thương hiệu. Doanh nghiệp cần thiết lập kênh truyền thông hai chiều hiệu quả để giải tỏa thắc mắc của công chúng ngay trong khung giờ vàng. Sự đồng bộ giữa thông điệp phát ngôn và hành động khắc phục thực tế là cách duy nhất để tái tạo niềm tin người dùng.",
+          "critical_thinking": "Nhiều tổ chức thường tập trung dập tắt truyền thông thay vì giải quyết tận gốc nguyên nhân kỹ thuật hoặc quản trị dẫn đến sự cố. Liệu việc dập khủng hoảng bằng cách kiểm soát dòng tin trên mạng xã hội có thực sự bảo vệ thương hiệu bền vững hay chỉ đang che giấu yếu kém nội bộ? Làm thế nào để cân bằng giữa yêu cầu bảo mật thông tin doanh nghiệp và tính minh bạch tuyệt đối mà công chúng đòi hỏi?",
+          "sources": [
+            {
+              "name": "Báo Thanh Niên",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEhpOC1HUDlLZDA4TjdMX2FfT19yUmgxaEptanprejBjdEltdHVlSGV0TzRDN3R2TGZhdGZ6cjh6dTNUR0V0TXBvY0JSUkZNLW51X0hWaEUxSi0tMVQyYWxwV05pc1FIblZhOVRhcHF4VjZxVGxuWURSTWtVVWJQM29ySXhvZVVMQ2FKVTdvRmhTdkkyekM1M1BlTHlNdw?oc=5"
+            },
+            {
+              "name": "Tạp chí Thủy sản Việt Nam",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNfcU5DMFQtNjZ5TTByQTY1Tjg4UmZKM1gxRjVKa0JZMTZzZDFCU2xBVy1oTkpGMjNOQmVoQVhaNWxWbVRLZ2hpWm1EZFNpR0FkT3ZnY0ZBdFlGOURkdXF4WDF0SERqSnY2WWlRTHRqMFBxVW0zU1lsQTJCc1NlSTloVTR3YWNsTFNTYVhoR1BEaU10QmhELUoxZ3pYUmc?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "tin-3",
+          "category": "Công nghệ & AI",
+          "title": "Khi trí tuệ nhân tạo tự kiểm duyệt: Bài toán tốc độ và giới hạn đạo đức trong kỷ nguyên số",
+          "image_url": "https://genk.mediacdn.vn/thumb_w/1200/139269124445442048/2026/12/23/image20261223152231-0-0-1000-1600-crop-1798039362637317446515.png",
+          "deep_dive": "Trong bối cảnh công nghệ phần cứng và trí tuệ nhân tạo đang tăng tốc không ngừng, ngành truyền thông đa phương tiện đang chứng kiến những bước dịch chuyển mang tính bước ngoặt. Không chỉ dừng lại ở các thiết bị phần cứng tối tân như bàn phím Hall Effect với cảm biến từ trường mang lại độ chính xác cao cho người dùng, tâm điểm của công nghệ thế giới còn đổ dồn vào cuộc đua phát triển AI. Mới đây, Anthropic đã công bố hoàn thành việc huấn luyện mô hình nội bộ mang tên Model 8 vào ngày 3/12, vượt trước thời điểm ra mắt của Claude Opus 5.6.\n\nĐiều bất ngờ và gây tò mò lớn nhất trong cộng đồng công nghệ chính là quyết định mang tính phòng thủ của Anthropic: cấm chính nhân viên sử dụng mô hình này trong vòng 14 ngày để nghiên cứu tạo ra các thế hệ AI mạnh hơn. Hãng gọi đây là một thử nghiệm giới hạn tốc độ nhằm kiểm soát tình trạng AI tự sinh ra AI với tốc độ chóng mặt. Mặc dù Model 8 sở hữu khả năng tối ưu hóa mã nguồn và hỗ trợ thuật toán vượt trội, việc kiềm chế sức mạnh của nó cho thấy những lo ngại sâu sắc về mặt an toàn và đạo đức trong việc kiểm soát công nghệ tương lai.\n\nSự kiện này đặt ra một góc nhìn hoàn toàn mới về cách các tập đoàn công nghệ lớn quản trị rủi ro trong quá trình sáng tạo. Thay vì chạy đua vô điều kiện theo tư duy thương mại hóa nhanh nhất, việc chủ động thiết lập các khoảng lặng kiểm duyệt kỹ thuật chính là minh chứng cho trách nhiệm xã hội của doanh nghiệp. Đối với sinh viên ngành truyền thông, đây là một bài học đắt giá về cách thức xây dựng chiến lược định hướng dư luận trước những bước nhảy vọt của công nghệ toàn cầu.",
+          "core_message": "Bài viết nhằm phân tích chiến lược tự kiểm soát rủi ro của các doanh nghiệp công nghệ lớn khi đối mặt với sự bùng nổ của trí tuệ nhân tạo. Thông điệp cốt lõi truyền tải rằng tốc độ phát triển công nghệ phải luôn đi song hành cùng các tiêu chuẩn an toàn và đạo đức để bảo vệ kiểm soát của con người.",
+          "key_quotes": [
+            {
+              "quote": "Nếu mỗi mô hình mới lập tức được dùng để xây mô hình kế tiếp, tốc độ phát triển có thể tăng nhanh đến mức con người không kịp kiểm tra xem chúng có an toàn hay không.",
+              "speaker": "Anthropic / GenK"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Tập đoàn Anthropic và giới công nghệ",
+            "what": "Huấn luyện thành công mô hình AI nội bộ mới nhưng áp dụng lệnh cấm nhân viên sử dụng để tự phát triển AI trong 14 ngày",
+            "when": "Tháng 12 năm 2026",
+            "where": "Toàn cầu",
+            "why": "Nhằm kiểm soát rủi ro an toàn và ngăn chặn tốc độ tự tiến hóa quá nhanh của trí tuệ nhân tạo",
+            "how": "Thông qua báo cáo chính thức và thử nghiệm chính sách giới hạn tốc độ nội bộ"
+          },
+          "pr_lens": "Trong quản trị danh tiếng và xử lý khủng hoảng truyền thông, việc một doanh nghiệp tự chủ động công khai lệnh hạn chế sản phẩm nội bộ trước khi ra mắt công chúng là một bước đi PR chiến lược tinh tế. Hành động này giúp xây dựng hình ảnh thương hiệu có trách nhiệm, đặt yếu tố an toàn của nhân loại lên trên lợi ích thương mại ngắn hạn, từ đó củng cố lòng tin vững chắc từ công chúng và giới chuyên môn.",
+          "critical_thinking": "Có sự mâu thuẫn rõ rệt giữa thông tin lan truyền trên mạng xã hội về việc Model 8 đi trước 'hai thế hệ' so với thực tế dè dặt trong báo cáo kỹ thuật chính thức của Anthropic. Liệu lệnh cấm 14 ngày này thực chất là một biện pháp an toàn kỹ thuật nghiêm túc, hay chỉ là một chiêu trò truyền thông khéo léo nhằm tạo hiệu ứng khan hiếm và thu hút sự chú ý của dư luận vào hệ sinh thái sản phẩm?",
+          "sources": [
+            {
+              "name": "GenK - Công nghệ & Truyền thông số",
+              "url": "https://genk.vn/anthropic-tuyen-bo-huan-luyen-xong-ai-xin-hon-opus-56-nhung-cam-nhan-vien-dung-vao-mot-viec-165261223215519497.chn"
+            },
+            {
+              "name": "GenK - Công nghệ & Truyền thông số",
+              "url": "https://genk.vn/ban-phim-hall-effect-la-gi-giai-ma-suc-hut-phu-tu-chien-game-den-chay-deadline-165261223211837116.chn"
+            }
+          ]
+        },
+        {
+          "id": "tin-4",
+          "category": "Văn hóa/Giải trí",
+          "title": "Nghệ thuật định vị danh tiếng: Khi đời tư ngôi sao trở thành chất liệu chiến lược",
+          "image_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/23/612059572-n-1797998088-7339-1797998695.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=uo6Ci88lgBVE8UR5updUNg",
+          "deep_dive": "Truyền thông giải trí hiện đại luôn đứng trước bài toán cân bằng giữa đời tư cá nhân và dấu ấn nghệ thuật của người nổi tiếng. Nhìn vào hành trình một thập niên vượt qua điều tiếng của Trấn Thành và Hari Won, công chúng thấy rõ sức mạnh của việc chủ động kiểm soát thông tin thay vì để khủng hoảng dẫn dắt. Thay vì né tránh những tin đồn độc hại như hợp đồng hôn nhân hay rạn nứt tình cảm, cặp nghệ sĩ này đã chọn cách đối diện bằng sự hài hước và tính minh bạch trong đời sống thực tế.\n\nỞ một chiều kích khác, tượng đài điện ảnh Clint Eastwood lại minh chứng cho một chiến lược định vị hình ảnh ngược lại: dùng tác phẩm và phong cách nghệ thuật để định nghĩa thương hiệu cá nhân xuyên suốt bảy thập niên. Sự chuyển dịch từ một diễn viên truyền hình rập khuôn sang gã cao bồi bất quy tắc trong dòng phim spaghetti western cho thấy cách phá vỡ khuôn mẫu truyền thống tạo ra sức sống trường tồn. Cả hai câu chuyện tưởng chừng khác biệt này đều gặp nhau ở điểm cốt lõi: danh tiếng bền vững không đến từ sự hoàn hảo, mà đến từ bản lĩnh kiểm soát câu chuyện của chính mình trước áp lực dư luận.\n\nĐối với sinh viên ngành Truyền thông đa phương tiện, đây là những case study kinh điển về quản trị thương hiệu cá nhân và khủng hoảng truyền thông trong môi trường số. Bất kỳ hình ảnh công khai nào cũng cần được xây dựng dựa trên sự thấu hiểu công chúng, chiến lược nội dung nhất quán và khả năng chuyển hóa tiêu cực thành lợi thế truyền thông. Việc phân tích cách các ngôi sao lớn định hình góc nhìn của báo chí và mạng xã hội sẽ cung cấp góc nhìn thực chiến quan trọng cho các nhà hoạch định chiến lược tương lai.",
+          "core_message": "Bài viết phân tích nghệ thuật xây dựng và bảo vệ danh tiếng của người nổi tiếng qua hai trường hợp điển hình: cách xử lý khủng hoảng đời tư của Trấn Thành - Hari Won và việc định hình thương hiệu nghệ thuật bền bỉ của Clint Eastwood. Thông điệp cốt lõi là trong truyền thông hiện đại, sự chân thật, chiến lược chủ động đối diện khủng hoảng và bản lĩnh phá vỡ khuôn mẫu là chìa khóa tối thượng để giữ vững giá trị thương hiệu cá nhân trước mọi biến động của dư luận.",
+          "key_quotes": [
+            {
+              "quote": "Anh chẳng có gì dành tặng bà xã ngoài cuộc đời bé nhỏ này.",
+              "speaker": "Trấn Thành"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Trấn Thành, Hari Won và cố nghệ sĩ Clint Eastwood",
+            "what": "Nhìn lại hành trình 10 năm vượt điều tiếng hôn nhân và sự nghiệp điện ảnh huy hoàng kéo dài bảy thập niên của các biểu tượng giải trí",
+            "when": "Tháng 12 năm 2026",
+            "where": "Việt Nam và Hollywood, Mỹ",
+            "why": "Nhằm tôn vinh dấu ấn nghệ thuật đồng thời phân tích cách các ngôi sao đối phó với áp lực dư luận và định hình thương hiệu cá nhân",
+            "how": "Thông qua tiệc kỷ niệm, các bộ phim điện ảnh kinh điển và chiến lược đối diện truyền thông minh bạch, hài hước"
+          },
+          "pr_lens": "Trong quản trị khủng hoảng và danh tiếng, việc im lặng hay né tránh thường đẩy mức độ sát thương lên cao hơn. Trường hợp của Trấn Thành và Hari Won minh chứng rằng biến tin đồn thành câu chuyện hài hước kết hợp với sự minh bạch tài chính là cách vô hiệu hóa khủng hoảng hiệu quả. Đối với người làm truyền thông, chủ động nắm giữ khung thông tin (framing) giúp định hướng dư luận theo chiều hướng có lợi thay vì để truyền thông đen dẫn dắt.",
+          "critical_thinking": "Các bài báo khai thác đời tư ngôi sao thường dễ rơi vào bẫy giật gân, làm lu mờ giá trị lao động nghệ thuật thực sự của họ. Liệu việc công khai quá mức các chi tiết đời tư có đang làm xói mòn ranh giới giữa sản phẩm sáng tạo và chuyện hậu trường? Làm thế nào để nhà truyền thông vạch rõ lằn ranh bảo vệ đời sống cá nhân nghệ sĩ mà vẫn đảm bảo hiệu quả thu hút công chúng?",
+          "sources": [
+            {
+              "name": "VnExpress - Giải trí",
+              "url": "https://vnexpress.net/10-nam-vuot-dieu-tieng-trong-hon-nhan-cua-tran-thanh-hari-won-5159224.html"
+            },
+            {
+              "name": "VnExpress - Giải trí",
+              "url": "https://vnexpress.net/clint-eastwood-ga-cao-boi-bat-quy-tac-o-hollywood-5159462.html"
+            }
+          ]
+        },
+        {
+          "id": "tin-5",
+          "category": "Phá bong bóng",
+          "title": "Chính sách giáo dục và đề xuất thuế vĩ mô: Khi áp lực đè nặng lên lộ trình điều chỉnh",
+          "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/23/z7884643317151f0b731d11e13e03c-6626-9504-1798020576.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=QdFP_imWqT4vi3ALkOE3sQ",
+          "deep_dive": "Bối cảnh vĩ mô cuối năm ghi nhận những điều chỉnh mang tính bước ngoặt từ hai cơ quan quản lý nhà nước lớn là Bộ Giáo dục và Đào tạo cùng Bộ Tài chính. Trong lĩnh vực giáo dục, thông tư mới quy định kỳ thi tuyển sinh lớp 10 năm 2027 vẫn giữ nguyên ba môn (Văn, Toán và môn thứ ba), và chỉ lùi lịch rút gọn còn hai môn sang năm 2028. Quyết định lùi lộ trình này xuất phát từ việc tiếp thu hàng loạt ý kiến góp ý, thừa nhận rằng một chính sách đổi mới cần có độ trễ để các bên liên quan kịp chuẩn bị, tránh gây xáo trộn và áp lực tâm lý không đáng có cho học sinh lẫn phụ huynh.\n\nSong song với áp lực giáo dục, thị trường năng lượng cũng đối mặt với bài toán điều tiết tài khóa khi Bộ Tài chính đề xuất thu lại mức thuế VAT 10% đối với xăng dầu từ đầu năm 2027. Sau chín tháng được miễn thuế nhằm hạ nhiệt giá cả trước biến động địa chính trị Trung Đông, việc áp dụng trở lại sắc thuế này được kỳ vọng giúp doanh nghiệp lọc hóa dầu khấu trừ thuế đầu vào tồn đọng và bổ sung nguồn thu ngân sách. Tuy nhiên, cơ quan quản lý cũng cân nhắc kỹ lưỡng khi chỉ đề xuất thu lại VAT 10% và tiếp tục duy trì thuế bảo vệ môi trường ở mức thấp để kiềm chế đà tăng giá sốc, hạn chế tối đa tác động dây chuyền đến lạm phát và tâm lý xã hội trước thềm năm mới.\n\nSự song hành của hai chính sách lớn trong cùng một thời điểm phản ánh bài toán quản trị vĩ mô đầy thách thức: vừa phải kiên định mục tiêu chiến lược dài hạn vừa phải uyển chuyển thích ứng với năng lực hấp thụ thực tế của nền kinh tế. Dù là giảm tải áp lực thi cử cho học sinh hay điều tiết giá nhiên liệu để bảo vệ sức mua của người dân, nhà nước đều cho thấy tinh thần cầu thị và thận trọng trong từng bước đi. Tuy nhiên, nút thắt cốt lõi vẫn nằm ở việc làm thế nào để truyền thông chính sách đạt hiệu quả minh bạch, hóa giải mọi lo âu lan truyền trong cộng đồng trước những biến động về chi phí và quyền lợi sát sườn.",
+          "core_message": "Mục đích của việc tổng hợp hai luồng thông tin chính sách này là làm nổi bật tư duy quản trị rủi ro và sự điều chỉnh linh hoạt của nhà nước trước các biến động xã hội. Thông điệp cốt lõi mà truyền thông muốn truyền tải là mọi quyết định vĩ mô, dù là giáo dục hay tài chính, đều phải đặt năng lực thích ứng của người dân và doanh nghiệp làm trọng tâm, qua đó củng cố niềm tin vào sự đồng hành của cơ quan quản lý.",
+          "key_quotes": [
+            {
+              "quote": "Đây là quy định có ý nghĩa quan trọng, thể hiện tinh thần cầu thị và trách nhiệm trong ban hành chính sách.",
+              "speaker": "Đại diện Bộ Giáo dục và Đào tạo"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Bộ Giáo dục và Đào tạo, Bộ Tài chính, học sinh, phụ huynh và các doanh nghiệp",
+            "what": "Điều chỉnh lộ trình thi lớp 10 sang năm 2028 và đề xuất áp trở lại thuế VAT 10% đối với xăng dầu từ đầu năm 2027",
+            "when": "Cuối tháng 12 năm 2026",
+            "where": "Việt Nam",
+            "why": "Nhằm cân đối mục tiêu đổi mới dài hạn với năng lực chuẩn bị thực tế của xã hội và đảm bảo nguồn thu ngân sách",
+            "how": "Ban hành thông tư điều chỉnh lộ trình và dự thảo nghị quyết lấy ý kiến công khai trước khi thực thi"
+          },
+          "pr_lens": "Bài học quản trị khủng hoảng và danh tiếng từ hai chính sách trên cho thấy tầm quan trọng của việc lắng nghe phản hồi công chúng để chủ động điều chỉnh lộ trình (lùi thời hạn thi hay giãn bậc thuế). Truyền thông chính sách hiệu quả không chỉ dừng lại ở việc thông báo mệnh lệnh hành chính mà phải giải thích rõ 'lợi ích cốt lõi' và 'bước đệm thời gian', qua đó triệt tiêu ngay từ đầu những tin đồn tiêu cực hoặc sự hoảng loạn tâm lý trong cộng đồng.",
+          "critical_thinking": "Liệu khoảng thời gian chuẩn bị thêm một năm cho kỳ thi lớp 10 hay việc giãn bớt thuế môi trường cho xăng dầu có thực sự đủ sức xoa dịu hoàn toàn những lo ngại về chi phí sinh hoạt và áp lực học tập đang ngày càng đè nặng lên các hộ gia đình? Khi các chính sách vĩ mô liên tục điều chỉnh theo phản ứng xã hội, cơ quan quản lý cần thiết lập những chỉ số đo lường tác động nào để đảm bảo niềm tin côngúng không bị xói mòn bởi cảm giác bất định?",
+          "sources": [
+            {
+              "name": "VnExpress - Thi lớp 10 năm 2027 vẫn với ba môn",
+              "url": "https://vnexpress.net/thi-lop-10-nam-2027-van-voi-ba-mon-5153357.html"
+            },
+            {
+              "name": "VnExpress - Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+              "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "20261223_0725",
       "label": "23/12/2026 (07:25)",
@@ -940,193 +1107,6 @@
             {
               "name": "Dân Trí - Sự kiện",
               "url": "https://dantri.com.vn/doi-song/vo-chong-cho-thue-nha-ha-noi-ve-que-song-chap-nhan-giam-50-thu-nhap-20261217164816881.htm"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "20261219_0723",
-      "label": "19/12/2026 (07:23)",
-      "updated_at": "07:23 - 19/12/2026",
-      "greeting_title": "Dear Meo Meo,",
-      "daily_quote": "Chúc Meo Meo buổi sáng tràn đầy năng lượng để làm chủ mọi biến động, bởi tư duy phản biện sắc bén và chiến lược truyền thông thông minh chính là chìa khóa giúp chúng ta biến thách thức thành cơ hội bứt phá.",
-      "news": [
-        {
-          "id": "tin-1",
-          "category": "Truyền thông",
-          "title": "Quản trị khủng hoảng ngành truyền thông sáng tạo: Bài học từ những doanh nghiệp tỷ USD",
-          "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
-          "deep_dive": "Ngành truyền thông sáng tạo bước vào năm 2026 với những yêu cầu khắt khe hơn về chiến lược dài hạn và khả năng quản trị khủng hoảng. Các thương hiệu không thể chỉ dựa vào những chiến dịch ngắn hạn mà cần đầu tư vào trải nghiệm khách hàng bền vững, đi kèm với sự chuẩn bị kỹ lưỡng trước mọi biến động thị trường.\n\nThực tế từ các doanh nghiệp tỷ USD và trường hợp xử lý khủng hoảng trong 11 ngày của NVIDIA dưới sự dẫn dắt của Jensen Huang cho thấy tốc độ và sự minh bạch là chìa khóa sống còn. Khi cơn bão truyền thông nổ ra, việc che giấu thông tin hay phản ứng chậm trễ chỉ làm trầm trọng thêm sự bất bình từ công chúng và giới đầu tư.\n\nĐối với Hinna và các bạn sinh viên ngành Truyền thông đa phương tiện, đây là thời điểm cốt lõi để rèn luyện tư duy chiến lược thay vì chỉ tập trung vào kỹ năng sản xuất nội dung bề nổi. Thị trường đòi hỏi nhân sự phải có chuyên môn vững vàng, khả năng đọc hiểu dữ liệu và sự linh hoạt thích ứng cực cao trước các sự cố bất ngờ.",
-          "core_message": "Bài viết nhằm định hướng lại tư duy cho thế hệ nhân sự truyền thông trẻ trước những biến động khôn lường của thị trường hiện đại. Thông điệp cốt lõi là quản trị khủng hoảng và đầu tư trải nghiệm dài hạn chính là tấm khiên bảo vệ giá trị thương hiệu, đòi hỏi người làm truyền thông phải luôn chủ động, chuyên nghiệp và nhạy bén.",
-          "key_quotes": [
-            {
-              "quote": "Thương hiệu nên đầu tư trải nghiệm dài hạn và quản trị khủng hoảng; Nhân sự cần vững chuyên môn, linh hoạt thích ứng với thị trường.",
-              "speaker": "Advertising Vietnam"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Thương hiệu, doanh nghiệp tỷ USD và nhân sự ngành truyền thông",
-            "what": "Xu hướng truyền thông sáng tạo 2026 và bài học quản trị khủng hoảng",
-            "when": "Năm 2026",
-            "where": "Việt Nam và thị trường toàn cầu",
-            "why": "Sự gia tăng các rủi ro bất ngờ và yêu cầu khắt khe hơn về giá trị thương hiệu dài hạn",
-            "how": "Thông qua việc phân tích các góc nhìn chiến lược và case study thực tế từ doanh nghiệp lớn"
-          },
-          "pr_lens": "Trong quản trị danh tiếng, sự im lặng kéo dài trong khủng hoảng chính là bản án tử cho thương hiệu. Người làm PR chuyên nghiệp phải thiết lập sẵn kịch bản ứng phó đa kịch bản, chủ động nắm quyền kiểm soát thông tin và đặt sự minh bạch lên hàng đầu để giữ gìn niềm tin của công chúng.",
-          "critical_thinking": "Các nguồn tin phần lớn đề cao phương án xử lý tình huống bề nổi mà ít mổ xẻ sâu về cấu trúc tài chính hay tổn thất ngầm đằng sau các chiến dịch khủng hoảng. Liệu tốc độ xử lý trong 11 ngày của NVIDIA có thể áp dụng thành công cho các doanh nghiệp quy mô nhỏ với nguồn lực hạn chế không? Đâu là ranh giới giữa việc xử lý khủng hoảng truyền thông minh bạch và việc che giấu các yếu điểm cốt lõi của sản phẩm?",
-          "sources": [
-            {
-              "name": "Advertising Vietnam",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXRvZEx0djA2Zk45NmdfaEFhMUVEYzR0NGVLQXJlakllOEhISHFyQUN0cmh2MWk1RWFIY0FhenZ1bk9jenc4bHhRYjBaeWMwNnZyN2h5ZXN4bWFFdERyN1hiUzYxa0prLUtIQkNJUGlsZ0Ezb1pIbF9OLUtYVUpLYmFmWXVoNDZiZWtiOWQ3NVkxSlhzc1pBZk1TNUhTU2tuVVVDNjNLWTRyb29pT3FqUDQ3FjBPTG5iN2hoZllrcklOcWNQcGFuYjg3SVJ3LUlfcDI1WkxR?oc=5"
-            },
-            {
-              "name": "Tạp chí Thủy sản Việt Nam",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNfcU5DMFQtNjZ5TTByQTY1Tjg4UmZKM1gxRjVKa0JZMTZzZDFCU2xBVy1oTkpGMjNOQmVoQVhaNWxWbVRLZ2hpWm1EZFNpR0FkT3ZnY0ZBdFlGOURkdXF4WDF0SERqSnY2WWlRTHRxMFBxVW0zU1lsQTJCc1NlSTloVTR3YWNsTFNTYVhoR1BEaU10QmhELUoxZ3pYUmc?oc=5"
-            },
-            {
-              "name": "Báo Nhân Dân điện tử",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEZHbGVMTmROZFRzeGp5ZFQ4WC1PcXJLZlZEOHl2NG1CUHhpVDB5QUVsUDlrSkxzbzA0UVpmMWVuMkpWRkNkMjBIV2tyLWY2M3BrMkY3ZUl1WUJ3LWFNazdhY3lqUjJ6RWRwTnRyQ3c1Y0VqaWZlQzc0ZklyVll2MWlGRGdyY05URHZiYjFxQVhhb29CR1JWZE9OQ05MMGQ3RC12NjQxbndpZm1PLXhaUjlwVmQ0aVM2LWpDbjNWX05FT3BVbGFpNWJWWXNHcVpIZ0pNNw?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "tin-2",
-          "category": "Công nghệ & AI",
-          "title": "Cú hích Trí tuệ nhân tạo toàn cầu và khoảng trống năng lực khai thác tại doanh nghiệp Việt",
-          "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/18/DSC00354-JPG-5929-1797578709.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5nBFLcBzlw24d1oLS9q3Bw",
-          "deep_dive": "Bức tranh công nghệ cuối năm 2026 ghi nhận những bước tiến lịch sử của trí tuệ nhân tạo, tiêu biểu là việc tạp chí Science vinh danh AI là đột phá nghiên cứu của năm nhờ khả năng giải quyết các bài toán toán học thiên niên kỷ và chứng minh giả thuyết Riemann. Sự bùng nổ này không chỉ nằm trong phòng thí nghiệm mà còn lan rộng đến chiến lược quốc gia, minh chứng qua việc Mạng lưới AI Việt Nam toàn cầu chính thức ra mắt với sự quy tụ của 33 chuyên gia hàng đầu từ Google, Nvidia hay Qualcomm nhằm giải quyết các bài toán hạ tầng, dữ liệu và chính sách trong nước.\n\nTuy nhiên, đằng sau làn sóng hào hứng toàn cầu ấy, cộng đồng doanh nghiệp Việt Nam lại đang đối mặt với một thực trạng nghịch lý mang tên khoảng cách năng lực. Theo đại diện OpenAI, dẫu Việt Nam nằm trong nhóm 20 quốc gia dẫn đầu về số người dùng ChatGPT hằng tuần và có tới 58% người lao động chủ động ứng dụng AI, mức độ phổ cập này lại hoàn toàn lệch pha với năng lực thực thi chiến lược. Thống kê chỉ ra rằng chỉ có 13% doanh nghiệp có chương trình triển khai AI chính thức và vỏn vẹn 4% duy trì được phương thức phối hợp bài bản giữa con người với hệ thống.\n\nNút thắt cốt lõi hiện nay không nằm ở việc thiếu thốn công cụ hay sự thờ ơ của nhân sự, mà xuất phát từ sự lúng túng trong tư duy khai thác giá trị thực tiễn. Đa số doanh nghiệp vẫn đang dừng lại ở mức độ đặt câu hỏi bề nổi thay vì chuyển dịch sang giao việc và xây dựng các quy trình tự động hóa phức tạp. Điều này đòi hỏi các tổ chức phải nhanh chóng tái cấu trúc tư duy quản trị, chuyển đổi từ sự hào hứng mang tính phong trào sang đầu tư bài bản vào hạ tầng dữ liệu và đào tạo chuyên sâu nếu không muốn bị bỏ lại phía sau trong cuộc đua cạnh tranh số.",
-          "core_message": "Bài viết nhằm mục đích cảnh tỉnh và định hướng lại chiến lược ứng dụng AI cho cộng đồng doanh nghiệp Việt Nam trong bối cảnh công nghệ thế giới đang chuyển mình mạnh mẽ. Thông điệp cốt lõi được truyền tải là sự phổ cập công cụ chưa thể tạo ra lợi thế cạnh tranh nếu thiếu đi tư duy giao việc bài bản, năng lực quản trị dữ liệu và một chiến lược triển khai đồng bộ từ cấp độ thượng tầng đến người lao động trực tiếp.",
-          "key_quotes": [
-            {
-              "quote": "Doanh nghiệp Việt cần chuyển từ đặt câu hỏi sang giao việc cho AI nếu muốn thu hẹp khoảng cách năng lực và tăng cạnh tranh.",
-              "speaker": "Ông Mark Jeffrey - Giám đốc Quan hệ đối tác khu vực Đông Nam Á và Đài Loan của OpenAI"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Cơ quan khoa học quốc tế, Mạng lưới AI Việt Nam toàn cầu, OpenAI và các doanh nghiệp Việt Nam",
-            "what": "Sự bùng nổ đột phá của AI trong khoa học và khoảng cách năng lực khai thác thực tế tại doanh nghiệp Việt",
-            "when": "Tháng 12 năm 2026",
-            "where": "Việt Nam và trên quy mô toàn cầu",
-            "why": "Công nghệ AI phát triển vượt bậc nhưng tư duy quản trị và khai thác của doanh nghiệp chưa theo kịp tốc độ",
-            "how": "Thông qua các công bố nghiên cứu quốc gia, việc thành lập mạng lưới chuyên gia và các khảo sát đánh giá thực trạng lao động"
-          },
-          "pr_lens": "Trong bối cảnh khủng hoảng niềm tin và sự mơ hồ về hiệu quả công nghệ, các doanh nghiệp và cơ quan quản lý cần thực hiện chiến lược truyền thông minh bạch, gắn liền giữa tầm nhìn vĩ mô và hướng dẫn hành động thực tế. Việc thừa nhận khoảng cách năng lực khai thác AI chính là bước đi chủ động trong quản trị danh tiếng, giúp chuyển hóa sức ép thị trường thành động lực thúc đẩy chuyển đổi số thực chất thay vì chạy theo hình thức.",
-          "critical_thinking": "Dù các số liệu khảo sát đều cho thấy tỷ lệ người lao động tiếp cận AI tại Việt Nam rất cao, sự vênh lệch lớn giữa con số sử dụng cá nhân và tỷ lệ triển khai chính thức của doanh nghiệp đặt ra câu hỏi về chất lượng thực sự của năng suất lao động này. Liệu việc người lao động tự phát sử dụng AI có đang tạo ra rủi ro về bảo mật thông tin và sự thiếu đồng nhất trong quy trình vận hành doanh nghiệp? Hơn nữa, việc các mô hình AI quốc tế liên tục công bố những chứng minh toán học đột nhưng thiếu khâu thẩm định khoa học chuẩn hóa có tạo ra một tiền lệ truyền thông thổi phồng giá trị công nghệ hay không?",
-          "sources": [
-            {
-              "name": "VnExpress - Số hóa & AI",
-              "url": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html"
-            },
-            {
-              "name": "VnExpress - Số hóa & AI",
-              "url": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html"
-            },
-            {
-              "name": "VnExpress - Kinh doanh",
-              "url": "https://vnexpress.net/sep-openai-doanh-nghiep-viet-loay-hoay-khai-thac-ai-5157540.html"
-            }
-          ]
-        },
-        {
-          "id": "tin-3",
-          "category": "Thương hiệu",
-          "title": "Chiến lược mở rộng toàn cầu và huy động vốn của các doanh nghiệp lớn dưới lăng kính truyền thông",
-          "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/18/avatar1797609263629-17976092642091265644597.jpg",
-          "deep_dive": "Trong bối cảnh kinh tế nhiều biến động, các tập đoàn lớn tại Việt Nam đang triển khai những bước đi chiến lược nhằm củng cố vị thế tài chính và mở rộng thị trường quốc tế. Điển hình là Land Saigon thuộc hệ sinh thái Sovico của nữ tỷ phú Nguyễn Thị Phương Thảo vừa công bố phương án chào bán 165 triệu cổ phiếu để huy động 1.650 tỷ đồng nhằm tái khởi động dự án Dragon Riverside City tại khu đất vàng TP.HCM. Dự án này từng khởi công từ 9 năm trước nhưng bị đình trệ do vướng mắc pháp lý và nay đã được điều chỉnh giảm tổng mức đầu tư xuống còn 6.878 tỷ đồng, cho thấy sự thực tế trong chiến lược tái cấu trúc nguồn lực của doanh nghiệp.\n\nSong song với các động thái nội địa, các doanh nghiệp công nghệ hàng đầu như FPT cũng đang đẩy mạnh chiến lược vươn ra biển lớn bằng việc khai trương văn phòng đầu tiên tại Barcelona, Tây Ban Nha. Động thái này đánh dấu bước chuyển dịch quan trọng từ nhà cung cấp dịch vụ từ xa sang đối tác hiện diện trực tiếp tại thị trường Nam Âu, tập trung vào các giải pháp trí tuệ nhân tạo, chuyển đổi số và dữ liệu. Việc lựa chọn Barcelona - thủ phủ công nghệ quy tụ hàng chục nghìn chuyên gia - khẳng định tham vọng cắm mốc chiến lược trên bản đồ công nghệ toàn cầu của tập đoàn.\n\nCả hai câu chuyện kinh doanh này đều phản ánh tầm nhìn dài hạn và năng lực thích ứng linh hoạt của các doanh nghiệp Việt trước các thách thức vĩ mô. Một bên chọn cách giải quyết các nút thắt tồn đọng nhiều năm để khơi thông dòng vốn bất động sản, bên kia chủ động đón đầu làn sóng công nghệ tại thị trường châu Âu đầy tiềm năng. Sự song hành giữa việc củng cố nội lực trong nước và mở rộng không gian phát triển quốc tế tạo nên bức tranh sinh động về sức sống của doanh nghiệp Việt Nam trên thương trường.",
-          "core_message": "Bài viết phân tích hai chiến lược kinh doanh tiêu biểu của các doanh nghiệp lớn gồm huy động vốn tái khởi động dự án trọng điểm và mở rộng hiện diện toàn cầu bằng công nghệ. Thông điệp cốt lõi là sự linh hoạt trong tái cấu trúc và tầm nhìn vươn tầm quốc tế là chìa khóa sống còn để doanh nghiệp khẳng định vị thế bền vững.",
-          "key_quotes": [
-            {
-              "quote": "Việc mở văn phòng tại Barcelona giúp FPT chuyển từ nhà cung cấp dịch vụ từ xa sang một đối tác có mặt trực tiếp, gần gũi và hiểu rõ nhu cầu của khách hàng bản địa.",
-              "speaker": "GenK - Công nghệ & Truyền thông số"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Land Saigon, FPT và các tập đoàn lớn",
-            "what": "Huy động vốn triển khai dự án bất động sản lâu năm và mở văn phòng chiến lược tại châu Âu",
-            "when": "Tháng 12/2026",
-            "where": "TP.HCM và Barcelona, Tây Ban Nha",
-            "why": "Nhằm tháo gỡ điểm nghẽn dự án tồn đọng và đón đầu làn sóng chuyển đổi số toàn cầu",
-            "how": "Thông qua phát hành cổ phiếu bổ sung vốn và khai trương trung tâm kết nối trực tiếp tại nước ngoài"
-          },
-          "pr_lens": "Trong quản trị danh tiếng, việc minh bạch thông tin về các dự án bị trì hoãn lâu năm như Dragon Riverside City giúp doanh nghiệp giữ vững niềm tin của cổ đông. Đồng thời, việc chuyển đổi mô hình hiện diện tại thị trường quốc tế của FPT là minh chứng cho thấy truyền thông đối ngoại cần gắn liền với hành động chiến lược thực tế để củng cố hình ảnh thương hiệu toàn cầu.",
-          "critical_thinking": "Các bài báo tập trung ca ngợi tiềm năng mở rộng và kế hoạch huy động vốn lớn, nhưng liệu các mốc thời gian hoàn thành dự án sau 9 năm đình trễ có thực sự khả thi trong bối cảnh thị trường bất động sản còn nhiều biến động? Ngoài ra, việc FPT chuyển dịch sang mô hình hiện diện trực tiếp tại Nam Âu sẽ đối mặt với áp lực chi phí vận hành lớn ra sao để cân đối với kỳ vọng doanh thu ngắn hạn?",
-          "sources": [
-            {
-              "name": "CafeF - Doanh nghiệp",
-              "url": "https://cafef.vn/doanh-nghiep-cua-ty-phu-nguyen-thi-phuong-thao-sap-huy-dong-1650-ty-dong-cho-du-an-tai-khu-dat-vang-tphcm-khoi-cong-tu-9-nam-truoc-188261218225548341.chn"
-            },
-            {
-              "name": "GenK - Công nghệ & Truyền thông số",
-              "url": "https://genk.vn/fpt-chon-barcelona-de-mo-canh-cua-moi-o-nam-au-165261218212545374.chn"
-            }
-          ]
-        },
-        {
-          "id": "tin-4",
-          "category": "Văn hóa/Giải trí",
-          "title": "Cú sốc pháp lý web-drama giang hồ và bài toán giới hạn sáng tạo trên không gian mạng",
-          "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/18/179756656529414636724076385125-8927-1220-1797568089.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=yyR70HBhC51qjCuSjNiXSA",
-          "deep_dive": "Bối cảnh ngành giải trí mạng Việt Nam đang chứng kiến một cuộc chấn động lớn khi cơ quan công an tiến hành bắt giữ hàng loạt diễn viên nổi tiếng như Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền cùng nhiều cá nhân liên quan đến sản phẩm phim ca nhạc \"Bạn và Bè\". Tác phẩm dài hơn 66 phút này được đăng tải trên kênh YouTube \"77 BÌNH ĐỊNH\", chứa tới 24 phân đoạn bạo lực trần trụi với hung khí, phóng hỏa và hành vi coi thường pháp luật. Cơ quan chức năng khẳng định việc xây dựng các tượng đài giang hồ mạng, dùng bạo lực giải quyết mâu thuẫn có nguy cơ cổ xúy lối sống lệch chuẩn, tác động tiêu cực trực tiếp đến nhận thức của giới trẻ trong đợt cao điểm trấn áp tội phạm.\n\nDiễn biến này ngay lập tức tạo ra hiệu ứng dây chuyền trên toàn bộ thị trường nội dung số khi hàng loạt sản phẩm web-drama đình đám một thời của các nghệ sĩ tên tuổi như Ưng Hoàng Phúc, Việt Hương, Nam Thư bỗng dưng biến mất khỏi không gian công khai. Dưới góc độ pháp lý, luật sư phân tích hiện tượng này xuất phát từ việc chủ kênh chủ động gỡ bỏ để né tránh rủi ro, nền tảng YouTube siết chặt Nguyên tắc cộng đồng, hoặc tuân thủ yêu cầu gỡ bỏ theo Luật Điện ảnh năm 2022. Tuy nhiên, sự biến mất đồng loạt này không đồng nghĩa với việc tất cả các nghệ sĩ đều vi phạm pháp luật mà phản ánh rõ sự thoái trào của một công thức làm nội dung dựa trên sự giật gân, tò mò và tâng bốc giới ngầm.\n\nNút thắt cốt lõi của vấn đề nằm ở lằn ranh mỏng manh giữa tự do sáng tạo nghệ thuật và trách nhiệm xã hội của nhà sản xuất nội dung số. Khi các công thức câu view rẻ tiền dựa trên bạo lực bị siết chặt bởi khung pháp lý ngày càng nghiêm ngặt, ngành công nghiệp sản xuất phim chiếu mạng buộc phải tái cấu trúc toàn diện. Đối với sinh viên ngành Truyền thông đa phương tiện như Hinna, đây là bài học thực tiễn đắt giá về đạo đức nghề nghiệp, quản trị khủng hoảng truyền thông và năng lực định hướng giá trị văn hóa thay vì chạy theo lợi nhuận ngắn hạn bằng mọi giá.",
-          "core_message": "Bài viết nhằm cảnh tỉnh giới làm sáng tạo nội dung về giới hạn pháp lý và đạo đức xã hội khi khai thác các đề tài bạo lực trên không gian mạng. Thông điệp cốt lõi là sự thoái trào tất yếu của dòng phim giang hồ lệch chuẩn, đồng thời khẳng định kỷ nguyên câu view bằng chiêu trò giật gân đã chấm dứt dưới sự quản lý chặt chẽ của pháp luật và tiêu chuẩn cộng đồng.",
-          "key_quotes": [
-            {
-              "quote": "Việc nhiều bộ phim cùng biến mất trong một thời điểm chưa đủ căn cứ để khẳng định có sự can thiệp của cơ quan chức năng, cũng không đồng nghĩa với việc các nghệ sĩ đã vi phạm pháp luật.",
-              "speaker": "Thạc sĩ, luật sư Hoàng Hà"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền và các nhà sản xuất phim chiếu mạng",
-            "what": "Bị bắt giữ và gỡ bỏ hàng loạt phim ca nhạc, web-drama có nội dung cổ xúy bạo lực",
-            "when": "Tháng 12 năm 2026",
-            "where": "Thành phố Hồ Chí Minh và trên không gian mạng YouTube",
-            "why": "Vi phạm quy định pháp luật về đưa hoặc sử dụng trái phép thông tin mạng, cổ xúy bạo lực và lệch chuẩn xã hội",
-            "how": "Cơ quan công an tiến hành bắt tạm giam các nghi phạm trong đợt cao điểm trấn áp tội phạm, kết hợp việc chủ kênh tự rà soát và nền tảng gỡ bỏ nội dung"
-          },
-          "pr_lens": "Trong quản trị danh tiếng, các nghệ sĩ và nhà sản xuất đã thất bại trong việc đánh giá rủi ro chiến lược khi dung dưỡng nội dung bạo lực. Khi khủng hoảng pháp lý nổ ra, phản ứng tự vệ bằng cách ẩn hoặc xóa video chỉ là giải pháp tình thế, không thể cứu vãn uy tín thương hiệu cá nhân đã bị tổn hại nghiêm trọng do thiếu tầm nhìn xã hội.",
-          "critical_thinking": "Các nguồn tin báo chí liệu có đang vô tình đánh đồng giữa hành vi phạm pháp hình sự rõ ràng của một nhóm cá nhân với việc tự nguyện rà soát nội dung mang tính phòng ngừa rủi ro của các nghệ sĩ khác? Liệu việc triệt tiêu hoàn toàn các tác phẩm khai thác đề tài tội phạm có làm triệt tiêu không gian sáng tạo của những nhà làm phim chân chính muốn phản ánh hiện thực xã hội?",
-          "sources": [
-            {
-              "name": "VnExpress - Tin nổi bật",
-              "url": "https://vnexpress.net/hua-minh-dat-quach-ngoc-tuyen-hieu-hien-cung-nhieu-dien-vien-bi-bat-5155410.html"
-            },
-            {
-              "name": "Dân Trí - Sự kiện",
-              "url": "https://dantri.com.vn/giai-tri/thay-gi-tu-phim-giang-ho-cua-ung-hoang-phuc-viet-huong-dong-loat-bien-mat-20261218010743896.htm"
-            }
-          ]
-        },
-        {
-          "id": "tin-5",
-          "category": "Phá bong bóng",
-          "title": "Cải cách bộ máy công chức và nới trần tín dụng tiêu dùng: Cú hích tái định hình hệ thống",
-          "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/18/dsc-1797567236-6516-1797567242.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=POII77Z0QGFz2yfBrx3B6Q",
-          "deep_dive": "Bộ Nội vụ vừa đề xuất áp dụng thống nhất danh mục 797 vị trí việc làm công chức từ Trung ương đến cấp xã bắt đầu từ ngày 1/1/2027, trong đó nhóm chuyên môn, nghiệp vụ chiếm gần 69% tổng số vị trí. Điểm đột phá lớn trong dự thảo này là việc xóa bỏ tỷ lệ cứng nhắc theo ngạch và chức vụ, thay vào đó đánh giá nhân sự dựa trên khối lượng công việc, mức độ phức tạp và định mức giờ làm việc nhằm tối ưu hóa năng suất bộ máy hành chính nhà nước.\n\nSong song với cuộc đại phẫu khu vực công, Ngân hàng Nhà nước cũng đưa ra đề xuất mang tính bước ngoặt khi nâng trần cho vay tiêu dùng tại các công ty tài chính từ 100 triệu đồng lên 400 triệu đồng sau một thập kỷ giữ nguyên. Động thái này nhằm gỡ bỏ điểm nghẽn pháp lý, tạo sự bình đẳng cạnh tranh với ngân hàng thương mại và đáp ứng nhu cầu vay vốn chính đáng ngày càng đa dạng của người dân trong bối cảnh giá cả và thu nhập đã biến động mạnh.\n\nViệc mở rộng phạm vi cho vay và cho phép các tổ chức tín dụng phi ngân hàng đặt điểm giới thiệu dịch vụ tại các trường đại học, bệnh viện hay khu công nghiệp được kỳ vọng sẽ là giải pháp căn cơ để đẩy lùi tín dụng đen. Cả hai chính sách công chức và tài chính này đều hướng đến một mục tiêu chung là phá vỡ các rào cản cũ, minh bạch hóa hệ thống và tạo nền tảng vững chắc cho sự phát triển kinh tế xã hội trong giai đoạn mới.",
-          "core_message": "Bài viết nhằm phân tích bức tranh cải cách thể chế và chính sách tài chính tiêu dùng đang bước vào giai đoạn chuyển mình mạnh mẽ. Thông điệp cốt lõi là sự cần thiết phải xóa bỏ các định mức lỗi thời, thay thế tư duy quản lý cứng nhắc bằng hệ thống đo lường thực chất dựa trên năng lực và nhu cầu thị trường, từ đó bịt kín các khoảng trống để bảo vệ người dân trước rủi ro hệ thống.",
-          "key_quotes": [
-            {
-              "quote": "Việc nâng trần còn đảm bảo bình đẳng trong kinh doanh giữa các bên và ngăn chặn rủi ro từ tín dụng đen.",
-              "speaker": "Ngân hàng Nhà nước"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Bộ Nội vụ và Ngân hàng Nhà nước",
-            "what": "Đề xuất áp dụng 797 vị trí việc làm công chức và nâng trần vay tiêu dùng lên 400 triệu đồng",
-            "when": "Giai đoạn từ năm 2027 và các dự thảo hiện hành",
-            "where": "Phạm vi toàn quốc",
-            "why": "Khắc phục những bất cập, chồng chéo trong quản lý nhân sự và đáp ứng nhu cầu thực tế của người dân, hạn chế tín dụng đen",
-            "how": "Thông qua dự thảo nghị quyết và sửa đổi quy định pháp lý về vị trí việc làm và cho vay tiêu dùng"
-          },
-          "pr_lens": "Trong chiến lược truyền thông chính sách, việc đồng loạt công bố các thay đổi lớn về công chức và tín dụng đòi hỏi cơ quan quản lý phải làm rõ lợi ích thiết thực cho người dân để tránh phản ứng ngược. Công tác quản trị danh tiếng cần tập trung nhấn mạnh tính minh bạch, công bằng và khả năng bảo vệ người tiêu dùng yếu thế trước các cạm bẫy tài chính phi chính thức. Đồng thời, việc truyền thông cần giải tỏa kịp thời những lo ngại về nguy cơ nợ xấu khi nới lỏng hạn mức tín dụng.",
-          "critical_thinking": "Dù việc nâng trần vay tiêu dùng lên 400 triệu đồng giúp người dân tiếp cận vốn dễ dàng hơn, liệu hệ thống giám sát có đủ mạnh để ngăn chặn tình trạng người vay mất khả năng trả nợ do lãi suất cao tại các công ty tài chính? Bên cạnh đó, việc xóa bỏ tỷ lệ ngạch công chức có thực sự triệt tiêu được tư duy thâm niên hay lại sinh ra những áp lực định lượng máy móc mới trong đánh giá năng lực?",
-          "sources": [
-            {
-              "name": "VnExpress - Đề xuất 797 vị trí việc làm công chức từ 1/1/2027",
-              "url": "https://vnexpress.net/de-xuat-797-vi-tri-viec-lam-cong-chuc-tu-1-1-2027-5157402.html"
-            },
-            {
-              "name": "VnExpress - Người dân có thể được vay tối đa 400 triệu từ công ty tài chính",
-              "url": "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html"
             }
           ]
         }
