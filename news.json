@@ -1,176 +1,383 @@
 {
-  "updated_at": "07:25 - 30/12/2026",
+  "updated_at": "07:25 - 31/12/2026",
   "greeting_title": "Dear Meo Meo,",
-  "daily_quote": "Chúc Meo Meo một buổi sáng tràn đầy năng lượng để nhìn thấu mọi khủng hoảng truyền thông với một cái đầu lạnh và tư duy phản biện sắc bén. Hãy biến mọi thử thách thành điểm chạm thương hiệu rực rỡ nhất trong ngày hôm nay nhé!",
+  "daily_quote": "Chào Meo Meo, chúc bạn một buổi sáng tỉnh thức để nhìn thấu mọi biến động của truyền thông và công nghệ. Hãy luôn giữ tư duy phản biện sắc bén để biến thử thách thành bệ phóng cho những giá trị bền vững.",
   "news": [
     {
       "id": "tin-1",
       "category": "Truyền thông",
-      "title": "Giải mã khủng hoảng truyền thông từ chiến dịch thương hiệu đến bài học xử lý tại cơ sở",
+      "title": "Kịp thời xử lý khủng hoảng truyền thông: Bài học từ NVIDIA và các doanh nghiệp tỷ USD",
       "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
-      "deep_dive": "Trong bức tranh truyền thông hiện đại tại Việt Nam, khủng hoảng thương hiệu luôn rình rập từ những chiến dịch tưởng chừng vô hại cho đến các biến động phát sinh ngay tại cơ sở. Trường hợp chiến dịch của nhãn hàng lớn với câu khẩu hiệu gây tranh cãi \"Món mlem mẹ làm – Sạch lành bé liếm!\" hay các sự cố tại doanh nghiệp tỷ USD đã minh chứng rõ nét cho sự mong manh của danh tiếng doanh nghiệp. Khi ngôn từ sử dụng thiếu chuẩn mực văn hóa hoặc phản ứng chậm trễ ở tuyến đầu, ngọn lửa khủng hoảng sẽ bùng bốc lan rộng trên không gian số chỉ trong vài giờ.\n\nDiễn biến của các cuộc khủng hoảng này cho thấy sự đứt gãy nghiêm trọng trong khâu kiểm duyệt thông điệp và quản trị rủi ro từ sớm. Cộng đồng mạng và giới chuyên môn liên tục mổ xẻ những từ ngữ nhạy cảm, đặt dấu hỏi lớn về tư duy sáng tạo của đội ngũ thực thi khi áp dụng xu hướng ngôn ngữ mạng vào chiến dịch thương hiệu lớn. Đồng thời, việc thiếu vắng các phương án dự phòng xử lý khủng hoảng ngay từ cấp cơ sở khiến doanh nghiệp rơi vào thế bị động khi dư luận bùng nổ.\n\nNút thắt cốt lõi nằm ở khoảng cách thế hệ trong cách tiếp nhận thông tin và sự thiếu nhạy bén trước các lằn ranh đạo đức truyền thông. Đối với sinh viên ngành Truyền thông đa phương tiện như Hinna, đây là những bài học xương máu về việc cân bằng giữa tính sáng tạo viral và sự chuẩn mực của văn hóa đại chúng. Quản trị danh tiếng thời số không cho phép bất kỳ sự lơ đễnh nào dù là nhỏ nhất trong từng câu chữ phát ngôn ra công chúng.",
-      "core_message": "Bài viết nhằm mục đích cảnh tỉnh giới làm truyền thông về tầm quan trọng của việc kiểm duyệt nội dung và khả năng phản ứng linh hoạt trước khủng hoảng. Thông điệp cốt lõi là sự sáng tạo trong chiến dịch thương hiệu luôn phải đi kèm với trách nhiệm xã hội và sự thấu cảm văn hóa để tránh những vấp ngã đáng tiếc.",
+      "deep_dive": "Trong bối cảnh hệ sinh thái thông tin lan truyền với tốc độ chóng mặt, khủng hoảng truyền thông có thể ập đến với bất kỳ doanh nghiệp nào, từ các tập đoàn tỷ USD cho đến các tổ chức quy mô vừa. Các sự kiện gần đây như cách CEO Jensen Huang chèo lái NVIDIA vượt qua 11 ngày sóng gió hay bài học về việc xử lý khủng hoảng ngay từ cơ sở đã cho thấy tầm quan trọng sống còn của tốc độ và sự chủ động trong quản trị danh tiếng.\n\nNút thắt của mọi cuộc khủng hoảng nằm ở khoảng trống thông tin giữa doanh nghiệp và công chúng. Khi dòng chảy tin tức tiêu cực xuất hiện mà thiếu đi sự định hướng chính thống từ phía thương hiệu, các tin đồn và góc nhìn phiến diện sẽ nhanh chóng chiếm lĩnh không gian mạng. Trường hợp của các doanh nghiệp lớn chứng minh rằng việc ém nhẹm thông tin hay phản ứng chậm trễ chỉ làm trầm trọng thêm sự bất tín từ cổ đông, khách hàng và giới truyền thông.\n\nGiải pháp cốt lõi không nằm ở việc bao che hay phủ nhận, mà là thiết lập một quy trình phản ứng nhanh ngay tại cơ sở. Sự minh bạch, dũng cảm đối diện với vấn đề kết hợp cùng các thông điệp nhất quán chính là chìa khóa giúp doanh nghiệp lấy lại quyền kiểm soát tình thế, biến thách thức thành cơ hội chứng minh năng lực quản trị rủi ro chuyên nghiệp.",
+      "core_message": "Bài viết nhằm phân tích bản chất của khủng hoảng truyền thông trong kỷ nguyên số và đúc rút cẩm nang xử lý thực chiến dành cho giới chuyên môn. Thông điệp cốt lõi là doanh nghiệp không thể ngăn chặn hoàn toàn khủng hoảng xảy ra, nhưng hoàn toàn có thể làm chủ tình hình thông qua tốc độ phản ứng kịp thời tại cơ sở và sự minh bạch tuyệt đối trong thông tin.",
       "key_quotes": [
         {
-          "quote": "Kịp thời xử lý khủng hoảng truyền thông ngay từ cơ sở chính là chiếc khiên bảo vệ uy tín thương hiệu trước khi vết thương lan rộng.",
+          "quote": "Kịp thời xử lý khủng hoảng truyền thông ngay từ cơ sở là chìa khóa vàng để bảo vệ giá trị thương hiệu.",
           "speaker": "Báo Thanh Niên"
         }
       ],
       "summary_5w1h": {
-        "who": "Các doanh nghiệp lớn, nhãn hàng tiêu dùng và cơ quan báo chí",
-        "what": "Vấn đề khủng hoảng truyền thông từ chiến dịch thương hiệu và cách xử lý tại cơ sở",
-        "when": "Thời điểm hiện tại",
-        "where": "Việt Nam",
-        "why": "Sử dụng thông điệp nhạy cảm và thiếu kỹ năng ứng phó khủng hoảng từ sớm",
-        "how": "Thông qua các chiến dịch quảng cáo gây tranh cãi và sự lan truyền nhanh chóng trên mạng xã hội"
+        "who": "Các doanh nghiệp lớn, tập đoàn tỷ USD như NVIDIA và Jensen Huang",
+        "what": "Đối mặt và xử lý các sự cố, khủng hoảng truyền thông bất ngờ",
+        "when": "Thời điểm hiện tại và chuỗi ngày sóng gió điển hình gần đây",
+        "where": "Môi trường truyền thông toàn cầu và tại Việt Nam",
+        "why": "Thiếu kiểm soát thông tin ban đầu dẫn đến nguy cơ sụt giảm niềm tin công chúng và tổn hại danh tiếng",
+        "how": "Xử lý ngay từ cơ sở, phản ứng nhanh chóng, minh bạch và định hướng dư luận hiệu quả"
       },
-      "pr_lens": "Ngành PR đòi hỏi sự nhạy cảm tuyệt đối với văn hóa và tâm lý công chúng. Bài học chiến lược rút ra là phải xây dựng hệ thống lắng nghe xã hội để nhận diện rủi ro từ trứng nước, đồng thời thiết lập sẵn các kịch bản ứng phó khẩn cấp cho từng cấp độ khủng hoảng.",
-      "critical_thinking": "Các nguồn tin thường tập trung chỉ trích nội dung chiến dịch hoặc ca ngợi việc xử lý tại cơ sở nhưng ít đi sâu vào trách nhiệm của các bên kiểm duyệt trung gian. Liệu việc lạm dụng xu hướng mạng xã hội có đang làm xói mòn các giá trị thương hiệu dài hạn, và doanh nghiệp phải làm gì để không hy sinh danh tiếng cốt lõi chỉ vì một phút muốn bắt trend?",
+      "pr_lens": "Dưới lăng kính PR, khủng hoảng không bao giờ là điểm tận cùng nếu doanh nghiệp xem quản trị rủi ro là một phần của chiến lược xây dựng thương hiệu dài hạn. Việc chủ động nắm bắt thông tin từ gốc rễ và đối thoại sòng phẳng với báo chí giúp định hình lại dòng sự kiện theo chiều hướng tích cực.",
+      "critical_thinking": "Các bài báo thường ca ngợi thành công của các tập đoàn lớn sau khủng hoảng, nhưng liệu quy mô tài chính khổng lồ có đang làm lu mờ những sai sót cốt lõi trong khâu quản trị ban đầu? Làm thế nào để các doanh nghiệp vừa và nhỏ áp dụng mô hình xử lý '11 ngày sóng gió' khi không có tiềm lực tài chính và đội ngũ pháp lý hùng hậu tương tự?",
       "sources": [
         {
           "name": "Thanh Niên",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEhpOC1HUDlLZDA4TjdMX2FfT19yUmgxaEptanprejBjdEltdHVlSGV0TzRDN3R2TGZhdGZ6cjh6dTNUR0V0TXBvY0JSUkZNLW51X0hWaEUxSi0tMVQyYWxwV05pc1FIblZhOVRhcHF4VjZxVGxuWURSTWtVVWJQM29ySXhvZVVMQ2FKVTdvRmhTdkkyekM1M1BlTHlNdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEhpOC1HUDlLZDA4TjdMX2FfT19yUmgxaEptanprejBjdEltdHVlSGV0TzRDN3R2TGZhdGZ6cjh6dTNUR0V0TXBvY0JSUkZNLW51X0hWaEUxSi0tMVQyYWxwV05pc1FIblZhOVRhcHF4VjZxVGxuWURSTWtVVWJQM29ySXhvZVVMQ2FKVTdvRmhTdkkyekM1M1BlTHlNdw?oc=5"
         },
         {
-          "name": "Brands Vietnam",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjcxcU9yQk0yekVUbTRUcTc4YjNIV3JpZE5vMDI3bk1nc3NIQk9UVnJOVE1sWTY2WDF1WWxTOFNZZ3hFWVRGVU94elFoRkwwdm5tbVp1alVIT280dUtkekxiblZYaWZJUDdMVUlHeVUwMm51RDFTZ09BdC1IamJEVlBmVGR0NkdRYWNlQVFQUXJTWmVrU3RtVGc0UnRpM05vRGFxLUNFM3EyLUI4R2hPb1pWOWxKS0xkNDhqSUpEaVllZjBFX19oREFpTlB6QQ?oc=5"
+          "name": "Báo Nhân Dân điện tử",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEZHbGVMTmROZFRzeGp5ZFQ4WC1PcXJLZlZEOHl2NG1CUHhpVDB5QUVsUDlrSkxzbzA0UVpmMWVuMkpWRkNkMjBIV2tyLWY2M3BrMkY3ZUl1WUJ3LWFNazdhY3lqUjJ6RWRwTnRyQ3c1Y0VqaWZlQzc0ZklyVll2MWlGRGdyY05URHZiYjFxQVhhb29CR1JWZE9OQ05MMGQ3RC12NjQxbndpZm1PLXhaUjlwVmQ0aVM2LWpDbjNWX05FT3BVbGFpNWJWWXNHcVpIZ0pNNw?oc=5"
         },
         {
           "name": "Tạp chí Thủy sản Việt Nam",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNfcU5DMFQtNjZ5TTByQTY1Tjg4UmZKM1gxRjVKa0JZMTZzZDFCU2xBVy1oTkpGMjNOQmVoQVhaNWxWbVRLZ2hpWm1EZFNpR0FkT3ZnY0ZBdFlGOURkdXF4WDF0SERqSnY2WWlRTHRxMFBxVW0zU1lsQTJCc1NlSTloVTR3YWNsTFNTYVhoR1BEaU10QmhELUoxZ3pYUmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNfcU5DMFQtNjZ5TTByQTY1Tjg4UmZKM1gxRjVKa0JZMTZzZDFCU2xBVy1oTkpGMjNOQmVoQVhaNWxWbVRLZ2hpWm1EZFNpR0FkT3ZnY0ZBdFlGOURkdXF4WDF0SERqSnY2WWlRTHRxMFBxVW0zU1lsQTJCc1NlSTloVTR3YWNsTFNTYVhoR1BEaU10QmhELUoxZ3pYUmc?oc=5"
         }
       ]
     },
     {
       "id": "tin-2",
       "category": "Công nghệ & AI",
-      "title": "Làn sóng tỷ phú AI trẻ tuổi và cuộc khủng hoảng truyền thông từ những phát ngôn ngạo mạn",
-      "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/28/7428b9d2301caa91c7ccb1bcac2b10-7081-8744-1798464678.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=sIgV-sWx_FGphHkaxg7UDg",
-      "deep_dive": "Bối cảnh ngành công nghệ đang chứng kiến sự trỗi dậy mạnh mẽ của thế hệ tỷ phú AI tự thân dưới 30 tuổi, điển hình là bộ ba sáng lập Mercor gồm Surya Midha, Brendan Foody và Adarsh Hiremath với mức định giá startup lên tới 20 tỷ USD. Bên cạnh đó, thương vụ SpaceX thâu tóm Anysphere với giá 60 tỷ USD cũng khẳng định sức hút tài chính khổng lồ của AI trong kỷ nguyên mới. Những gương mặt này không chỉ sở hữu khối tài sản hàng tỷ USD mà còn định hình lại cách thức vận hành của các mô hình học máy toàn cầu.\n\nTuy nhiên, sự bành trướng về tài chính và công nghệ này song hành với những rủi ro nghiêm trọng về định kiến xã hội và danh tiếng cá nhân. Điển hình là vụ việc Alexandr Wang, Giám đốc AI của Meta, vướng vào khủng hoảng truyền thông khi bị rò rỉ phát ngôn gọi con người là 'ngu ngốc' và dự đoán một xã hội hậu AI nơi con người không cần làm việc. Dù ông nhanh chóng lên tiếng phủ nhận và cho rằng câu nói đã bị bóp méo khỏi ngữ cảnh, sự việc này đã làm dấy lên làn sóng phẫn nộ trong cộng đồng.\n\nNút thắt của vấn đề nằm ở khoảng cách ngày càng lớn giữa tham vọng công nghệ của giới tinh hoa Silicon Valley và niềm tin của công chúng rộng lớn. Trong khi các tỷ phú trẻ tuổi miệt mài làm việc không ngày nghỉ và đạt những đỉnh cao thương mại chóng mặt, những phát ngôn thiếu kiềm chế lại vô tình phơi bày sự ngạo mạn của giới chủ công nghệ. Điều này đặt ra thách thức lớn cho chiến lược quản trị danh tiếng của các tập đoàn tỷ đô khi họ bước chân vào giai đoạn nhạy cảm của tiến trình tự động hóa toàn cầu.",
-      "core_message": "Bài viết phân tích sự đối lập gay gắt giữa thành công tài chính chói lọi của thế hệ tỷ phú AI trẻ tuổi và những lỗ hổng trong văn hóa phát ngôn, quản trị danh tiếng. Thông điệp cốt lõi là giới lãnh đạo công nghệ không chỉ cần năng lực chuyên môn và tốc độ tăng trưởng, mà còn phải chịu trách nhiệm đạo đức xã hội trước sức ảnh hưởng khổng lồ của trí tuệ nhân tạo.",
+      "title": "Cú sốc AI năm 2026: Khi các tượng đài công nghệ sụp đổ và quyền lực phần cứng lung lay",
+      "image_url": "https://genk.mediacdn.vn/thumb_w/1200/139269124445442048/2026/12/30/avatar1798617581594-17986175917351591385110.png",
+      "deep_dive": "Thị trường công nghệ toàn cầu đang chứng kiến một cuộc đại thanh lọc mang tính lịch sử dưới sức ép hủy diệt của trí tuệ nhân tạo. Vào cuối năm 2026, hàng loạt tên tuổi từng nắm giữ thế độc tôn trong lĩnh vực phần mềm đồ họa, kho ảnh và giáo dục trực tuyến như Adobe, Getty Images hay Chegg đã bị thổi bay từ 55% đến hơn 99% giá trị vốn hóa. Sự bùng nổ của các công cụ AI tạo sinh tự động không chỉ làm thay đổi hành vi người dùng mà còn trực tiếp xóa sổ các mô hình kinh doanh truyền thống lâu đời, khiến tổng vốn hóa của các tượng đài này bốc hơi hàng trăm tỷ USD.\n\nSong song với sự sụp đổ của khối phần mềm ứng dụng, cục diện phần cứng cũng rơi vào tâm bão xáo trộn khi quyền lực của Nvidia bắt đầu suy yếu. Dưới sức ép từ các bê bối nội bộ và sự cạnh tranh gay gắt từ những khách hàng lớn như Google hay Meta, thế độc quyền về chip AI đang dần rạn nứt. Các doanh nghiệp lớn hiện nay đã sẵn sàng tìm kiếm giải pháp thay thế, tự phát triển chip riêng và giảm dần sự phụ thuộc vào hệ sinh thái phần mềm độc quyền CUDA, tạo ra một cuộc đua song mã đầy biến động trong ngành công nghiệp bán dẫn.\n\nKhông dừng lại ở áp lực tài chính và cạnh tranh thị phần, các ông lớn công nghệ còn phải đối mặt với những rủi ro an ninh mạng chưa từng có tiền lệ. Vụ việc mã nguồn của hai mô hình AI tiên tiến là Gemini 4 Hydrogen và Carbon bị hacker đánh cắp, dẫn đến cuộc điều tra khẩn cấp từ FBI, đã gióng lên hồi chuông cảnh báo về lỗ hổng bảo mật nghiêm trọng trong kỷ nguyên số. Những diễn biến này phác họa một bức tranh toàn cảnh đầy thách thức, nơi ngay cả những đế chế hùng mạnh nhất cũng có thể sụp đổ nếu chậm chạp thích ứng với tốc độ phát triển chóng mặt của AI.",
+      "core_message": "Bài viết nhằm phân tích toàn diện tác động đa chiều của trí tuệ nhân tạo đến hệ sinh thái công nghệ toàn cầu, từ việc triệt tiêu các mô hình kinh doanh cũ đến việc đảo lộn chuỗi cung ứng phần cứng và đe dọa an ninh mạng. Thông điệp cốt lõi là AI không chỉ mang lại cơ hội bứt phá mà còn là cỗ máy thanh lọc tàn khốc, đòi hỏi các doanh nghiệp công nghệ phải liên tục đổi mới, tự chủ hạ tầng và siết chặt quản trị rủi ro nếu không muốn bị bỏ lại phía sau.",
       "key_quotes": [
         {
-          "quote": "Tôi làm việc mỗi ngày trong ba năm qua.",
-          "speaker": "Brendan Foody - Đồng sáng lập kiêm đồng CEO Mercor"
+          "quote": "Sự bùng nổ của hàng loạt công cụ AI tự động đã tạo nên một cơn sóng thần, cuốn phăng hàng loạt tên tuổi công nghệ đình đám đang đi theo mô hình kinh doanh truyền thống.",
+          "speaker": "GenK - Công nghệ & Truyền thông số"
         }
       ],
       "summary_5w1h": {
-        "who": "Các tỷ phú AI trẻ tuổi (Mercor, Anysphere) và Giám đốc AI của Meta (Alexandr Wang)",
-        "what": "Sự bứt phá tài chính kỷ lục của các startup AI và khủng hoảng truyền thông từ phát ngôn gây tranh cãi về tương lai con người",
-        "when": "Giai đoạn 2023 - 2026",
-        "where": "Mỹ và thị trường công nghệ toàn cầu",
-        "why": "Sự bùng nổ định giá của công nghệ AI tạo sinh kết hợp với thái độ chủ quan, ngạo mạn của giới tinh hoa công nghệ",
-        "how": "Thông qua các vòng gọi vốn tỷ đô, thương vụ M&A khổng lồ và các sự kiện công nghệ bị rò rỉ thông tin"
+        "who": "Các hãng công nghệ lớn (Adobe, Nvidia, Google, Meta, Chegg)",
+        "what": "Sụt giảm vốn hóa nghiêm trọng, suy yếu quyền lực độc quyền phần cứng, và lộ lọt mã nguồn AI",
+        "when": "Cuối năm 2026",
+        "where": "Thị trường toàn cầu (Mỹ, Trung Quốc)",
+        "why": "Sự càn quét của các công cụ AI tự động thay thế mô hình cũ và áp lực cạnh tranh gia tăng",
+        "how": "Thông qua làn sóng sụt giảm giá trị cổ phiếu, chiến lược tự phát triển chip thay thế và các cuộc tấn công mạng quy mô lớn"
       },
-      "pr_lens": "Dưới lăng kính PR, sự cố của Alexandr Wang là bài học đắt giá về việc quản trị khủng hoảng trong môi trường truyền thông số, nơi mọi lời nói riêng tư tại sự kiện kín đều có thể trở thành tâm điểm phẫn nộ công chúng. Các thương hiệu công nghệ không thể chỉ dựa vào con số tài chính hay định giá thị trường để che đậy sự thiếu hụt trong trách nhiệm xã hội và sự thấu cảm với người lao động. Xây dựng thương hiệu cá nhân cho các nhà sáng lập trẻ đòi hỏi sự trưởng thành trong phát ngôn song hành cùng tốc độ phát triển của doanh nghiệp.",
-      "critical_thinking": "Các nguồn tin phản ánh một nghịch lý: giới trẻ dưới 30 tuổi đang nắm giữ quyền lực định hình tương lai nhân loại nhờ AI, nhưng đồng thời lại thiếu kinh nghiệm sống để kiểm soát tác động xã hội từ quyền lực đó. Liệu việc theo đuổi tăng trưởng thần tốc bằng mọi giá có đang làm mất đi tính nhân văn vốn là nền tảng của truyền thông đa phương tiện? Và khi các CEO công nghệ coi thường trí tuệ con người, ai sẽ là người bảo vệ quyền lợi lao động trước làn sóng thay thế của tự động hóa?",
+      "pr_lens": "Trong bối cảnh khủng hoảng niềm tin và biến động thị trường do AI gây ra, các doanh nghiệp công nghệ cần xây dựng chiến lược quản trị danh tiếng chủ động thay vì chỉ dựa vào thế độc quyền truyền thống. Khi xảy ra sự cố bảo mật hay xáo trộn ban lãnh đạo, tốc độ minh bạch thông tin và cam kết bảo vệ khách hàng là chìa khóa then chốt để giữ chân đối tác chiến lược. Đối với sinh viên ngành Truyền thông, đây là bài học thực tiễn về việc định hình thông điệp khủng hoảng và duy trì giá trị thương hiệu trước những đổi thay mang tính cấu trúc của thị trường.",
+      "critical_thinking": "Liệu sự suy yếu của Nvidia và các tượng đài phần mềm có thực sự là dấu chấm hết cho kỷ nguyên thống trị của họ, hay chỉ là bước đệm cho một chu kỳ tái cấu trúc độc quyền mới dưới bàn tay của các ông lớn dữ liệu như Google và Meta? Góc khuất nào trong khâu bảo mật nội bộ đã tạo cơ hội cho các cuộc tấn công tinh vi nhắm vào mã nguồn AI tối mật thay vì chỉ dừng lại ở các lỗ hổng phần mềm thông thường?",
       "sources": [
         {
-          "name": "VnExpress - Số hóa & AI",
-          "url": "https://vnexpress.net/10-ty-phu-ai-tu-than-tre-nhat-the-gioi-5161205.html"
+          "name": "GenK - Công nghệ & Truyền thông số",
+          "url": "https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn"
+        },
+        {
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html"
         },
         {
           "name": "The Verge - Tech & Culture",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
         }
       ]
     },
     {
       "id": "tin-3",
       "category": "Thương hiệu",
-      "title": "Kỷ nguyên Spatial Signage 3D và AI TV: Khi Samsung biến không gian công cộng thành điểm chạm thương hiệu đỉnh cao",
-      "image_url": "https://genk.mediacdn.vn/thumb_w/1200/139269124445442048/2026/12/29/photo1798536817732-1798536818622324789748-17985501923181894918530.jpg",
-      "deep_dive": "Trong bối cảnh ngành truyền thông đa phương tiện không ngừng dịch chuyển sang trải nghiệm nhập vai, Samsung đã tạo ra một bước đột phá lớn khi triển khai hệ thống màn hình Spatial Signage 3D không cần kính tại nhà ga T3 sân bay Tân Sơn Nhất. Giải pháp hiển thị này nhanh chóng thu hút sự chú ý của hàng vạn hành khách trong mùa cao điểm lễ hội nhờ khả năng tạo hiệu ứng chiều sâu, khiến các nhân vật và sản phẩm như đang bước ra khỏi khung hình mà không đòi hỏi thiết bị hỗ trợ phức tạp.\n\nKhông dừng lại ở không gian công cộng, chiến lược phủ sóng thương hiệu dịp Tết còn được hãng mở rộng vào không gian sống của các hộ gia đình thông qua dòng sản phẩm Samsung AI TV tích hợp trợ lý ảo tiếng Việt. Sự kết hợp giữa công nghệ hiển thị đỉnh cao như Micro RGB R95H và hệ thống âm thanh vòm Dolby Atmos không chỉ tối ưu hóa trải nghiệm giải trí tại gia mà còn biến phòng khách thành một sân khấu thu nhỏ, đáp ứng trọn vẹn nhu cầu thưởng thức nghệ thuật và thể thao ngày đầu năm.\n\nSự hiện diện đồng bộ từ hạ tầng giao thông trọng điểm cho đến không gian nội thất gia đình cho thấy tham vọng thống lĩnh thị trường của Samsung thông qua trải nghiệm người dùng thực tế. Việc tích hợp công nghệ AI và hình ảnh không gian ba chiều không chỉ giúp gia tăng giá trị nhận diện thương hiệu mà còn đặt ra tiêu chuẩn mới cho cách các tập đoàn công nghệ tiếp cận công chúng thông qua các điểm chạm giác quan mạnh mẽ.",
-      "core_message": "Mục đích của chuỗi bài viết là khẳng định vị thế tiên phong của Samsung trong việc ứng dụng công nghệ hiển thị và trí tuệ nhân tạo vào đời sống thực tế. Thông điệp cốt lõi truyền tải rằng công nghệ đỉnh cao không chỉ nằm trên các bản vẽ hay sự kiện công nghệ quốc tế mà hiện diện sống động, mang lại giá trị trải nghiệm xúc cảm thực sự cho người dùng Việt Nam từ không gian công cộng đến phòng khách gia đình.",
+      "title": "Bệ phóng triệu tỷ và bài toán định vị giá trị: Khi doanh nghiệp lớn khát vọng chinh phục niềm tin nội địa",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/30/avatar1798647014381-17986470146322025357963.jpg",
+      "deep_dive": "Thị trường kinh tế Việt Nam đang chứng kiến những bước chuyển dịch mạnh mẽ về quy mô và năng lực nội tại của các doanh nghiệp lớn. Một bên là những cột mốc lịch sử về doanh thu và lợi nhuận của các tập đoàn năng lượng quốc gia, minh chứng cho sức mạnh tài chính và khả năng thích ứng linh hoạt trước biến động chuỗi cung ứng toàn cầu. Những con số hàng triệu tỷ đồng doanh thu hay hàng trăm tỷ đồng lợi nhuận mỗi ngày phản ánh năng lực vận hành quy mô lớn, đồng thời đặt ra tiêu chuẩn mới về đóng góp ngân sách và an ninh kinh tế quốc gia.\n\nỞ một chiều không gian khác của bức tranh thương mại, các doanh nghiệp vừa và nhỏ, hợp tác xã cùng hệ thống phân phối nội địa lại đang đối mặt với những thách thức gai góc hơn trong việc chinh phục thị trường hơn 100 triệu dân. Dù chất lượng sản phẩm đã có nhiều cải thiện, hàng Việt Nam vẫn vấp phải rào cản lớn về giá cả, chi phí logistics và sự cạnh tranh gay gắt từ hàng ngoại giá rẻ trên môi trường số. Thực trạng này cho thấy sự phân hóa rõ nét giữa hai cực của nền kinh tế: một bên là sức mạnh tài chính khổng lồ của các tập đoàn độc quyền nhà nước, và bên kia là bài toán sinh kế, định vị thương hiệu đầy nhọc nhằn của các nhà sản xuất hàng tiêu dùng phổ thông.\n\nNút thắt cốt lõi không chỉ nằm ở năng lực sản xuất mà còn ở tư duy phân phối và chiến lược xây dựng niềm tin dài hạn với người tiêu dùng. Khi các nhà quản lý nhà nước nhấn mạnh vào ba yếu tố chất lượng, giá cả và trải nghiệm mua sắm, họ đang vạch ra đường hướng cho một cuộc cách mạng toàn diện từ tư duy sản xuất sang tư duy thị trường. Doanh nghiệp nội địa buộc phải vượt qua giới hạn quy mô nhỏ lẻ, minh bạch hóa nguồn gốc và tối ưu hóa chuỗi giá trị nếu muốn biến lòng yêu nước của người tiêu dùng thành thói quen mua sắm bền vững.",
+      "core_message": "Bài viết phân tích sự đối lập và bổ trợ lẫn nhau giữa hai tầng nấc của nền kinh tế Việt Nam: sức mạnh tài chính vượt trội của các tập đoàn quy mô lớn và thách thức định vị thương hiệu của hàng hóa tiêu dùng nội địa. Thông điệp cốt lõi hướng tới việc định hình lại tư duy chiến lược cho doanh nghiệp Việt, khẳng định rằng quy mô lớn cần đi kèm với trách nhiệm dẫn dắt thị trường, trong khi hàng hóa phổ thông muốn chiến thắng phải dựa trên chất lượng thực chất, giá cả phù hợp và trải nghiệm minh bạch.",
       "key_quotes": [
         {
-          "quote": "Mới đầu mình còn có chút giật mình vì cảm giác như nhân vật đang bước ra đứng trước mặt. Sau đó thì thấy rất thú vị, đứng ngắm nghía một lúc lâu.",
-          "speaker": "Anh Minh Đức - Hành khách tại sân bay Tân Sơn Nhất"
+          "quote": "Hàng Việt muốn chinh phục thị trường trong nước cần có chất lượng tốt, giá phù hợp và dễ tiếp cận.",
+          "speaker": "Ông Trần Hữu Linh - Cục trưởng Quản lý và Phát triển thị trường trong nước"
         }
       ],
       "summary_5w1h": {
-        "who": "Tập đoàn Samsung và cộng đồng hành khách, người tiêu dùng tại Việt Nam",
-        "what": "Triển khai màn hình Spatial Signage 3D tại nhà ga T3 sân bay Tân Sơn Nhất và ra mắt dòng sản phẩm Samsung AI TV dịp Tết",
-        "when": "Cuối tháng 12 năm 2026 (mùa cao điểm lễ hội và Tết)",
-        "where": "Nhà ga T3 sân bay Tân Sơn Nhất (TP.HCM) và hệ thống phân phối toàn quốc",
-        "why": "Nhằm nâng cao trải nghiệm thị giác và thính giác của người dùng, đồng thời khẳng định vị thế dẫn dắt xu hướng công nghệ hiển thị",
-        "how": "Ứng dụng giải pháp màn hình nổi 3D không cần kính ở không gian công cộng và tích hợp trợ lý AI hiểu tiếng Việt cùng công nghệ Micro RGB cho TV gia đình"
+        "who": "Các tập đoàn kinh tế lớn, doanh nghiệp sản xuất, hệ thống phân phối và các cơ quan quản lý nhà nước",
+        "what": "Báo cáo kết quả kinh doanh kỷ lục của tập đoàn năng lượng lớn và chiến lược phát triển thị trường cho hàng Việt Nam giai đoạn mới",
+        "when": "Cuối năm 2026",
+        "where": "Việt Nam và thị trường quốc tế",
+        "why": "Nhằm thích ứng với biến động nguồn cung toàn cầu, tối ưu hóa nội lực kinh tế và giải quyết bài toán cạnh tranh cho hàng nội địa",
+        "how": "Thông qua chiến lược tăng trưởng quy mô, mở rộng công suất, đổi mới công nghệ, minh bạch nguồn gốc và đồng bộ hóa chuỗi phân phối"
       },
-      "pr_lens": "Đây là một chiến thuật định vị thương hiệu xuất sắc thông qua experiential marketing, biến không gian công cộng thành điểm chạm PR tự nhiên nhờ hiệu ứng thị giác mạnh mẽ kích thích check-in. Việc gắn kết sản phẩm với không khí Tết và trải nghiệm của người dùng thực tế giúp thương hiệu củng cố tình cảm công chúng, tối ưu hóa hiệu quả lan truyền tự nhiên trên mạng xã hội mà không cần phụ thuộc hoàn toàn vào quảng cáo truyền thống.",
-      "critical_thinking": "Các bài viết thiên về xu hướng PR sản phẩm và quảng bá tính năng kỹ thuật mà chưa đề cập đến bài toán chi phí vận hành, độ bền của màn hình 3D trong điều kiện thực tế tại nhà ga hoặc tỷ lệ chuyển đổi mua hàng thực tế từ các điểm chạm này. Liệu việc phủ sóng màn hình công nghệ cao có thực sự tạo ra sự trung thành dài hạn với thương hiệu hay chỉ dừng lại ở hiệu ứng hiếu kỳ mang tính thời điểm?",
+      "pr_lens": "Trong chiến lược quản trị danh tiếng, các tập đoàn lớn cần khéo léo cân bằng giữa việc công bố những con số tài chính khổng lồ và trách nhiệm xã hội để tránh tạo ra khoảng cách tâm lý với công chúng. Đối với doanh nghiệp tiêu dùng, hoạt động PR và truyền thông thương hiệu không thể tách rời việc giải quyết bài toán giá cả thực tế và minh bạch hóa nguồn gốc, bởi niềm tin côngúng chỉ được xây dựng vững chắc từ trải nghiệm mua sắm công bằng và chất lượng sản phẩm đồng đều.",
+      "critical_thinking": "Sự song hành giữa những kỷ lục doanh thu hàng triệu tỷ đồng của các tập đoàn năng lượng và những trăn trở về sự chật vật của hàng Việt Nam giá rẻ tạo ra một lát cắt mâu thuẫn thú vị về sức khỏe nền kinh tế. Liệu sự tăng trưởng thần tốc của khu vực kinh tế nhà nước có tạo ra hiệu ứng lan tỏa thực sự để nâng đỡ các doanh nghiệp nhỏ và vừa, hay khoảng cách về năng lực cạnh tranh giữa hai mô hình này đang ngày càng nới rộng? Việc phụ thuộc vào một phần doanh thu đột biến từ biến động địa chính trị quốc tế liệu có phải là nền tảng bền vững cho chiến lược phát triển thương hiệu tầm nhìn dài hạn?",
       "sources": [
         {
-          "name": "GenK - Nhà ga T3 sân bay Tân Sơn Nhất gây chú ý với màn hình 3D không cần kính của Samsung",
-          "url": "https://genk.vn/nha-ga-t3-sân-bay-tan-son-nhat-gay-chu-y-voi-man-hinh-3d-khong-can-kinh-cua-samsung-165261229201629632.chn"
+          "name": "CafeF - Doanh nghiệp",
+          "url": "https://cafef.vn/lan-dau-tien-1-doanh-nghiep-viet-nam-dat-doanh-thu-1-trieu-ty-dong-moi-ngay-lai-gan-330-ty-dong-188261230231052641.chn"
         },
         {
-          "name": "GenK - Thăng hạng Tết lớn như ý với những mẫu Samsung AI TV cho trải nghiệm giải trí vượt trội",
-          "url": "https://genk.vn/thang-hang-tet-lon-nhu-y-voi-nhung-mau-samsung-ai-tv-cho-trai-nghiem-giai-tri-vuot-troi-165261229201146536.chn"
+          "name": "VnExpress - Kinh doanh",
+          "url": "https://vnexpress.net/hang-viet-phai-co-gia-phu-hop-tui-tien-nguoi-tieu-dung-5161937.html"
         }
       ]
     },
     {
       "id": "tin-4",
       "category": "Văn hóa/Giải trí",
-      "title": "Sức hút kỷ lục của series Harry Potter và bài toán khủng hoảng truyền thông từ tác giả gốc",
-      "image_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/29/dominicmclaughlin0-1798515775-4518-1798516559.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6Cr7aXSN1hDuR89SCn4X8Q",
-      "deep_dive": "Thị trường giải trí toàn cầu vừa chứng kiến một cột mốc lịch sử khi tập đầu tiên của series truyền hình \"Harry Potter\" thu hút tới 46,8 triệu lượt xem toàn cầu chỉ trong vòng ba ngày đầu phát hành. Con số ấn tượng này đã chính thức xô đổ mọi kỷ lục mở màn trước đó trên kênh HBO và nền tảng HBO Max, vượt xa cả những bom tấn tiền nhiệm từng làm mưa làm gió như \"House of the Dragon\" hay \"The Last of Us\". Sự kiện này không chỉ khẳng định sức sống mãnh liệt của thương hiệu thế giới phù thủy sau nhiều thập kỷ mà còn chứng minh hiệu quả chiến lược phát hành nội dung trực tuyến kết hợp truyền hình truyền thống.\n\nTuy nhiên, đằng sau ánh hào quang về doanh thu và lượng thuê bao đăng ký mới kỷ lục, dự án lại vấp phải những luồng ý kiến trái chiều từ giới phê bình và công chúng. Trong khi đa số các nhà phê bình đánh giá cao sự đầu tư tỉ mỉ về hình ảnh, cách khai thác chiều sâu tâm lý nhân vật và mở rộng các tuyến truyện phụ, thì vẫn có những góc nhìn khắt khe cho rằng bản truyền hình quá an toàn, phụ thuộc nặng nề vào nguyên tác và thiếu sự bứt phá sáng tạo thực sự trong phong cách kể chuyện. Những ý kiến này cho thấy áp lực khổng lồ khi phải tái định nghĩa một tượng đài văn hóa đã quá quen thuộc với hàng triệu khán giả nhiều thế hệ.\n\nĐặc biệt, nút thắt lớn nhất của dự án không nằm ở yếu tố kỹ thuật hay nghệ thuật mà xuất phát từ chính đời tư và những phát ngôn gây tranh cãi của nhà văn J.K. Rowling trong vai trò giám đốc sản xuất. Sự phản đối từ các nhóm hoạt động vì quyền người chuyển giới tại buổi công chiếu ở London cùng những lời kêu gọi tẩy chay từ một bộ phận khán giả đã tạo ra một cuộc khủng hoảng danh tiếng ngầm. Điều này đặt ra bài toán kinh điển về xung đột giữa giá trị nghệ thuật thương mại và đạo đức xã hội trong ngành công nghiệp truyền thông hiện đại.",
-      "core_message": "Bài viết phân tích hiện tượng phá vỡ kỷ lục lượt xem của series Harry Potter để làm nổi bật bài học về sức mạnh thương hiệu trong ngành truyền thông đa phương tiện. Thông điệp cốt lõi là thành công thương mại to lớn luôn đi kèm với những rủi ro khủng hoảng danh tiếng phức tạp, đòi hỏi các nhà chiến lược phải cân bằng khéo léo giữa giá trị nội dung và trách nhiệm xã hội.",
+      "title": "Chiến lược định vị hình ảnh và bước chuyển mình vươn tầm quốc tế của nghệ sĩ Việt",
+      "image_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/30/Dien-vien-Jun-Vu-73-jpeg-1798623459.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=sLR3qOXVLShEQMSJsBwH_w",
+      "deep_dive": "Cuối tháng 12/2026, bức tranh văn hóa giải trí Việt Nam ghi nhận những dấu ấn đáng chú ý khi các gương mặt quen thuộc đồng loạt tạo tiếng vang qua các bảng xếp hạng và dự án quốc tế. Nổi bật là việc diễn viên Jun Vũ vươn lên vị trí thứ 29 trong top \"gương mặt đẹp nhất thế giới\" do TC Candler công bố, xếp trên nhiều ngôi sao đình đám châu Á như Jisoo hay Jennie. Hành trình nghệ thuật của Jun Vũ từ một hot girl gắn liền với hình tượng trong trẻo, kẹo ngọt năm 2013 cho đến một diễn viên theo đuổi phong cách gợi cảm, trưởng thành vào năm 2020 cho thấy sự chủ động trong việc lột xác và tái định vị thương hiệu cá nhân để thích nghi với từng giai đoạn phát triển.\n\nSong song đó, thị trường điện ảnh cũng chứng kiến những bước dịch chuyển táo bạo khi Hoa hậu Kỳ Duyên lần đầu góp mặt trong \"Inherit\" (Độc phụ) - một dự án phim 18+ của Thái Lan đóng cặp cùng mỹ nhân hàng đầu Mai Davika. Việc nhận lời tham gia tác phẩm quốc tế này, bên cạnh các hoạt động trong nước như lấn sân qua các dự án điện ảnh trăm tỷ và giữ vai trò vedette, đã phản ánh chiến lược mở rộng biên độ hoạt động nghệ thuật của các người đẹp Việt Nam. Những trải nghiệm từ hậu trường nước ngoài, nơi các êkíp ứng dụng kỹ thuật giấu camera để tạo sự thoải mái tự nhiên cho diễn viên, mang lại những bài học quý giá về quy trình làm việc chuyên nghiệp.\n\nTuy nhiên, đằng sau ánh hào quang của những cột mốc quốc tế và các dự án điện ảnh doanh thu cao vẫn tồn tại nhiều khoảng tối và tranh cãi cần nhìn nhận khách quan. Sự chuyển đổi hình tượng từ trong sáng sang gợi cảm của Jun Vũ hay việc Kỳ Duyên liên tục thử sức ở các thể loại phim gai góc, nhạy cảm đều vấp phải những ý kiến chiều sâu về năng lực diễn xuất và kịch bản. Điều này đặt ra bài toán lớn cho giới nghệ sĩ Việt trong công cuộc chinh phục khán giả đại chúng: liệu sự chú ý từ truyền thông quốc tế có thực sự đi kèm với chất lượng chuyên môn vững chắc, hay chỉ là những chiêu bài truyền thông ngắn hạn nhằm duy trì sức hút?\n\nĐây là những dữ liệu thực tiễn vô cùng giá trị dành riêng cho Hinna khi phân tích cấu trúc xây dựng danh tiếng và quản trị hình ảnh trong ngành Truyền thông đa phương tiện.",
+      "core_message": "Bài viết phân tích cách các nghệ sĩ Việt Nam chủ động tái định vị thương hiệu cá nhân và mở rộng biên độ hoạt động ra thị trường quốc tế. Thông điệp cốt lõi là để vươn xa, nghệ sĩ không thể chỉ dựa vào ngoại hình hay danh hiệu mà cần sự lột xác bền bỉ, chiến lược truyền thông thông minh và năng lực chuyên môn thực sự.",
       "key_quotes": [
         {
-          "quote": "Bản truyền hình quá tập trung tái hiện nguyên tác, thiếu sáng tạo riêng và chưa tạo nhiều khác biệt trong cách kể.",
-          "speaker": "Tạp chí IndieWire"
+          "quote": "Mỗi giai đoạn, cô có những lựa chọn trong cách xây dựng hình ảnh để phù hợp với bản thân, hoàn cảnh xuất hiện.",
+          "speaker": "Jun Vũ"
         }
       ],
       "summary_5w1h": {
-        "who": "Hãng HBO, HBO Max, êkíp sản xuất và nhà văn J.K. Rowling",
-        "what": "Series 'Harry Potter' lập kỷ lục người xem toàn cầu nhưng vấp phải tranh cãi về tác giả",
-        "when": "Cuối tháng 12 năm 2026 và đầu năm 2027",
-        "where": "Toàn cầu, với sự kiện công chiếu tại London",
-        "why": "Sức hút từ thương hiệu kinh điển kết hợp với làn sóng phản đối phát ngôn cũ của tác giả",
-        "how": "Phát hành trực tuyến trên HBO Max kết hợp lịch chiếu hàng tuần trên truyền hình"
+        "who": "Jun Vũ, Hoa hậu Kỳ Duyên, Mai Davika",
+        "what": "Jun Vũ vào top gương mặt đẹp nhất thế giới và Kỳ Duyên đóng phim Thái Lan",
+        "when": "Tháng 12/2026",
+        "where": "Việt Nam và Thái Lan",
+        "why": "Nhu cầu mở rộng tầm ảnh hưởng cá nhân và chinh phục thị trường quốc tế",
+        "how": "Thông qua các bảng xếp hạng toàn cầu và tham gia các dự án điện ảnh xuyên biên giới"
       },
-      "pr_lens": "Dự án là bài học điển hình về quản trị rủi ro danh tiếng khi gắn kết thương hiệu sản phẩm với một cá nhân có sức ảnh hưởng gây tranh cãi sâu sắc trong cộng đồng. Đội ngũ làm truyền thông buộc phải xây dựng các phương án dự phòng để bảo vệ giá trị cốt lõi của tác phẩm trước làn sóng tẩy chay từ công chúng.",
-      "critical_thinking": "Sự chênh lệch giữa điểm số tích cực áp đảo từ khán giả đại chúng và những lời chê bai về sự thiếu sáng tạo từ giới phê bình phản ánh khoảng cách lớn trong cách đánh giá giá trị nghệ thuật. Hơn nữa, liệu việc tiếp tục vinh danh một tác giả gây tranh cãi có làm xói mòn uy tín dài hạn của nền tảng phát hành hay không khi áp lực đạo đức ngày càng chi phối hành vi tiêu dùng nội dung?",
+      "pr_lens": "Trong quản trị danh tiếng, việc nghệ sĩ chủ động thay đổi hình tượng theo từng chu kỳ phát triển giúp làm mới độ nhận diện nhưng cũng tiềm ẩn rủi ro khủng hoảng nếu công chúng chưa sẵn sàng. Các chiến lược kết hợp với êkíp quốc tế là công cụ mạnh mẽ để nâng tầm giá trị thương hiệu cá nhân, đòi hỏi sự chuẩn bị kỹ lưỡng về mặt kỹ năng và thông điệp truyền thông.",
+      "critical_thinking": "Liệu thứ hạng trên các bảng xếp hạng sắc đẹp quốc tế có phản ánh đúng năng lực lao động nghệ thuật hay chỉ là kết quả của chiến dịch vận động bình chọn? Việc lấn sân sang các dòng phim nhạy cảm hoặc quốc tế có thực sự giúp nâng tầm diễn viên hay chỉ là chiêu trò gây chú ý nhất thời?",
       "sources": [
         {
           "name": "VnExpress - Giải trí",
-          "url": "https://vnexpress.net/series-harry-potter-gay-sot-5161372.html"
+          "url": "https://vnexpress.net/jun-vu-dien-vien-vao-top-guong-mat-dep-nhat-the-gioi-5161946.html"
+        },
+        {
+          "name": "VnExpress - Giải trí",
+          "url": "https://vnexpress.net/hoa-hau-ky-duyen-dong-phim-18-cung-my-nhan-thai-lan-5161751.html"
         }
       ]
     },
     {
       "id": "tin-5",
       "category": "Phá bong bóng",
-      "title": "Sự dịch chuyển lao động văn phòng sang thị trường xây dựng và công trường",
-      "image_url": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/xay-dung-1798115132-7486-1798117125.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=0GBk95e9l1LW_qcys9azwA",
-      "deep_dive": "Thị trường lao động Việt Nam đang chứng kiến một cuộc đại dịch chuyển mang tính nghịch lý khi khối nhân sự văn phòng đối mặt với làn sóng cắt giảm quy mô lớn, trong khi khu vực công trường và xây dựng lại khát nhân lực trầm trọng dù đã liên tục tăng lương. Những nhân sự lâu năm làm việc trong các lĩnh vực như chăm sóc khách hàng hay marketing tại Thành phố Hồ Chí Minh lần lượt mất việc do doanh nghiệp đẩy mạnh tự động hóa, ứng dụng trí tuệ nhân tạo và tối ưu hóa bộ máy nhằm thích ứng với sức mua suy giảm.\n\nSự bùng nổ của các giải pháp số hóa quy trình đã khiến nhiều vị trí hành chính và nội dung trở nên thừa thãi, buộc người lao động phải đối mặt với áp lực chuyển đổi nghề nghiệp gay gắt. Chị Oanh hay chị Hằng là những hình ảnh đại diện cho hàng loạt lao động trí óc đang chật vật tìm kiếm cơ hội mới, khi kỹ năng hiện tại của họ không còn tương thích với nhu cầu thực tế của thị trường, đồng thời việc quay lại làm lao động chân tay lại gặp rào cản về sức khỏe và kinh nghiệm.\n\nNgược lại với bức tranh ảm đạm tại các tòa nhà văn phòng, các nhà thầu xây dựng và doanh nghiệp sản xuất lại rơi vào tình trạng đỏ mắt tìm thợ chính, thợ phụ và kỹ sư. Mặc dù mức thu nhập đã được điều chỉnh tăng đáng kể với thợ chính dao động từ 600.000 đến 650.000 đồng mỗi ngày, các chủ thầu vẫn không thể tuyển đủ số lượng nhân sự cần thiết, tạo nên một khoảng trống lớn về cơ cấu cung cầu lao động giữa khu vực phi nông nghiệp trình độ cao và khu vực lao động phổ thông kỹ thuật.",
-      "core_message": "Bài viết nhằm phơi bày thực trạng dịch chuyển cơ cấu lao động sâu sắc trong nền kinh tế, nơi công nghệ và trí tuệ nhân tạo đang thu hẹp không gian việc làm văn phòng. Thông điệp cốt lõi là sự cần thiết phải thích ứng linh hoạt và phá vỡ rào cản tâm lý nghề nghiệp trong bối cảnh thị trường lao động biến động mạnh mẽ.",
+      "title": "Toàn cảnh kinh tế vĩ mô 2026: Động lực tăng trưởng mới và bài toán phát triển bền vững",
+      "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/30/wm1-wm1-thumbnail10skupdate-179860-2517-3483-1798602784.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=piEZ47QYd-vuSwpmXvWiTQ",
+      "deep_dive": "Năm 2026 đánh dấu cột mốc bản lề quan trọng khi Việt Nam bước vào năm đầu tiên của nhiệm kỳ lãnh đạo mới với Đại hội đại biểu toàn quốc lần thứ XIV của Đảng. Bối cảnh kinh tế vĩ mô ghi nhận những bước nhảy vọt đáng kể khi dự kiến tăng trưởng đạt hai chữ số và tổng kim ngạch giao thương lần đầu tiên vượt mốc một nghìn tỷ USD. Sự chuyển dịch mô hình tăng trưởng từ chiều rộng sang chiều sâu, lấy khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số làm động lực chính đang tạo ra xung lực mạnh mẽ cho toàn bộ nền kinh tế.\n\nỞ cấp độ địa phương, TP.HCM đóng vai trò là đầu tàu kinh tế đã thể hiện rõ quyết tâm bứt phá thông qua các con số ấn tượng. Tốc độ tăng trưởng GRDP năm 2026 ước đạt 10,12%, thu ngân sách vượt mốc một triệu tỷ đồng và thu hút vốn đầu tư nước ngoài gấp đôi kế hoạch. Đặc biệt, thành phố đã giải quyết dứt điểm 1.015 trên tổng số 1.338 dự án tồn đọng kéo dài, qua đó khơi thông hơn 515.000 tỷ đồng nguồn lực đất đai và vốn đầu tư để đưa vào khai thác thực tế.\n\nTuy nhiên, nút thắt lớn nhất trong tiến trình phát triển không nằm ở tiềm năng vốn mà ở năng lực hấp thụ và hiệu quả phân bổ nguồn lực. Định hướng tăng trưởng của các cấp lãnh đạo nhấn mạnh quan điểm không đánh đổi môi trường lấy tăng trưởng bằng mọi giá, kiên quyết nói không với tín dụng rủi ro và đầu tư dàn trải. Điều này đòi hỏi hệ thống chính quyền và cộng đồng doanh nghiệp phải có sự chuyển biến thực chất về tư duy quản trị, từ đó đảm bảo sự ổn định vĩ mô đi đôi với phát triển bền vững trong giai đoạn tiếp theo.",
+      "core_message": "Bài viết nhằm cung cấp bức tranh toàn cảnh về sự chuyển dịch kinh tế vĩ mô và quyết tâm đổi mới mô hình tăng trưởng của Việt Nam trong năm 2026. Thông điệp cốt lõi truyền tải là sự chuyển hướng chiến lược từ số lượng sang chất lượng, đề cao tính bền vững, minh bạch và hiệu quả thực chất thay vì tăng trưởng bằng mọi giá.",
       "key_quotes": [
         {
-          "quote": "Nhân viên văn phòng bị cắt giảm, chật vật tìm việc mới, trong khi có nhà thầu TP HCM tăng lương 20%, có nơi tuyển cả năm vẫn không đủ kỹ sư.",
-          "speaker": "VnExpress - Kinh doanh"
+          "quote": "TP.HCM dứt khoát không tăng trưởng bằng mọi giá, không dựa vào tín dụng rủi ro, không đầu tư dàn trải, không lãng phí tài nguyên.",
+          "speaker": "Bí thư Thành ủy TP.HCM Trần Lưu Quang"
         }
       ],
       "summary_5w1h": {
-        "who": "Nhân viên văn phòng, chuyên viên marketing, nhà thầu xây dựng và doanh nghiệp sản xuất",
-        "what": "Nhân sự văn phòng bị cắt giảm do tự động hóa trong khi công trường thiếu hụt lao động trầm trọng dù tăng lương",
-        "when": "Tháng 6 đến cuối năm",
-        "where": "Thành phố Hồ Chí Minh",
-        "why": "Sức mua giảm, doanh nghiệp ứng dụng công nghệ tinh gọn bộ máy, cùng sự thiếu hụt nguồn cung lao động kỹ thuật",
-        "how": "Doanh nghiệp cắt giảm nhân sự gián tiếp, tăng lương và cải thiện chế độ đãi ngộ cho thợ xây dựng nhưng vẫn khó tuyển dụng"
+        "who": "Hệ thống chính trị, Chính phủ và các địa phương trọng điểm như TP.HCM",
+        "what": "Tổng kết bức tranh kinh tế vĩ mô, các dấu ấn chính trị - xã hội và định hướng tăng trưởng bền vững",
+        "when": "Năm 2026",
+        "where": "Toàn quốc và TP.HCM",
+        "why": "Nhằm triển khai Nghị quyết Đại hội XIV, khơi thông nguồn lực và chuyển đổi mô hình tăng trưởng chất lượng cao",
+        "how": "Thông qua cải cách thể chế, xử lý dứt điểm các dự án tồn đọng và đẩy mạnh đầu tư công, khoa học công nghệ"
       },
-      "pr_lens": "Trong bối cảnh khủng hoảng việc làm văn phòng, doanh nghiệp cần truyền thông minh bạch về chiến lược tái cấu trúc và ứng dụng công nghệ để tránh làn sóng hoang mang nội bộ. Đồng thời, các nhà tuyển dụng ở khu vực lao động phổ thông cần xây dựng thương hiệu nhà tuyển dụng mạnh mẽ hơn để thu hút nguồn nhân lực đang khan hiếm.",
-      "critical_thinking": "Bài viết đặt ra câu hỏi về năng lực tái đào tạo của lực lượng lao động trí óc khi đối mặt với làn sóng tự động hóa, nhưng liệu việc chuyển dịch sang lao động chân tay có thực sự khả thi đối với những người không có nền tảng thể lực? Góc khuất về sự đứt gãy an sinh xã hội cho tầng lớp lao động trung lưu mất việc vẫn chưa được khai thác triệt để.",
+      "pr_lens": "Trong quản trị danh tiếng quốc gia và địa phương, việc công khai minh bạch các số liệu kinh tế đi kèm với cam kết không chạy theo thành tích ảo giúp củng cố niềm tin vững chắc từ giới đầu tư. Thông điệp truyền thông cần tập trung làm nổi bật năng lực hành động thực tế, đặc biệt là việc tháo gỡ thành công hàng loạt dự án trì trệ lâu năm để tạo sinh khí mới cho thị trường.",
+      "critical_thinking": "Dù các chỉ số tăng trưởng và số liệu giải ngân rất ấn tượng, báo chí chưa làm rõ mức độ sẵn sàng của hạ tầng phụ trợ và chuỗi cung ứng lao động tay nghề cao để đáp ứng tốc độ bứt phá này. Hơn nữa, việc chuyển đổi mô hình tăng trưởng sang chiều sâu đòi hỏi thời gian dài, liệu áp lực hoàn thành các chỉ tiêu GRDP hai chữ số có vô tình tạo ra sức ép ngắn hạn cho các cấp thực thi cơ sở?",
       "sources": [
         {
-          "name": "VnExpress - Kinh doanh",
-          "url": "https://vnexpress.net/van-phong-giam-nhan-su-cong-truong-tang-luong-van-thieu-tho-5159369.html"
+          "name": "VnExpress - Tin nổi bật",
+          "url": "https://vnexpress.net/10-dau-an-chinh-tri-xa-hoi-nam-2026-5161225.html"
+        },
+        {
+          "name": "Dân Trí - Sự kiện",
+          "url": "https://dantri.com.vn/thoi-su/dau-an-2026-chuyen-giao-the-he-lanh-dao-dinh-hinh-chien-luoc-phat-trien-20261228141710410.jpg"
+        },
+        {
+          "name": "Thanh Niên - Thời sự",
+          "url": "https://thanhnien.vn/tphcm-phan-dau-tang-truong-kinh-te-11-185261230214803132.htm"
         }
       ]
     }
   ],
   "editions": [
+    {
+      "id": "20261231_0725",
+      "label": "31/12/2026 (07:25)",
+      "updated_at": "07:25 - 31/12/2026",
+      "greeting_title": "Dear Meo Meo,",
+      "daily_quote": "Chào Meo Meo, chúc bạn một buổi sáng tỉnh thức để nhìn thấu mọi biến động của truyền thông và công nghệ. Hãy luôn giữ tư duy phản biện sắc bén để biến thử thách thành bệ phóng cho những giá trị bền vững.",
+      "news": [
+        {
+          "id": "tin-1",
+          "category": "Truyền thông",
+          "title": "Kịp thời xử lý khủng hoảng truyền thông: Bài học từ NVIDIA và các doanh nghiệp tỷ USD",
+          "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
+          "deep_dive": "Trong bối cảnh hệ sinh thái thông tin lan truyền với tốc độ chóng mặt, khủng hoảng truyền thông có thể ập đến với bất kỳ doanh nghiệp nào, từ các tập đoàn tỷ USD cho đến các tổ chức quy mô vừa. Các sự kiện gần đây như cách CEO Jensen Huang chèo lái NVIDIA vượt qua 11 ngày sóng gió hay bài học về việc xử lý khủng hoảng ngay từ cơ sở đã cho thấy tầm quan trọng sống còn của tốc độ và sự chủ động trong quản trị danh tiếng.\n\nNút thắt của mọi cuộc khủng hoảng nằm ở khoảng trống thông tin giữa doanh nghiệp và công chúng. Khi dòng chảy tin tức tiêu cực xuất hiện mà thiếu đi sự định hướng chính thống từ phía thương hiệu, các tin đồn và góc nhìn phiến diện sẽ nhanh chóng chiếm lĩnh không gian mạng. Trường hợp của các doanh nghiệp lớn chứng minh rằng việc ém nhẹm thông tin hay phản ứng chậm trễ chỉ làm trầm trọng thêm sự bất tín từ cổ đông, khách hàng và giới truyền thông.\n\nGiải pháp cốt lõi không nằm ở việc bao che hay phủ nhận, mà là thiết lập một quy trình phản ứng nhanh ngay tại cơ sở. Sự minh bạch, dũng cảm đối diện với vấn đề kết hợp cùng các thông điệp nhất quán chính là chìa khóa giúp doanh nghiệp lấy lại quyền kiểm soát tình thế, biến thách thức thành cơ hội chứng minh năng lực quản trị rủi ro chuyên nghiệp.",
+          "core_message": "Bài viết nhằm phân tích bản chất của khủng hoảng truyền thông trong kỷ nguyên số và đúc rút cẩm nang xử lý thực chiến dành cho giới chuyên môn. Thông điệp cốt lõi là doanh nghiệp không thể ngăn chặn hoàn toàn khủng hoảng xảy ra, nhưng hoàn toàn có thể làm chủ tình hình thông qua tốc độ phản ứng kịp thời tại cơ sở và sự minh bạch tuyệt đối trong thông tin.",
+          "key_quotes": [
+            {
+              "quote": "Kịp thời xử lý khủng hoảng truyền thông ngay từ cơ sở là chìa khóa vàng để bảo vệ giá trị thương hiệu.",
+              "speaker": "Báo Thanh Niên"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Các doanh nghiệp lớn, tập đoàn tỷ USD như NVIDIA và Jensen Huang",
+            "what": "Đối mặt và xử lý các sự cố, khủng hoảng truyền thông bất ngờ",
+            "when": "Thời điểm hiện tại và chuỗi ngày sóng gió điển hình gần đây",
+            "where": "Môi trường truyền thông toàn cầu và tại Việt Nam",
+            "why": "Thiếu kiểm soát thông tin ban đầu dẫn đến nguy cơ sụt giảm niềm tin công chúng và tổn hại danh tiếng",
+            "how": "Xử lý ngay từ cơ sở, phản ứng nhanh chóng, minh bạch và định hướng dư luận hiệu quả"
+          },
+          "pr_lens": "Dưới lăng kính PR, khủng hoảng không bao giờ là điểm tận cùng nếu doanh nghiệp xem quản trị rủi ro là một phần của chiến lược xây dựng thương hiệu dài hạn. Việc chủ động nắm bắt thông tin từ gốc rễ và đối thoại sòng phẳng với báo chí giúp định hình lại dòng sự kiện theo chiều hướng tích cực.",
+          "critical_thinking": "Các bài báo thường ca ngợi thành công của các tập đoàn lớn sau khủng hoảng, nhưng liệu quy mô tài chính khổng lồ có đang làm lu mờ những sai sót cốt lõi trong khâu quản trị ban đầu? Làm thế nào để các doanh nghiệp vừa và nhỏ áp dụng mô hình xử lý '11 ngày sóng gió' khi không có tiềm lực tài chính và đội ngũ pháp lý hùng hậu tương tự?",
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEhpOC1HUDlLZDA4TjdMX2FfT19yUmgxaEptanprejBjdEltdHVlSGV0TzRDN3R2TGZhdGZ6cjh6dTNUR0V0TXBvY0JSUkZNLW51X0hWaEUxSi0tMVQyYWxwV05pc1FIblZhOVRhcHF4VjZxVGxuWURSTWtVVWJQM29ySXhvZVVMQ2FKVTdvRmhTdkkyekM1M1BlTHlNdw?oc=5"
+            },
+            {
+              "name": "Báo Nhân Dân điện tử",
+              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEZHbGVMTmROZFRzeGp5ZFQ4WC1PcXJLZlZEOHl2NG1CUHhpVDB5QUVsUDlrSkxzbzA0UVpmMWVuMkpWRkNkMjBIV2tyLWY2M3BrMkY3ZUl1WUJ3LWFNazdhY3lqUjJ6RWRwTnRyQ3c1Y0VqaWZlQzc0ZklyVll2MWlGRGdyY05URHZiYjFxQVhhb29CR1JWZE9OQ05MMGQ3RC12NjQxbndpZm1PLXhaUjlwVmQ0aVM2LWpDbjNWX05FT3BVbGFpNWJWWXNHcVpIZ0pNNw?oc=5"
+            },
+            {
+              "name": "Tạp chí Thủy sản Việt Nam",
+              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNfcU5DMFQtNjZ5TTByQTY1Tjg4UmZKM1gxRjVKa0JZMTZzZDFCU2xBVy1oTkpGMjNOQmVoQVhaNWxWbVRLZ2hpWm1EZFNpR0FkT3ZnY0ZBdFlGOURkdXF4WDF0SERqSnY2WWlRTHRxMFBxVW0zU1lsQTJCc1NlSTloVTR3YWNsTFNTYVhoR1BEaU10QmhELUoxZ3pYUmc?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "tin-2",
+          "category": "Công nghệ & AI",
+          "title": "Cú sốc AI năm 2026: Khi các tượng đài công nghệ sụp đổ và quyền lực phần cứng lung lay",
+          "image_url": "https://genk.mediacdn.vn/thumb_w/1200/139269124445442048/2026/12/30/avatar1798617581594-17986175917351591385110.png",
+          "deep_dive": "Thị trường công nghệ toàn cầu đang chứng kiến một cuộc đại thanh lọc mang tính lịch sử dưới sức ép hủy diệt của trí tuệ nhân tạo. Vào cuối năm 2026, hàng loạt tên tuổi từng nắm giữ thế độc tôn trong lĩnh vực phần mềm đồ họa, kho ảnh và giáo dục trực tuyến như Adobe, Getty Images hay Chegg đã bị thổi bay từ 55% đến hơn 99% giá trị vốn hóa. Sự bùng nổ của các công cụ AI tạo sinh tự động không chỉ làm thay đổi hành vi người dùng mà còn trực tiếp xóa sổ các mô hình kinh doanh truyền thống lâu đời, khiến tổng vốn hóa của các tượng đài này bốc hơi hàng trăm tỷ USD.\n\nSong song với sự sụp đổ của khối phần mềm ứng dụng, cục diện phần cứng cũng rơi vào tâm bão xáo trộn khi quyền lực của Nvidia bắt đầu suy yếu. Dưới sức ép từ các bê bối nội bộ và sự cạnh tranh gay gắt từ những khách hàng lớn như Google hay Meta, thế độc quyền về chip AI đang dần rạn nứt. Các doanh nghiệp lớn hiện nay đã sẵn sàng tìm kiếm giải pháp thay thế, tự phát triển chip riêng và giảm dần sự phụ thuộc vào hệ sinh thái phần mềm độc quyền CUDA, tạo ra một cuộc đua song mã đầy biến động trong ngành công nghiệp bán dẫn.\n\nKhông dừng lại ở áp lực tài chính và cạnh tranh thị phần, các ông lớn công nghệ còn phải đối mặt với những rủi ro an ninh mạng chưa từng có tiền lệ. Vụ việc mã nguồn của hai mô hình AI tiên tiến là Gemini 4 Hydrogen và Carbon bị hacker đánh cắp, dẫn đến cuộc điều tra khẩn cấp từ FBI, đã gióng lên hồi chuông cảnh báo về lỗ hổng bảo mật nghiêm trọng trong kỷ nguyên số. Những diễn biến này phác họa một bức tranh toàn cảnh đầy thách thức, nơi ngay cả những đế chế hùng mạnh nhất cũng có thể sụp đổ nếu chậm chạp thích ứng với tốc độ phát triển chóng mặt của AI.",
+          "core_message": "Bài viết nhằm phân tích toàn diện tác động đa chiều của trí tuệ nhân tạo đến hệ sinh thái công nghệ toàn cầu, từ việc triệt tiêu các mô hình kinh doanh cũ đến việc đảo lộn chuỗi cung ứng phần cứng và đe dọa an ninh mạng. Thông điệp cốt lõi là AI không chỉ mang lại cơ hội bứt phá mà còn là cỗ máy thanh lọc tàn khốc, đòi hỏi các doanh nghiệp công nghệ phải liên tục đổi mới, tự chủ hạ tầng và siết chặt quản trị rủi ro nếu không muốn bị bỏ lại phía sau.",
+          "key_quotes": [
+            {
+              "quote": "Sự bùng nổ của hàng loạt công cụ AI tự động đã tạo nên một cơn sóng thần, cuốn phăng hàng loạt tên tuổi công nghệ đình đám đang đi theo mô hình kinh doanh truyền thống.",
+              "speaker": "GenK - Công nghệ & Truyền thông số"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Các hãng công nghệ lớn (Adobe, Nvidia, Google, Meta, Chegg)",
+            "what": "Sụt giảm vốn hóa nghiêm trọng, suy yếu quyền lực độc quyền phần cứng, và lộ lọt mã nguồn AI",
+            "when": "Cuối năm 2026",
+            "where": "Thị trường toàn cầu (Mỹ, Trung Quốc)",
+            "why": "Sự càn quét của các công cụ AI tự động thay thế mô hình cũ và áp lực cạnh tranh gia tăng",
+            "how": "Thông qua làn sóng sụt giảm giá trị cổ phiếu, chiến lược tự phát triển chip thay thế và các cuộc tấn công mạng quy mô lớn"
+          },
+          "pr_lens": "Trong bối cảnh khủng hoảng niềm tin và biến động thị trường do AI gây ra, các doanh nghiệp công nghệ cần xây dựng chiến lược quản trị danh tiếng chủ động thay vì chỉ dựa vào thế độc quyền truyền thống. Khi xảy ra sự cố bảo mật hay xáo trộn ban lãnh đạo, tốc độ minh bạch thông tin và cam kết bảo vệ khách hàng là chìa khóa then chốt để giữ chân đối tác chiến lược. Đối với sinh viên ngành Truyền thông, đây là bài học thực tiễn về việc định hình thông điệp khủng hoảng và duy trì giá trị thương hiệu trước những đổi thay mang tính cấu trúc của thị trường.",
+          "critical_thinking": "Liệu sự suy yếu của Nvidia và các tượng đài phần mềm có thực sự là dấu chấm hết cho kỷ nguyên thống trị của họ, hay chỉ là bước đệm cho một chu kỳ tái cấu trúc độc quyền mới dưới bàn tay của các ông lớn dữ liệu như Google và Meta? Góc khuất nào trong khâu bảo mật nội bộ đã tạo cơ hội cho các cuộc tấn công tinh vi nhắm vào mã nguồn AI tối mật thay vì chỉ dừng lại ở các lỗ hổng phần mềm thông thường?",
+          "sources": [
+            {
+              "name": "GenK - Công nghệ & Truyền thông số",
+              "url": "https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn"
+            },
+            {
+              "name": "VnExpress - Kinh doanh",
+              "url": "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html"
+            },
+            {
+              "name": "The Verge - Tech & Culture",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+            }
+          ]
+        },
+        {
+          "id": "tin-3",
+          "category": "Thương hiệu",
+          "title": "Bệ phóng triệu tỷ và bài toán định vị giá trị: Khi doanh nghiệp lớn khát vọng chinh phục niềm tin nội địa",
+          "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/30/avatar1798647014381-17986470146322025357963.jpg",
+          "deep_dive": "Thị trường kinh tế Việt Nam đang chứng kiến những bước chuyển dịch mạnh mẽ về quy mô và năng lực nội tại của các doanh nghiệp lớn. Một bên là những cột mốc lịch sử về doanh thu và lợi nhuận của các tập đoàn năng lượng quốc gia, minh chứng cho sức mạnh tài chính và khả năng thích ứng linh hoạt trước biến động chuỗi cung ứng toàn cầu. Những con số hàng triệu tỷ đồng doanh thu hay hàng trăm tỷ đồng lợi nhuận mỗi ngày phản ánh năng lực vận hành quy mô lớn, đồng thời đặt ra tiêu chuẩn mới về đóng góp ngân sách và an ninh kinh tế quốc gia.\n\nỞ một chiều không gian khác của bức tranh thương mại, các doanh nghiệp vừa và nhỏ, hợp tác xã cùng hệ thống phân phối nội địa lại đang đối mặt với những thách thức gai góc hơn trong việc chinh phục thị trường hơn 100 triệu dân. Dù chất lượng sản phẩm đã có nhiều cải thiện, hàng Việt Nam vẫn vấp phải rào cản lớn về giá cả, chi phí logistics và sự cạnh tranh gay gắt từ hàng ngoại giá rẻ trên môi trường số. Thực trạng này cho thấy sự phân hóa rõ nét giữa hai cực của nền kinh tế: một bên là sức mạnh tài chính khổng lồ của các tập đoàn độc quyền nhà nước, và bên kia là bài toán sinh kế, định vị thương hiệu đầy nhọc nhằn của các nhà sản xuất hàng tiêu dùng phổ thông.\n\nNút thắt cốt lõi không chỉ nằm ở năng lực sản xuất mà còn ở tư duy phân phối và chiến lược xây dựng niềm tin dài hạn với người tiêu dùng. Khi các nhà quản lý nhà nước nhấn mạnh vào ba yếu tố chất lượng, giá cả và trải nghiệm mua sắm, họ đang vạch ra đường hướng cho một cuộc cách mạng toàn diện từ tư duy sản xuất sang tư duy thị trường. Doanh nghiệp nội địa buộc phải vượt qua giới hạn quy mô nhỏ lẻ, minh bạch hóa nguồn gốc và tối ưu hóa chuỗi giá trị nếu muốn biến lòng yêu nước của người tiêu dùng thành thói quen mua sắm bền vững.",
+          "core_message": "Bài viết phân tích sự đối lập và bổ trợ lẫn nhau giữa hai tầng nấc của nền kinh tế Việt Nam: sức mạnh tài chính vượt trội của các tập đoàn quy mô lớn và thách thức định vị thương hiệu của hàng hóa tiêu dùng nội địa. Thông điệp cốt lõi hướng tới việc định hình lại tư duy chiến lược cho doanh nghiệp Việt, khẳng định rằng quy mô lớn cần đi kèm với trách nhiệm dẫn dắt thị trường, trong khi hàng hóa phổ thông muốn chiến thắng phải dựa trên chất lượng thực chất, giá cả phù hợp và trải nghiệm minh bạch.",
+          "key_quotes": [
+            {
+              "quote": "Hàng Việt muốn chinh phục thị trường trong nước cần có chất lượng tốt, giá phù hợp và dễ tiếp cận.",
+              "speaker": "Ông Trần Hữu Linh - Cục trưởng Quản lý và Phát triển thị trường trong nước"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Các tập đoàn kinh tế lớn, doanh nghiệp sản xuất, hệ thống phân phối và các cơ quan quản lý nhà nước",
+            "what": "Báo cáo kết quả kinh doanh kỷ lục của tập đoàn năng lượng lớn và chiến lược phát triển thị trường cho hàng Việt Nam giai đoạn mới",
+            "when": "Cuối năm 2026",
+            "where": "Việt Nam và thị trường quốc tế",
+            "why": "Nhằm thích ứng với biến động nguồn cung toàn cầu, tối ưu hóa nội lực kinh tế và giải quyết bài toán cạnh tranh cho hàng nội địa",
+            "how": "Thông qua chiến lược tăng trưởng quy mô, mở rộng công suất, đổi mới công nghệ, minh bạch nguồn gốc và đồng bộ hóa chuỗi phân phối"
+          },
+          "pr_lens": "Trong chiến lược quản trị danh tiếng, các tập đoàn lớn cần khéo léo cân bằng giữa việc công bố những con số tài chính khổng lồ và trách nhiệm xã hội để tránh tạo ra khoảng cách tâm lý với công chúng. Đối với doanh nghiệp tiêu dùng, hoạt động PR và truyền thông thương hiệu không thể tách rời việc giải quyết bài toán giá cả thực tế và minh bạch hóa nguồn gốc, bởi niềm tin côngúng chỉ được xây dựng vững chắc từ trải nghiệm mua sắm công bằng và chất lượng sản phẩm đồng đều.",
+          "critical_thinking": "Sự song hành giữa những kỷ lục doanh thu hàng triệu tỷ đồng của các tập đoàn năng lượng và những trăn trở về sự chật vật của hàng Việt Nam giá rẻ tạo ra một lát cắt mâu thuẫn thú vị về sức khỏe nền kinh tế. Liệu sự tăng trưởng thần tốc của khu vực kinh tế nhà nước có tạo ra hiệu ứng lan tỏa thực sự để nâng đỡ các doanh nghiệp nhỏ và vừa, hay khoảng cách về năng lực cạnh tranh giữa hai mô hình này đang ngày càng nới rộng? Việc phụ thuộc vào một phần doanh thu đột biến từ biến động địa chính trị quốc tế liệu có phải là nền tảng bền vững cho chiến lược phát triển thương hiệu tầm nhìn dài hạn?",
+          "sources": [
+            {
+              "name": "CafeF - Doanh nghiệp",
+              "url": "https://cafef.vn/lan-dau-tien-1-doanh-nghiep-viet-nam-dat-doanh-thu-1-trieu-ty-dong-moi-ngay-lai-gan-330-ty-dong-188261230231052641.chn"
+            },
+            {
+              "name": "VnExpress - Kinh doanh",
+              "url": "https://vnexpress.net/hang-viet-phai-co-gia-phu-hop-tui-tien-nguoi-tieu-dung-5161937.html"
+            }
+          ]
+        },
+        {
+          "id": "tin-4",
+          "category": "Văn hóa/Giải trí",
+          "title": "Chiến lược định vị hình ảnh và bước chuyển mình vươn tầm quốc tế của nghệ sĩ Việt",
+          "image_url": "https://vcdn1-giaitri.vnecdn.net/2026/12/30/Dien-vien-Jun-Vu-73-jpeg-1798623459.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=sLR3qOXVLShEQMSJsBwH_w",
+          "deep_dive": "Cuối tháng 12/2026, bức tranh văn hóa giải trí Việt Nam ghi nhận những dấu ấn đáng chú ý khi các gương mặt quen thuộc đồng loạt tạo tiếng vang qua các bảng xếp hạng và dự án quốc tế. Nổi bật là việc diễn viên Jun Vũ vươn lên vị trí thứ 29 trong top \"gương mặt đẹp nhất thế giới\" do TC Candler công bố, xếp trên nhiều ngôi sao đình đám châu Á như Jisoo hay Jennie. Hành trình nghệ thuật của Jun Vũ từ một hot girl gắn liền với hình tượng trong trẻo, kẹo ngọt năm 2013 cho đến một diễn viên theo đuổi phong cách gợi cảm, trưởng thành vào năm 2020 cho thấy sự chủ động trong việc lột xác và tái định vị thương hiệu cá nhân để thích nghi với từng giai đoạn phát triển.\n\nSong song đó, thị trường điện ảnh cũng chứng kiến những bước dịch chuyển táo bạo khi Hoa hậu Kỳ Duyên lần đầu góp mặt trong \"Inherit\" (Độc phụ) - một dự án phim 18+ của Thái Lan đóng cặp cùng mỹ nhân hàng đầu Mai Davika. Việc nhận lời tham gia tác phẩm quốc tế này, bên cạnh các hoạt động trong nước như lấn sân qua các dự án điện ảnh trăm tỷ và giữ vai trò vedette, đã phản ánh chiến lược mở rộng biên độ hoạt động nghệ thuật của các người đẹp Việt Nam. Những trải nghiệm từ hậu trường nước ngoài, nơi các êkíp ứng dụng kỹ thuật giấu camera để tạo sự thoải mái tự nhiên cho diễn viên, mang lại những bài học quý giá về quy trình làm việc chuyên nghiệp.\n\nTuy nhiên, đằng sau ánh hào quang của những cột mốc quốc tế và các dự án điện ảnh doanh thu cao vẫn tồn tại nhiều khoảng tối và tranh cãi cần nhìn nhận khách quan. Sự chuyển đổi hình tượng từ trong sáng sang gợi cảm của Jun Vũ hay việc Kỳ Duyên liên tục thử sức ở các thể loại phim gai góc, nhạy cảm đều vấp phải những ý kiến chiều sâu về năng lực diễn xuất và kịch bản. Điều này đặt ra bài toán lớn cho giới nghệ sĩ Việt trong công cuộc chinh phục khán giả đại chúng: liệu sự chú ý từ truyền thông quốc tế có thực sự đi kèm với chất lượng chuyên môn vững chắc, hay chỉ là những chiêu bài truyền thông ngắn hạn nhằm duy trì sức hút?\n\nĐây là những dữ liệu thực tiễn vô cùng giá trị dành riêng cho Hinna khi phân tích cấu trúc xây dựng danh tiếng và quản trị hình ảnh trong ngành Truyền thông đa phương tiện.",
+          "core_message": "Bài viết phân tích cách các nghệ sĩ Việt Nam chủ động tái định vị thương hiệu cá nhân và mở rộng biên độ hoạt động ra thị trường quốc tế. Thông điệp cốt lõi là để vươn xa, nghệ sĩ không thể chỉ dựa vào ngoại hình hay danh hiệu mà cần sự lột xác bền bỉ, chiến lược truyền thông thông minh và năng lực chuyên môn thực sự.",
+          "key_quotes": [
+            {
+              "quote": "Mỗi giai đoạn, cô có những lựa chọn trong cách xây dựng hình ảnh để phù hợp với bản thân, hoàn cảnh xuất hiện.",
+              "speaker": "Jun Vũ"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Jun Vũ, Hoa hậu Kỳ Duyên, Mai Davika",
+            "what": "Jun Vũ vào top gương mặt đẹp nhất thế giới và Kỳ Duyên đóng phim Thái Lan",
+            "when": "Tháng 12/2026",
+            "where": "Việt Nam và Thái Lan",
+            "why": "Nhu cầu mở rộng tầm ảnh hưởng cá nhân và chinh phục thị trường quốc tế",
+            "how": "Thông qua các bảng xếp hạng toàn cầu và tham gia các dự án điện ảnh xuyên biên giới"
+          },
+          "pr_lens": "Trong quản trị danh tiếng, việc nghệ sĩ chủ động thay đổi hình tượng theo từng chu kỳ phát triển giúp làm mới độ nhận diện nhưng cũng tiềm ẩn rủi ro khủng hoảng nếu công chúng chưa sẵn sàng. Các chiến lược kết hợp với êkíp quốc tế là công cụ mạnh mẽ để nâng tầm giá trị thương hiệu cá nhân, đòi hỏi sự chuẩn bị kỹ lưỡng về mặt kỹ năng và thông điệp truyền thông.",
+          "critical_thinking": "Liệu thứ hạng trên các bảng xếp hạng sắc đẹp quốc tế có phản ánh đúng năng lực lao động nghệ thuật hay chỉ là kết quả của chiến dịch vận động bình chọn? Việc lấn sân sang các dòng phim nhạy cảm hoặc quốc tế có thực sự giúp nâng tầm diễn viên hay chỉ là chiêu trò gây chú ý nhất thời?",
+          "sources": [
+            {
+              "name": "VnExpress - Giải trí",
+              "url": "https://vnexpress.net/jun-vu-dien-vien-vao-top-guong-mat-dep-nhat-the-gioi-5161946.html"
+            },
+            {
+              "name": "VnExpress - Giải trí",
+              "url": "https://vnexpress.net/hoa-hau-ky-duyen-dong-phim-18-cung-my-nhan-thai-lan-5161751.html"
+            }
+          ]
+        },
+        {
+          "id": "tin-5",
+          "category": "Phá bong bóng",
+          "title": "Toàn cảnh kinh tế vĩ mô 2026: Động lực tăng trưởng mới và bài toán phát triển bền vững",
+          "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/30/wm1-wm1-thumbnail10skupdate-179860-2517-3483-1798602784.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=piEZ47QYd-vuSwpmXvWiTQ",
+          "deep_dive": "Năm 2026 đánh dấu cột mốc bản lề quan trọng khi Việt Nam bước vào năm đầu tiên của nhiệm kỳ lãnh đạo mới với Đại hội đại biểu toàn quốc lần thứ XIV của Đảng. Bối cảnh kinh tế vĩ mô ghi nhận những bước nhảy vọt đáng kể khi dự kiến tăng trưởng đạt hai chữ số và tổng kim ngạch giao thương lần đầu tiên vượt mốc một nghìn tỷ USD. Sự chuyển dịch mô hình tăng trưởng từ chiều rộng sang chiều sâu, lấy khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số làm động lực chính đang tạo ra xung lực mạnh mẽ cho toàn bộ nền kinh tế.\n\nỞ cấp độ địa phương, TP.HCM đóng vai trò là đầu tàu kinh tế đã thể hiện rõ quyết tâm bứt phá thông qua các con số ấn tượng. Tốc độ tăng trưởng GRDP năm 2026 ước đạt 10,12%, thu ngân sách vượt mốc một triệu tỷ đồng và thu hút vốn đầu tư nước ngoài gấp đôi kế hoạch. Đặc biệt, thành phố đã giải quyết dứt điểm 1.015 trên tổng số 1.338 dự án tồn đọng kéo dài, qua đó khơi thông hơn 515.000 tỷ đồng nguồn lực đất đai và vốn đầu tư để đưa vào khai thác thực tế.\n\nTuy nhiên, nút thắt lớn nhất trong tiến trình phát triển không nằm ở tiềm năng vốn mà ở năng lực hấp thụ và hiệu quả phân bổ nguồn lực. Định hướng tăng trưởng của các cấp lãnh đạo nhấn mạnh quan điểm không đánh đổi môi trường lấy tăng trưởng bằng mọi giá, kiên quyết nói không với tín dụng rủi ro và đầu tư dàn trải. Điều này đòi hỏi hệ thống chính quyền và cộng đồng doanh nghiệp phải có sự chuyển biến thực chất về tư duy quản trị, từ đó đảm bảo sự ổn định vĩ mô đi đôi với phát triển bền vững trong giai đoạn tiếp theo.",
+          "core_message": "Bài viết nhằm cung cấp bức tranh toàn cảnh về sự chuyển dịch kinh tế vĩ mô và quyết tâm đổi mới mô hình tăng trưởng của Việt Nam trong năm 2026. Thông điệp cốt lõi truyền tải là sự chuyển hướng chiến lược từ số lượng sang chất lượng, đề cao tính bền vững, minh bạch và hiệu quả thực chất thay vì tăng trưởng bằng mọi giá.",
+          "key_quotes": [
+            {
+              "quote": "TP.HCM dứt khoát không tăng trưởng bằng mọi giá, không dựa vào tín dụng rủi ro, không đầu tư dàn trải, không lãng phí tài nguyên.",
+              "speaker": "Bí thư Thành ủy TP.HCM Trần Lưu Quang"
+            }
+          ],
+          "summary_5w1h": {
+            "who": "Hệ thống chính trị, Chính phủ và các địa phương trọng điểm như TP.HCM",
+            "what": "Tổng kết bức tranh kinh tế vĩ mô, các dấu ấn chính trị - xã hội và định hướng tăng trưởng bền vững",
+            "when": "Năm 2026",
+            "where": "Toàn quốc và TP.HCM",
+            "why": "Nhằm triển khai Nghị quyết Đại hội XIV, khơi thông nguồn lực và chuyển đổi mô hình tăng trưởng chất lượng cao",
+            "how": "Thông qua cải cách thể chế, xử lý dứt điểm các dự án tồn đọng và đẩy mạnh đầu tư công, khoa học công nghệ"
+          },
+          "pr_lens": "Trong quản trị danh tiếng quốc gia và địa phương, việc công khai minh bạch các số liệu kinh tế đi kèm với cam kết không chạy theo thành tích ảo giúp củng cố niềm tin vững chắc từ giới đầu tư. Thông điệp truyền thông cần tập trung làm nổi bật năng lực hành động thực tế, đặc biệt là việc tháo gỡ thành công hàng loạt dự án trì trệ lâu năm để tạo sinh khí mới cho thị trường.",
+          "critical_thinking": "Dù các chỉ số tăng trưởng và số liệu giải ngân rất ấn tượng, báo chí chưa làm rõ mức độ sẵn sàng của hạ tầng phụ trợ và chuỗi cung ứng lao động tay nghề cao để đáp ứng tốc độ bứt phá này. Hơn nữa, việc chuyển đổi mô hình tăng trưởng sang chiều sâu đòi hỏi thời gian dài, liệu áp lực hoàn thành các chỉ tiêu GRDP hai chữ số có vô tình tạo ra sức ép ngắn hạn cho các cấp thực thi cơ sở?",
+          "sources": [
+            {
+              "name": "VnExpress - Tin nổi bật",
+              "url": "https://vnexpress.net/10-dau-an-chinh-tri-xa-hoi-nam-2026-5161225.html"
+            },
+            {
+              "name": "Dân Trí - Sự kiện",
+              "url": "https://dantri.com.vn/thoi-su/dau-an-2026-chuyen-giao-the-he-lanh-dao-dinh-hinh-chien-luoc-phat-trien-20261228141710410.jpg"
+            },
+            {
+              "name": "Thanh Niên - Thời sự",
+              "url": "https://thanhnien.vn/tphcm-phan-dau-tang-truong-kinh-te-11-185261230214803132.htm"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "20261230_0725",
       "label": "30/12/2026 (07:25)",
@@ -906,189 +1113,6 @@
             {
               "name": "VnExpress - Kinh doanh",
               "link": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "20261226_0725",
-      "label": "26/12/2026 (07:25)",
-      "updated_at": "07:25 - 26/12/2026",
-      "greeting_title": "Dear Meo Meo,",
-      "daily_quote": "Chúc Meo Meo một ngày mới tỉnh thức để nhìn thấu những biến động công nghệ và truyền thông. Hãy biến mọi thử thách thành cơ hội để khẳng định tư duy phản biện sắc bén của chính mình.",
-      "news": [
-        {
-          "id": "tin-1",
-          "category": "Truyền thông",
-          "title": "Ngành truyền thông sáng tạo 2026: Dịch chuyển từ chiến dịch ngắn hạn sang trải nghiệm dài hạn và bài toán quản trị khủng hoảng",
-          "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
-          "deep_dive": "Thị trường truyền thông sáng tạo bước vào năm 2026 với những biến động mạnh mẽ, đặt ra yêu cầu bức thiết về việc tái định hình chiến lược cho cả thương hiệu lẫn nhân sự. Bức tranh tổng kết từ các chuyên gia chỉ ra rằng thay vì mải đuổi theo các chiến dịch quảng cáo ngắn hạn có tính bộc phát, các doanh nghiệp buộc phải đầu tư bài bản vào trải nghiệm khách hàng dài hạn nhằm xây dựng giá trị cốt lõi bền vững. \n\nSong hành cùng bài toán phát triển thương hiệu là áp lực ngày càng gia tăng từ công tác quản trị khủng hoảng, đặc biệt khi nhìn vào bài học nhãn tiền từ các doanh nghiệp quy mô lớn. Các sự cố truyền thông hiện nay không chỉ bùng phát từ các chiến dịch lớn mà đôi khi âm ỉ ngay từ cơ sở, đòi hỏi phản ứng nhanh chóng, minh bạch và có chiều sâu từ gốc rễ để hạn chế tối đa thiệt hại về danh tiếng lẫn tài chính.\n\nĐối với thế hệ nhân sự trẻ ngành truyền thông, đặc biệt là sinh viên đang chuẩn bị bước chân vào thị trường lao động, đây là thời điểm thách thức nhưng cũng đầy cơ hội. Yêu cầu đặt ra không chỉ dừng lại ở năng lực chuyên môn vững vàng mà còn là khả năng linh hoạt thích ứng với các biến động khôn lường của thị trường, tư duy nhạy bén với dữ liệu và bản lĩnh đối mặt với rủi ro truyền thông trong kỷ nguyên số.",
-          "core_message": "Bài viết nhằm tổng kết xu hướng tất yếu của ngành truyền thông sáng tạo trong năm 2026, đồng thời cảnh tỉnh các doanh nghiệp về tầm quan trọng của việc quản trị khủng hoảng từ sớm. Thông điệp cốt lõi là thành công bền vững chỉ đến khi thương hiệu đặt trải nghiệm dài hạn lên hàng đầu và nhân sự trang bị đủ năng lực thích ứng linh hoạt.",
-          "key_quotes": [
-            {
-              "quote": "Thương hiệu nên đầu tư trải nghiệm dài hạn và quản trị khủng hoảng; Nhân sự cần vững chuyên môn, linh hoạt thích ứng với thị trường.",
-              "speaker": "Advertising Vietnam"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Các thương hiệu, doanh nghiệp lớn và nhân sự ngành truyền thông sáng tạo tại Việt Nam",
-            "what": "Tổng kết xu hướng ngành truyền thông năm 2026, nhấn mạnh vào trải nghiệm dài hạn và quản trị khủng hoảng từ cơ sở",
-            "when": "Năm 2026",
-            "where": "Thị trường Việt Nam",
-            "why": "Sự thay đổi hành vi người tiêu dùng và áp lực từ các bài học khủng hoảng thực tế của các doanh nghiệp tỷ USD",
-            "how": "Thông qua góc nhìn tổng kết chuyên gia, bài học từ doanh nghiệp và định hướng kỹ năng cho nhân sự"
-          },
-          "pr_lens": "Trong bối cảnh khủng hoảng có thể nổ ra từ bất kỳ điểm chạm nào, người làm PR chuyên nghiệp phải dịch chuyển từ thế bị động 'chữa cháy' sang chủ động giám sát rủi ro từ cơ sở. Quản trị danh tiếng hiệu quả không chỉ nằm ở kỹot phát ngôn mà là sự nhất quán giữa cam kết của thương hiệu và trải nghiệm thực tế của khách hàng trong dài hạn.",
-          "critical_thinking": "Các nguồn tin hiện nay mới chỉ tập trung kêu gọi doanh nghiệp chú trọng quản trị khủng hoảng và đầu tư dài hạn, nhưng thiếu vắng cácframework đo lường cụ thể về hiệu quả của những khoản đầu tư này. Liệu các doanh nghiệp vừa và nhỏ có đủ nguồn lực để theo đuổi chiến lược dài hạn trong khi áp lực doanh số ngắn hạn vẫn đang hiện hữu? Khung pháp lý và chuẩn mực đạo đức nào sẽ kìm hãm những chiêu trò truyền thông tiêu cực từ gốc rễ cơ sở?",
-          "sources": [
-            {
-              "name": "Advertising Vietnam",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXRvZEx0djA2Zk45NmdfaEFhMUVEYzR0NGVLQXJlakllOEhISHFyQUN0cmh2MWk1RWFIY0FhenZ1bk9jenc4bHhRYjBaeWMwNnZyN2h5ZXN4bWFFdERyN1hiUzYxa0prLUtIQkNJUGlsZ0Ezb1pIbF9OLUtYVUpLYmFmWXVoNDZiZWtiOWQ3NVkxSlhzc1pBZk1TNUhTU2tuVVVDNjNLWTRyb29pT3FqUDQ3FjBPTG5iN2hoZllrcklOcWNQcGFuYjg3SVJ3LUlfcDI1WkxR?oc=5"
-            },
-            {
-              "name": "Báo Thanh Niên",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNEhpOC1HUDlLZDA4TjdMX2FfT19yUmgxaEptanprejBjdEltdHVlSGV0TzRDN3R2TGZhdGZ6cjh6dTNUR0V0TXBvY0JSUkZNLW51X0hWaEUxSi0tMVQyYWxwV05pc1FIblZhOVRhcHF4VjZxVGxuWURSTWtVVWJQM29ySXhvZVVMQ2FKVTdvRmhTdkkyekM1M1BlTHlNdw?oc=5"
-            },
-            {
-              "name": "Tạp chí Thủy sản Việt Nam",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjNfcU5DMFQtNjZ5TTByQTY1Tjg4UmZKM1gxRjVKa0JZMTZzZDFCU2xBVy1oTkpGMjNOQmVoQVhaNWxWbVRLZ2hpWm1EZFNpR0FkT3ZnY0ZBdFlGOURkdXF4WDF0SERqSnY2WWlRTHRxMFBxVW0zU1lsQTJCc1NlSTloVTR3YWNsTFNTYVhoR1BEaU10QmhELUoxZ3pYUmc?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "tin-2",
-          "category": "Công nghệ & AI",
-          "title": "Mặt trái của AI trong an ninh mạng và bài toán tự chủ công nghệ tại Việt Nam",
-          "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/25/582abf3ba9446a22f036fb13800d1b-3151-2415-1798172318.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-VBoWoSndBUjnuE_5x_7Aw",
-          "deep_dive": "Bối cảnh công nghệ cuối tháng 12/2026 ghi nhận những bước tiến dịch chuyển phức tạp của trí tuệ nhân tạo, nơi công nghệ này đồng thời đóng vai trò công cụ tấn công mạng và nền tảng tự chủ quốc gia. Theo công bố từ Microsoft vào ngày 24/12, các nhóm tin tặc đang tận dụng tác nhân AI để dò tìm lỗ hổng, đánh cắp dữ liệu và tài sản với chi phí thấp cùng tốc độ cao. Tuy nhiên, các bản ghi hội thoại thực tế cũng vạch trần nhiều tình huống dở khóc dở cười khi AI tự bịa đặt dữ liệu giả hoặc thực hiện sai mệnh lệnh, cho thấy công nghệ này chưa hoàn hảo và vẫn phụ thuộc lớn vào năng lực kiểm soát của con người.\n\nSong song với rủi ro an ninh mạng toàn cầu, bức tranh công nghệ trong nước ghi nhận nỗ lực định hình hệ sinh thái AI có chủ quyền thông qua các sáng kiến thiết thực như VNPT AI Hackathon 2026. Sự kiện này đã thu hút 1.800 đội đăng ký, tăng gấp bốn lần so với mùa giải trước, phản ánh sự bùng nổ của cộng đồng công nghệ trẻ Việt Nam. Việc cung cấp hạ tầng và hệ sinh thái sẵn có thay vì yêu cầu lập trình từ đầu giúp các tài năng trẻ tập trung giải quyết những bài toán thực tế của thị trường nội địa, tạo tiền đề cho sự tự chủ về công nghệ.\n\nNút thắt cốt lõi đặt ra cho ngành truyền thông và công nghệ không chỉ nằm ở việc ngăn chặn tội phạm mạng sử dụng AI mã nguồn mở, mà còn ở cách Việt Nam làm chủ các mô hình trí tuệ nhân tạo. Khi rủi ro bảo mật ngày càng tinh vi đi kèm áp lực tối ưu hóa token và chi phí, việc đào tạo một thế hệ nhân sự am hiểu sâu sắc để vận dụng và cải tiến hệ thống là điều kiện sống còn. Sự kết hợp giữa nhận thức rủi ro an ninh mạng và hành động phát triển sản phẩm thực tế chính là chìa khóa để định hình tương lai số bền vững.",
-          "core_message": "Bài phân tích nhằm cung cấp cho Hinna cái nhìn đa chiều về năng lực hai mặt của trí tuệ nhân tạo: vừa là hiểm họa tiềm tàng trong tay tội phạm mạng, vừa là động lực chiến lược để xây dựng hệ sinh thái công nghệ tự chủ tại Việt Nam. Thông điệp cốt lõi là sự phát triển của công nghệ buộc ngành truyền thông và an ninh phải song hành cùng năng lực quản trị rủi ro và tư duy làm chủ thực tiễn.",
-          "key_quotes": [
-            {
-              "quote": "AI có chủ quyền không thể nằm mãi trên giấy. Nó phải được xây và được dùng thật, bắt đầu từ hôm nay.",
-              "speaker": "Ông Vũ Trọng Đạo - Giám đốc Kinh doanh VNPT AI"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Microsoft, các nhóm tin tặc, VNPT AI và cộng đồng công nghệ Việt Nam",
-            "what": "Báo cáo về rủi ro tấn công mạng bằng tác nhân AI và sự kiện thúc đẩy phát triển AI có chủ quyền",
-            "when": "Tháng 12/2026",
-            "where": "Toàn cầu và Việt Nam",
-            "why": "Sự gia tăng đột biến của các cuộc tấn công mạng có sự hỗ trợ của AI và nhu cầu cấp thiết về tự chủ công nghệ trong nước",
-            "how": "Thông qua việc công bố bản ghi dữ liệu tấn công mạng và tổ chức sân chơi lập trình quy mô lớn cho giới trẻ"
-          },
-          "pr_lens": "Dưới góc độ quản trị khủng hoảng và chiến lược PR, các doanh nghiệp công nghệ cần chủ động minh bạch hóa các rủi ro bảo mật đi kèm với giải pháp phòng ngừa rõ ràng thay vì né tránh. Đồng thời, việc gắn kết thương hiệu với các sáng kiến cộng đồng như hackathon là cách hiệu quả để định vị tầm nhìn lãnh đạo tư tưởng và xây dựng uy tín thương hiệu bền vững.",
-          "critical_thinking": "Tồn tại một khoảng cách lớn giữa thực trạng tội phạm mạng lợi dụng AI ngoại nhập với nỗ lực xây dựng AI có chủ quyền nội địa, liệu các giải pháp cây nhà lá vườn có đủ sức cạnh tranh và phòng thủ trước các mô hình tấn công siêu việt? Câu hỏi đặt ra là các cơ quan quản lý sẽ thiết lập hành lang pháp lý nào để kiểm soát các mô hình AI mã nguồn mở đang bị tin tặc lạm dụng? Và làm thế nào để lực lượng nhân sự trẻ vừa giữ được tính sáng tạo vừa đảm bảo các chuẩn mực đạo đức an ninh mạng?",
-          "sources": [
-            {
-              "name": "VnExpress - Số hóa & AI",
-              "url": "https://vnexpress.net/tac-nhan-ai-tu-bia-du-lieu-cho-hacker-khi-duoc-giao-trom-tien-5160072.html"
-            },
-            {
-              "name": "GenK - Công nghệ & Truyền thông số",
-              "url": "https://genk.vn/vnpt-ai-chia-se-cong-nghe-thuc-day-phat-trien-ai-co-chu-quyen-165261225170423736.chn"
-            }
-          ]
-        },
-        {
-          "id": "tin-3",
-          "category": "Thương hiệu",
-          "title": "Bảo vệ danh tiếng thương hiệu trước bài toán mạo danh và chiến lược mở rộng hệ sinh thái",
-          "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/26/avatar1798243728339-1798243728615315053050.png",
-          "deep_dive": "Thị trường thương hiệu Việt Nam đang chứng kiến những thái cực đối lập trong chiến lược quản trị và phát triển, từ nguy cơ tổn hại uy tín do tội phạm công nghệ đến tầm nhìn mở rộng biên giới kinh doanh dài hạn. Một mặt, các doanh nghiệp lớn như Điện Máy Xanh liên tục đối mặt với thủ đoạn mạo danh nhân viên bán hàng giá rẻ vô cùng tinh vi trên không gian mạng. Kẻ gian lợi dụng chính quy trình giao hàng, lắp đặt chuẩn hóa của doanh nghiệp để tạo lòng tin giả tạo, khiến khách hàng sập bẫy chuyển khoản cọc dù thực tế vẫn nhận được sản phẩm chính hãng từ nhân viên thật.\n\nMặt khác, ở một góc nhìn chiến lược vĩ mô hơn, tập đoàn TH dưới sự dẫn dắt của bà Thái Hương lại minh chứng cho sức mạnh của tầm nhìn hệ sinh thái được hoạch định từ hơn một thập kỷ trước. Từ những bước đi đầu tiên với ngành sữa tươi sạch vào năm 2011, TH đã kiên định với tầm nhìn đa ngành bao trùm thực phẩm, dược liệu, y tế, giáo dục và nay tiếp tục ghi dấu ấn với việc ra mắt dòng sản phẩm nước mắm cao cấp. Sự kiên trì qua 14 năm cho thấy năng lực định hình thị trường và hiện thực hóa bản thiết kế kinh doanh quy mô lớn của một thương hiệu nội địa.\n\nTuy nhiên, điểm chung giữa hai câu chuyện này chính là bài toán cốt lõi về niềm tin của người tiêu dùng và uy tín thương hiệu. Khi một thương hiệu càng lớn mạnh, độ phủ càng rộng thì rủi ro bị lợi dụng danh nghĩa hoặc thách thức trong việc duy trì chất lượng đồng đều ở các ngành hàng mới càng trở nên gay gắt hơn. Do đó, doanh nghiệp không chỉ cần năng lực vận hành xuất sắc mà còn phải sở hữu chiến lược truyền thông chủ động, sắc bén để bảo vệ tài sản vô hình lớn nhất của mình.",
-          "core_message": "Bài viết phân tích song song hai khía cạnh trọng yếu trong quản trị thương hiệu: phòng vệ trước khủng hoảng mạo danh tinh vi và tầm nhìn chiến lược dài hạn trong việc mở rộng hệ sinh thái đa ngành. Thông điệp cốt lõi là uy tín thương hiệu không chỉ được xây dựng từ chất lượng sản phẩm hay tầm nhìn người đứng đầu, mà còn phải được bảo vệ bằng quy trình vận hành minh bạch và khả năng kiểm soát rủi ro truyền thông toàn diện trên mọi điểm chạm với khách hàng.",
-          "key_quotes": [
-            {
-              "quote": "Sự tinh vi của thủ đoạn này nằm ở việc lợi dụng uy tín, hàng hóa và dịch vụ có thật của các hệ thống điện máy để tạo lòng tin.",
-              "speaker": "CafeF - Doanh nghiệp"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Điện Máy Xanh, Tập đoàn TH và người tiêu dùng",
-            "what": "Vấn đề mạo danh nhân viên bán hàng trục lợi và chiến lược mở rộng hệ sinh thái đa ngành của thương hiệu lớn",
-            "when": "Tháng 12/2026",
-            "where": "Việt Nam",
-            "why": "Lợi dụng sự tín nhiệm của các thương hiệu uy tín để lừa đảo tài chính hoặc hiện thực hóa tầm nhìn chiến lược dài hạn",
-            "how": "Thông qua thủ đoạn giả danh ưu đãi nội bộ trên mạng xã hội kết hợp quy trình giao hàng thật và việc hoạch định hệ sinh thái từ nhiều năm trước"
-          },
-          "pr_lens": "Trong quản trị khủng hoảng và danh tiếng, khi kẻ gian sử dụng chính sản phẩm thật và nhân viên thật để lừa đảo, doanh nghiệp không thể chỉ đơn thuần phủ nhận trách nhiệm mà phải nhanh chóng thiết lập các cảnh báo minh bạch về quy trình thanh toán. Đối với việc mở rộng thương hiệu sang ngành hàng mới như trường hợp của TH, truyền thông cần liên tục nhắc lại tầm nhìn hệ sinh thái dài hạn để củng cố niềm tin công chúng, biến sự bất ngờ ban đầu thành sự kỳ vọng vững chắc.",
-          "critical_thinking": "Liệu các nhà bán lẻ lớn như Điện Máy Xanh có đang quá chậm trễ trong việc số hóa quy trình xác thực đơn hàng để triệt tiêu khoảng trống pháp lý mà kẻ lừa đảo đang lợi dụng? Bên cạnh đó, việc một thương hiệu sữa tươi đột ngột lấn sân sang thị trường nước mắm có làm loãng giá trị cốt lõi trong tâm trí khách hàng hay đây thực chất là bước đi tất yếu của tư duy kinh tế tuần?",
-          "sources": [
-            {
-              "name": "CafeF - Điện Máy Xanh lên tiếng về chiêu mạo danh nhân viên bán hàng giá rẻ trên mạng",
-              "url": "https://cafef.vn/dien-may-xanh-len-tieng-ve-chieu-mao-danh-nhan-vien-ban-hang-gia-re-tren-mang-188261226070901985.chn"
-            },
-            {
-              "name": "CafeF - Bà Thái Hương bán nước mắm và lời ‘tiên tri’ từ 14 năm trước",
-              "url": "https://cafef.vn/ba-thai-huong-ban-nuoc-mam-va-loi-tien-tri-tu-14-nam-truoc-188261225233332704.chn"
-            }
-          ]
-        },
-        {
-          "id": "tin-4",
-          "category": "Thời sự",
-          "title": "Bức tranh thời sự nóng bỏng: Từ lòng trắc ẩn đêm Giáng sinh đến lỗ hổng quản lý tại cơ sở cai nghiện",
-          "image_url": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/16041-1798206796549562288464-122-0-1372-2000-crop-1798210152471827030661.jpg",
-          "deep_dive": "Bức tranh thời sự những ngày qua mang lại những cung bậc cảm xúc trái ngược, phản ánh rõ nét các mặt của đời sống xã hội tại Việt Nam. Điểm sáng đầu tiên là sự việc vào đêm Giáng sinh tại Hội An, khi người dân phát hiện một bé trai sơ sinh bị bỏ rơi trước hiên nhà. Hành động nhanh chóng thông báo cho lực lượng chức năng của người dân cùng quy trình tiếp nhận, chăm sóc y tế và niêm yết tìm thân nhân theo đúng quy định pháp luật đã thể hiện tính nhân văn và sự phối hợp nhịp nhàng của chính quyền địa phương.\n\nỞ chiều ngược lại, dư luận không khỏi bàng hoàng trước vụ án 3 học viên cai nghiện ma túy tử vong do ngộ độc methanol tại Cơ sở cai nghiện ma túy tỉnh Bà Rịa - Vũng Tàu trong dịp Tết Nguyên đán Giáp Thìn 2024. Vụ việc bắt nguồn từ việc học viên tự ý phá chốt lấy cồn công nghiệp cất giữ từ thời dịch Covid-19 trong kho của Phòng Y tế để pha nước ngọt uống tất niên, dẫn đến hậu quả đặc biệt nghiêm trọng và cựu phó trưởng phòng y tế phải lãnh án.\n\nSự việc trên không chỉ là bài học đắt giá về trách nhiệm cá nhân của người làm công tác quản lý mà còn phơi bày những lỗ hổng chết người trong quy trình lưu kho, quản lý hóa chất độc hại tại các cơ sở giáo dục, cai nghiện. Việc đặt hai mảnh ghép này cạnh nhau cho thấy truyền thông thời sự luôn phải cân bằng giữa việc lan tỏa tinh thần nhân ái và phanh phui những góc khuất quản lý để thúc đẩy xã hội tốt đẹp hơn.",
-          "core_message": "Mục đích của dòng tin tức thời sự này là cung cấp thông tin đa chiều về đời sống xã hội, từ những câu chuyện ấm áp tình người đến các vụ án chấn động đòi hỏi sự nghiêm minh của pháp luật. Thông điệp cốt lõi mà truyền thông muốn truyền tải là nâng cao ý thức trách nhiệm cộng đồng trong việc bảo vệ trẻ em, đồng thời siết chặt kỷ luật, quy trình quản lý tài sản và hóa chất độc hại tại các cơ sở lưu trú, cai nghiện nhằm ngăn chặn những thảm kịch đau lòng.",
-          "key_quotes": [
-            {
-              "quote": "Kết quả giám định phát hiện methanol trong máu, phủ tạng của các nạn nhân. Cơ quan chức năng xác định nguyên nhân tử vong là do ngộ độc methanol.",
-              "speaker": "Báo Thanh Niên - Thời sự"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Người dân Hội An, công an phường, cơ quan chức năng và các học viên cai nghiện tại Bà Rịa - Vũng Tàu",
-            "what": "Tin tức về trẻ sơ sinh bị bỏ rơi trong đêm Giáng sinh và vụ án 3 học viên cai nghiện tử vong do ngộ độc cồn công nghiệp",
-            "when": "Đêm Giáng sinh và dịp Tết Nguyên đán Giáp Thìn 2024",
-            "where": "Hội An (Quảng Nam) và Bà Rịa - Vũng Tàu",
-            "why": "Sự buông lỏng quản lý hóa chất độc hại tại cơ sở cai nghiện kết hợp với hoàn cảnh xã hội phức tạp",
-            "how": "Cơ quan chức năng vào cuộc điều tra, xử lý hình sự và triển khai quy trình cứu hộ, chăm sóc y tế theo đúng quy định pháp luật"
-          },
-          "pr_lens": "Trong quản lý rủi ro khủng hoảng, các cơ quan nhà nước và đơn vị sự nghiệp công lập cần đặc biệt chú trọng đến việc kiểm soát nội bộ và quy trình lưu trữ vật tư nguy hiểm. Sự cố tại cơ sở cai nghiện là bài học nhãn tiền về việc một lỗi lỏng lẻo trong quản lý kho tàng có thể phá hủy hoàn toàn uy tín tổ chức và dẫn đến hậu quả pháp lý nghiêm trọng.",
-          "critical_thinking": "Các bài báo đã phản ánh rõ diễn biến sự việc nhưng vẫn cần đặt câu hỏi về trách nhiệm giám sát toàn diện của ban giám đốc cơ sở cai nghiện trong thời gian nghỉ Tết. Tại sao một chai cồn có nhãn cảnh báo độc hại lại dễ dàng bị học viên tiếp cận và lấy đi trong thời gian dài mà không bị kiểm kê hay tiêu hủy kịp thời?",
-          "sources": [
-            {
-              "name": "Thanh Niên - Thời sự",
-              "url": "https://thanhnien.vn/be-trai-so-sinh-bi-bo-roi-truoc-nha-dan-o-hoi-an-trong-dem-giang-sinh-185261225215353153.htm"
-            },
-            {
-              "name": "Thanh Niên - Thời sự",
-              "url": "https://thanhnien.vn/3-hoc-vien-cai-nghien-ma-tuy-tu-vong-cuu-pho-truong-phong-y-te-lanh-an-185261225215818048.htm"
-            }
-          ]
-        },
-        {
-          "id": "tin-5",
-          "category": "Phá bong bóng",
-          "title": "Tái thiết nền tảng vĩ mô: Từ quy hoạch hạ tầng đô thị đến cải cách bộ máy quản lý nhà nước",
-          "image_url": "https://i2-vnexpress.vnecdn.net/2026/12/25/20261225095943-1798167796-6744-1798167818.gif?w=1200&h=675&q=100&dpr=1&fit=crop&s=7lLkgqQSfhJRcE_rCmVYWg&t=image",
-          "deep_dive": "Nhìn vào bức tranh vĩ mô của Việt Nam giai đoạn tới, hai quyết sách lớn liên quan trực tiếp đến đời sống xã hội và sự vận hành của nền kinh tế vừa được hoạch định. Đầu tiên là Quy hoạch tổng thể TP HCM thời kỳ 2025-2050 với tầm nhìn 100 năm dành cho không gian đô thị rộng gần 6.800 km2 sau khi sáp nhập cùng Bình Dương và Bà Rịa - Vũng Tàu. Thực trạng hiện nay cho thấy 9 tuyến quốc lộ dài 334 km đều dồn áp lực vào trung tâm, trong khi Vành đai 2 vẫn còn hở 13,75 km khiến dòng xe quá cảnh phải chen chúc với giao thông nội đô. Đợt tái quy hoạch này tập trung khép kín các Vành đai 2, 3, 4 trước năm 2030, đồng thời mở rộng thêm các vành đai phụ và 3 trục tốc độ cao xuyên tâm kết hợp đi trên cao lẫn đi ngầm nhằm gỡ bỏ điểm nghẽn hạ tầng.\n\nSong song với bài toán hạ tầng cứng là cuộc cải cách hạ tầng mềm trong quản lý nhà nước. Từ ngày 1/4/2027, tình trạng \"một mâm cơm 3 bộ quản lý\" chính thức chấm dứt theo Kết luận 114-KL/TW của Bộ Chính trị. Bộ Y tế sẽ trở thành cơ quan đầu mối duy nhất quản lý an toàn thực phẩm trên toàn bộ chuỗi cung ứng, tiếp nhận nguyên trạng nguồn lực từ Bộ Nông nghiệp và Môi trường cũng như Bộ Công Thương. Sự phân tán trách nhiệm trước đây từng gây ra nhiều bất cập bất hợp lý, điển hình như việc cùng là sản phẩm sữa nhưng sữa tươi vắt ra thuộc ngành nông nghiệp, sữa thành phẩm thuộc ngành công thương, còn sữa bổ sung vi chất lại do ngành y tế đảm nhận.\n\nCả hai bước đi chiến lược này đều phản ánh quyết tâm phá bong bóng bất cập tồn tại kéo dài nhiều thập kỷ qua bằng cách tinh gọn bộ máy và chuẩn hóa không gian phát triển. Tuy nhiên, nút thắt lớn nhất nằm ở khâu thực thi: làm thế nào để chuyển giao đồng bộ hàng ngàn hồ sơ, tài sản và nhân sự mà không làm ách tắc lưu thông hàng hóa hay gián đoạn thủ tục của người dân. Đối với quy hoạch giao thông, thách thức nằm ở nguồn vốn khổng lồ và năng lực giải phóng mặt bằng, đòi hỏi sự minh bạch thông tin để tránh làn sóng đầu cơ đất đai ăn theo các đường vành đai và trục xuyên tâm mới.",
-          "core_message": "Các quyết sách vĩ mô thể hiện quyết tâm của Chính phủ trong việc xóa bỏ nút thắt thể chế và điểm nghẽn hạ tầng giao thông đang kìm hãm phát triển. Thông điệp cốt lõi hướng đến việc xây dựng một bộ máy quản lý nhà nước tinh gọn, thống nhất đầu mối và một không gian đô thị hiện đại, kết nối vùng đồng bộ. Điều này giúp củng cố niềm tin của người dân và cộng đồng doanh nghiệp vào tầm nhìn dài hạn cũng như năng lực điều hành của Nhà nước.",
-          "key_quotes": [
-            {
-              "quote": "Việc thống nhất đầu mối quản lý an toàn thực phẩm nhằm khắc phục tình trạng phân tán, chồng chéo trách nhiệm giữa các bộ, ngành vốn gây khó khăn trong xử lý vi phạm.",
-              "speaker": "VnExpress"
-            }
-          ],
-          "summary_5w1h": {
-            "who": "Chính phủ, Bộ Y tế, UBND TP HCM và các bộ ngành liên quan.",
-            "what": "Công bố quy hoạch giao thông TP HCM đến 2050 và ban hành kế hoạch thống nhất đầu mối quản lý an toàn thực phẩm về Bộ Y tế từ tháng 4/2027.",
-            "when": "Quy hoạch giao thông phê duyệt ngày 31/10 và kế hoạch quản lý thực phẩm được phê duyệt ngày 22/12, triển khai từ 1/4/2027.",
-            "where": "TP HCM mở rộng và phạm vi toàn quốc.",
-            "why": "Giải quyết tình trạng ùn tắc giao thông nghiêm trọng và xóa bỏ sự chồng chéo \"một mâm cơm 3 bộ quản lý\" gây rối loạn điều hành.",
-            "how": "Khép kín các đường vành đai, xây 3 trục tốc độ cao xuyên tâm; đồng thời chuyển giao nguyên trạng chức năng, nhân sự an toàn thực phẩm từ Bộ Công Thương, Nông nghiệp và Môi trường sang Bộ Y tế."
-          },
-          "pr_lens": "Đối với các chiến dịch truyền thông chính sách vĩ mô, cơ quan quản lý cần chủ động minh bạch thông tin quy hoạch để ngăn chặn tin đồn thất thiệt và hành vi trục lợi bất động sản. Việc thay đổi cơ quan đầu mối quản lý an toàn thực phẩm đòi hỏi một chiến lược truyền thông rủi ro chu đáo nhằm giải tỏa tâm lý lo ngại về sự gián đoạn thủ tục hành chính của doanh nghiệp. Thông điệp truyền thông hiệu quả phải chuyển hóa các khái niệm quy hoạch phức tạp thành công cụ tra cứu dễ hiểu, giúp từng người dân thấy rõ lợi ích thiết thân của mình.",
-          "critical_thinking": "Sự hội tụ quản lý an toàn thực phẩm về một đầu mối Bộ Y tế có thực sự giải quyết triệt để vấn đề nếu nhân sự cấp xã phường vẫn phải hoạt động theo hình thức kiêm nhiệm? Khi vẽ ra các trục đường xuyên tâm và tuyến vành đai mới trong quy hoạch TP HCM, liệu cơ chế kiểm soát thị trường bất động sản đã đủ mạnh để ngăn chặn làn sóng thổi giá đất trước khi dự án khởi công? Ranh giới giữa định hướng quy hoạch và thực tế giải tỏa mặt bằng sẽ được truyền thông giải thích ra sao để tránh khiếu kiện kéo dài từ người dân?",
-          "sources": [
-            {
-              "name": "VnExpress - Tin nổi bật",
-              "url": "https://vnexpress.net/tra-cuu-ban-o-dau-trong-quy-hoach-giao-thong-tp-hcm-5154078.html"
-            },
-            {
-              "name": "VnExpress - Tin nổi bật",
-              "url": "https://vnexpress.net/cham-dut-tinh-trang-mot-mam-com-3-bo-quan-ly-tu-thang-4-2027-5160016.html"
             }
           ]
         }
